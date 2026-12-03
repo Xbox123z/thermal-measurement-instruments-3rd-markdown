@@ -1,0 +1,566 @@
+# QA-uncertain — 不确定公式 / 表格 / 页面（留待重型模型复核）
+
+来源：《热工测量及仪表 第3版》扫描版 PDF，tesseract 5.3.4 chi_sim+eng OCR。
+铁规矩：以下条目均为 OCR 存疑、未编造补全；复核时以整页原图 pages/pNNN.png 为准。
+
+共 553 条。
+
+## 公式不确定（522 条）
+
+- 第 2 页｜OCR 原文：`REGONG CELIANG JI YIBIAO`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 2 页｜OCR 原文：`ok GY EE`｜怀疑点：OCR 平均置信度 36 偏低
+- 第 3 页｜OCR 原文：`ISBN 978-7-5123-1537-2`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 3 页｜OCR 原文：`RRA BD wR`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 4 页｜OCR 原文：`Bi hr ieee ey eal cee ee aan 2a oad Ai`｜怀疑点：OCR 平均置信度 23 偏低
+- 第 5 页｜OCR 原文：`aia 4 et 2a ape Be era an aid a aa`｜怀疑点：OCR 平均置信度 25 偏低
+- 第 5 页｜OCR 原文：`Ee Ee me(EN)`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 8 页｜OCR 原文：`EEE EC a en eee aE`｜怀疑点：OCR 平均置信度 23 偏低
+- 第 12 页｜OCR 原文：`os)ss KK a-4)`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对
+- 第 13 页｜OCR 原文：`d=2—-4 a-7?)`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
+- 第 16 页｜OCR 原文：`ais 4 er 2S oa Pe aL oe Ba al]a Ff`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对
+- 第 18 页｜OCR 原文：`f()=or(—23)(2-2)`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 18 页｜OCR 原文：`FO)=f(x)5 Vix h`｜怀疑点：括号不成对
+- 第 18 页｜OCR 原文：`o=lim[2 Sy58=lim[Aap(2-5)`｜怀疑点：括号不成对
+- 第 19 页｜OCR 原文：`P(-a<6<a)=Pid|<a)=2]geen 3)(2-6)`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
+- 第 19 页｜OCR 原文：`P{|é|<a}=P{|8|<2}=p(|2|<z}=Fel iexw(-F ae=¢Lz](2-8)`｜怀疑点：括号不成对
+- 第 20 页｜OCR 原文：`a=0.0455>20`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 20 页｜OCR 原文：`a=0.0027 LO)Wm`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
+- 第 20 页｜OCR 原文：`.S=fo FA(2-11)`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 22 页｜OCR 原文：`s=Jf te"]`｜怀疑点：OCR 平均置信度 22 偏低；括号不成对
+- 第 22 页｜OCR 原文：`即P(-aSz—pXa}=95%`｜怀疑点：括号不成对
+- 第 22 页｜OCR 原文：`Ba=2S;,ik r—pHor`｜怀疑点：OCR 平均置信度 20 偏低
+- 第 22 页｜OCR 原文：`HH 2-179`｜怀疑点：OCR 平均置信度 33 偏低
+- 第 22 页｜OCR 原文：`P{x—a<p<axta}=95%`｜怀疑点：OCR 平均置信度 21 偏低
+- 第 22 页｜OCR 原文：`z=1.96`｜怀疑点：OCR 平均置信度 0 偏低
+- 第 23 页｜OCR 原文：`Zeta]=|`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
+- 第 23 页｜OCR 原文：`X=F4+tlaw)Sr一大十Ha ID P)(2-18)-`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
+- 第 24 页｜OCR 原文：`均一卫==989.6CC)`｜怀疑点：括号不成对
+- 第 24 页｜OCR 原文：`X一苑士0.05,4)Szr=989.6413.4(°C)(P=95%)`｜怀疑点：括号不成对
+- 第 24 页｜OCR 原文：`6,=[a(24ya(2-22)`｜怀疑点：括号不成对
+- 第 25 页｜OCR 原文：`3K=Rnl0+@—20)]=6.0 X(30—20)=60.0`｜怀疑点：括号不成对
+- 第 25 页｜OCR 原文：`ao=Gx X(士1%%)=0.004(40.01)=44 X 105C1/C)`｜怀疑点：括号不成对
+- 第 25 页｜OCR 原文：`a,~{1(3L0.)'=VEE DET=F DE`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 25 页｜OCR 原文：`skys Di=Fo;—Wee.`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 26 页｜OCR 原文：`|v;[=|一天|之3c(2-23)`｜怀疑点：括号不成对
+- 第 27 页｜OCR 原文：`z=>)x;=39.62`｜怀疑点：括号不成对
+- 第 27 页｜OCR 原文：`i=]`｜怀疑点：括号不成对
+- 第 27 页｜OCR 原文：`||=|38.91一39.62|=0.71<3S`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 27 页｜OCR 原文：`|us|=]40.56—39.62|=0.94<3S`｜怀疑点：括号不成对
+- 第 27 页｜OCR 原文：`iy-0.71`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 27 页｜OCR 原文：`由于s=93g 7 1 87<<TC8,0.05)`｜怀疑点：括号不成对
+- 第 27 页｜OCR 原文：`“=o 3g=2:47>TC6,0.05)`｜怀疑点：括号不成对
+- 第 28 页｜OCR 原文：`B=ig D)m=39.56`｜怀疑点：OCR 平均置信度 39 偏低；括号不成对
+- 第 28 页｜OCR 原文：`Hifi a=0.05,n=15 HH 2-34,T C15,0.05)=2.409`｜怀疑点：括号不成对
+- 第 29 页｜OCR 原文：`E=75d)t=20.12`｜怀疑点：括号不成对
+- 第 30 页｜OCR 原文：`a(2-25)`｜怀疑点：OCR 平均置信度 32 偏低
+- 第 30 页｜OCR 原文：`则yte=flr ten 122+229°9im+Emm)`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
+- 第 31 页｜OCR 原文：`g=VF+e TARE)(2-34)`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
+- 第 33 页｜OCR 原文：`y=Flax.Kiet tn)AKIN)`｜怀疑点：OCR 平均置信度 25 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 33 页｜OCR 原文：`ue=[33(2£)war$23 Bf Phi ius(2-40)`｜怀疑点：括号不成对
+- 第 33 页｜OCR 原文：`i=1 i icy F Ti OT`｜怀疑点：OCR 平均置信度 38 偏低
+- 第 33 页｜OCR 原文：`te=[>(22).(2-4)`｜怀疑点：括号不成对
+- 第 33 页｜OCR 原文：`4op=l,Ha f/aa,a f/i2z,AGS;Roj=—l,Ba f/az,af/az,SH,WW`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 33 页｜OCR 原文：`=.RATHER`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 33 页｜OCR 原文：`k=tel)(2-44)`｜怀疑点：OCR 平均置信度 40 偏低；括号不成对
+- 第 36 页｜OCR 原文：`Too=Ay t+al me](3-3)`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对
+- 第 36 页｜OCR 原文：`Sp pV EE ED`｜怀疑点：OCR 平均置信度 29 偏低
+- 第 36 页｜OCR 原文：`W(T»)=R073.16K)(3-5)`｜怀疑点：括号不成对
+- 第 36 页｜OCR 原文：`ln[W:(Tw)]=Ay+Ma,{[In(Teo/273.16)+1.51/1.5}!(3-6)`｜怀疑点：括号不成对
+- 第 36 页｜OCR 原文：`Tvo/273.16K=By十Y°B.(LW.(To)”—0.65]/0.35}?(3-7)`｜怀疑点：括号不成对
+- 第 36 页｜OCR 原文：`W,(T)=Cy十VOLT—754,15)/481]!.(3-8)`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
+- 第 36 页｜OCR 原文：`To—273.15=Du十>,D{LW.(Too)—2.64]/1.64}!(3-9)`｜怀疑点：括号不成对
+- 第 37 页｜OCR 原文：`EGEELEREEE`｜怀疑点：OCR 平均置信度 0 偏低；含疑似 OCR 错读的字母串
+- 第 38 页｜OCR 原文：`Too-Tes CK)`｜怀疑点：括号不成对
+- 第 38 页｜OCR 原文：`tgo-tes CC)`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
+- 第 39 页｜OCR 原文：`hn Paro 16K`｜怀疑点：OCR 平均置信度 6 偏低
+- 第 39 页｜OCR 原文：`6=2~30mK-`｜怀疑点：OCR 平均置信度 38 偏低
+- 第 39 页｜OCR 原文：`$=0,01~0.05°C L 5=0.05°C|5=0.003~0.06C 9-0.016~0.20T`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 39 页｜OCR 原文：`:”温差5-0004T 5-=004C_||5-003~oa4ocl`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 39 页｜OCR 原文：`so.4-2e0.05|la-(015|ae a—|LONG?|La~210.2|]a~21196||4—ec19ell ame isel A=£01%|[ase o.oo`｜怀疑点：OCR 平均置信度 19 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 40 页｜OCR 原文：`IRB eigen`｜怀疑点：OCR 平均置信度 5 偏低
+- 第 40 页｜OCR 原文：`Paneer`｜怀疑点：OCR 平均置信度 14 偏低
+- 第 40 页｜OCR 原文：`a SLL EE WE`｜怀疑点：OCR 平均置信度 36 偏低
+- 第 41 页｜OCR 原文：`AV=Vi laa’)(tz—ty)(3-11)`｜怀疑点：括号不成对
+- 第 42 页｜OCR 原文：`q=360 LU to)(3-13)`｜怀疑点：括号不成对
+- 第 42 页｜OCR 原文：`T h`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 42 页｜OCR 原文：`hth=K——Lbesn.1/°C;`｜怀疑点：OCR 平均置信度 43 偏低
+- 第 43 页｜OCR 原文：`es WEA BREATHE.He.Ba`｜怀疑点：OCR 平均置信度 26 偏低；含疑似 OCR 错读的字母串
+- 第 47 页｜OCR 原文：`en=galt)—Pato)(4-1)`｜怀疑点：括号不成对
+- 第 48 页｜OCR 原文：`Ean(tsto)=pan(t)—Patt)+pa Co)—das(to)+oe)—op(to)`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
+- 第 48 页｜OCR 原文：`Equ(toto)=Coan(t)—pa)+op)|—Egan Cto)—ba(to)+bs(to)]`｜怀疑点：括号不成对
+- 第 48 页｜OCR 原文：`=fan(t)—fan(to)`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 49 页｜OCR 原文：`(by Eape(t9t1 to)=ean(t)+ene C21)+eee(tr)+ena(to)`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 49 页｜OCR 原文：`Engc Ctsty oto)=eap(t)+enc(to)+ca(to)`｜怀疑点：括号不成对
+- 第 49 页｜OCR 原文：`€an(to)t+enc(tp)4-eca ble)=0>a`｜怀疑点：括号不成对
+- 第 49 页｜OCR 原文：`Ease(tot)9t2)=eag(t)-exp(te)=Eng listo)`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对
+- 第 49 页｜OCR 原文：`A Si ur SSRN COLI 4-6).GME 4-6(ad.ae`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
+- 第 49 页｜OCR 原文：`Eng Cyto)+Eon t sto)=eay(t)+ep,(to)=Eau(toto)a`｜怀疑点：括号不成对
+- 第 50 页｜OCR 原文：`Eng(tt st2)+Epp(te ts)=enn(t))+ena C2)+ea(te)+epa(tg)`｜怀疑点：括号不成对
+- 第 50 页｜OCR 原文：`=e€ap(t,)+epa Cty)`｜怀疑点：括号不成对
+- 第 50 页｜OCR 原文：`=Eng ty ot3)`｜怀疑点：OCR 平均置信度 27 偏低；括号不成对
+- 第 51 页｜OCR 原文：`s spe+SNCF o.018`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 51 页｜OCR 原文：`KPCA`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 51 页｜OCR 原文：`KPCB`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 55 页｜OCR 原文：`curt soon 1998)T 4278 08 1.0 ooo`｜怀疑点：括号不成对
+- 第 57 页｜OCR 原文：`AHERN AT ER er.ER ERKEA SHA EEA 40%,50%,60%=H,EM`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
+- 第 59 页｜OCR 原文：`THT Str sid TFT TFT`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 65 页｜OCR 原文：`R,=R,[1+At+Be?+C3¢—100)](4-6)`｜怀疑点：括号不成对
+- 第 65 页｜OCR 原文：`1o-7""C-2,C=—4.18310#C,`｜怀疑点：OCR 平均置信度 6 偏低
+- 第 65 页｜OCR 原文：`107°C 2,C=2.805X 10°C,`｜怀疑点：OCR 平均置信度 1 偏低
+- 第 66 页｜OCR 原文：`RARER)ec)100 Aw to.006 1885|E0001 850 850=+t(0.3`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
+- 第 67 页｜OCR 原文：`AREA.Sa`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
+- 第 70 页｜OCR 原文：`Ry=Rye!(FD(4-14)`｜怀疑点：括号不成对
+- 第 71 页｜OCR 原文：`BR 4-22 ioe LA TE`｜怀疑点：OCR 平均置信度 37 偏低
+- 第 71 页｜OCR 原文：`eS eo`｜怀疑点：OCR 平均置信度 13 偏低
+- 第 74 页｜OCR 原文：`Af nse Ay`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 77 页｜OCR 原文：`T=Ro Ra+Re+Rw人`｜怀疑点：OCR 平均置信度 25 偏低
+- 第 80 页｜OCR 原文：`FH K Bey“ORME”,EER,以改变WD,HE Ry=A a`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 83 页｜OCR 原文：`R=BR+R+R RTD ED Ro Re)6-9`｜怀疑点：OCR 平均置信度 18 偏低；括号不成对
+- 第 84 页｜OCR 原文：`R=RR+R[be SRL Salter(Beh)`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
+- 第 85 页｜OCR 原文：`五(R:+R+C+o+le=(Rs+T+R,+0)+he(5-15)`｜怀疑点：括号不成对
+- 第 85 页｜OCR 原文：`L(Re+R)4+T+0)+1ot=1,(R3+C+R,4+0+ht(5-17)`｜怀疑点：OCR 平均置信度 29 偏低
+- 第 85 页｜OCR 原文：`由于R=R.,BOPEMMMWA b=I2,K-17 WHER:`｜怀疑点：OCR 平均置信度 40 偏低；含疑似 OCR 错读的字母串
+- 第 85 页｜OCR 原文：`A X 2 S SS`｜怀疑点：OCR 平均置信度 23 偏低
+- 第 85 页｜OCR 原文：`Po Ro(Ri+Ry)Re FR)+RiR3(Rz+R)RRR+Rs)`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
+- 第 89 页｜OCR 原文：`RCUs`｜怀疑点：OCR 平均置信度 19 偏低
+- 第 90 页｜OCR 原文：`BL,DED ARAL LS a RHE=[i`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 93 页｜OCR 原文：`y=Kix,+Ki(22-1)+Kg(a3—2)++Ky,一Zr)(5-24)`｜怀疑点：括号不成对
+- 第 93 页｜OCR 原文：`Ta=kt`｜怀疑点：OCR 平均置信度 19 偏低
+- 第 95 页｜OCR 原文：`Us=(Ue+BtUs+RU—RUs)`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 95 页｜OCR 原文：`wy Uis`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 95 页｜OCR 原文：`=>gL[二`｜怀疑点：括号不成对
+- 第 95 页｜OCR 原文：`Ro]`｜怀疑点：OCR 平均置信度 25 偏低；括号不成对
+- 第 95 页｜OCR 原文：`UVa一apa=Ua`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 97 页｜OCR 原文：`其中，n=/e,b=,[EE`｜怀疑点：括号不成对
+- 第 98 页｜OCR 原文：`SS SS.SS ERS`｜怀疑点：OCR 平均置信度 22 偏低
+- 第 100 页｜OCR 原文：`T,-T,=—T)(6-2)`｜怀疑点：括号不成对
+- 第 101 页｜OCR 原文：`Bik`｜怀疑点：OCR 平均置信度 26 偏低
+- 第 101 页｜OCR 原文：`T,-T=Sn—7))(6-3)`｜怀疑点：括号不成对
+- 第 103 页｜OCR 原文：`aa—T,-1=O7',1,—7'=Gr"`｜怀疑点：OCR 平均置信度 29 偏低
+- 第 103 页｜OCR 原文：`Bilt,FAL rh FM EAL ROILE.CLR d;=0.5mm,dy=0.2mm,4p 33H TY=`｜怀疑点：OCR 平均置信度 31 偏低；含疑似 OCR 错读的字母串
+- 第 104 页｜OCR 原文：`eae ie ee ee`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 104 页｜OCR 原文：`=_—_—Y`｜怀疑点：OCR 平均置信度 19 偏低
+- 第 104 页｜OCR 原文：`a Xi7`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 105 页｜OCR 原文：`BOSS`｜怀疑点：OCR 平均置信度 29 偏低；含疑似 OCR 错读的字母串
+- 第 105 页｜OCR 原文：`at TIITIIIYSSS IIIS gy`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
+- 第 106 页｜OCR 原文：`to)a`｜怀疑点：OCR 平均置信度 18 偏低；括号不成对
+- 第 106 页｜OCR 原文：`Sec aa`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 108 页｜OCR 原文：`We 7[7 tha 1`｜怀疑点：括号不成对
+- 第 108 页｜OCR 原文：`LULL 00A`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
+- 第 108 页｜OCR 原文：`YRS SSN mae`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 108 页｜OCR 原文：`y)NS 2)canine)`｜怀疑点：OCR 平均置信度 38 偏低；括号不成对
+- 第 109 页｜OCR 原文：`My=cA 3(e172 W/m!(7-1)`｜怀疑点：括号不成对
+- 第 109 页｜OCR 原文：`My=[Mada(7-4)`｜怀疑点：括号不成对
+- 第 110 页｜OCR 原文：`ee ATOR NUTT`｜怀疑点：OCR 平均置信度 16 偏低；含疑似 OCR 错读的字母串
+- 第 110 页｜OCR 原文：`=oT*W/m 7-5)ATL NNN`｜怀疑点：括号不成对
+- 第 110 页｜OCR 原文：`W/Gn+K).5 ys SN`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
+- 第 110 页｜OCR 原文：`MMR`｜怀疑点：OCR 平均置信度 0 偏低
+- 第 110 页｜OCR 原文：`wa i`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 111 页｜OCR 原文：`op ae(7-13)`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 112 页｜OCR 原文：`=o,`｜怀疑点：OCR 平均置信度 20 偏低
+- 第 112 页｜OCR 原文：`:Lig=cea oak ta`｜怀疑点：OCR 平均置信度 38 偏低
+- 第 112 页｜OCR 原文：`Pot a And(7-14)`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 113 页｜OCR 原文：`ayy LU Uh fe GIN BL.PE GiB Be HE ty fi MY BE IK A=`｜怀疑点：OCR 平均置信度 36 偏低
+- 第 116 页｜OCR 原文：`Boe RGM RA AAR 109`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 116 页｜OCR 原文：`IMIR.`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 116 页｜OCR 原文：`M=eoT',My)=oT}`｜怀疑点：括号不成对
+- 第 116 页｜OCR 原文：`STE AEE my TE ES PE A ES A RB,=|yf`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 117 页｜OCR 原文：`Luts=cory se`｜怀疑点：OCR 平均置信度 37 偏低
+- 第 117 页｜OCR 原文：`FoR TT hy(7-17)`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 117 页｜OCR 原文：`aly 3)`｜怀疑点：OCR 平均置信度 9 偏低；括号不成对
+- 第 118 页｜OCR 原文：`a me`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 118 页｜OCR 原文：`Ref]1`｜怀疑点：括号不成对
+- 第 118 页｜OCR 原文：`Ri]25 9`｜怀疑点：括号不成对
+- 第 121 页｜OCR 原文：`CRUE)R`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
+- 第 121 页｜OCR 原文：`Dt=U,VARFom+Hz?«Wo`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 122 页｜OCR 原文：`=,HRM es`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 122 页｜OCR 原文：`Seen nse ee EEC`｜怀疑点：OCR 平均置信度 21 偏低
+- 第 122 页｜OCR 原文：`enumerates.Nl`｜怀疑点：OCR 平均置信度 9 偏低
+- 第 122 页｜OCR 原文：`=ol LIA ETT GAT`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 124 页｜OCR 原文：`Ly=ehn(Te)+b(T.)=ela(Ts)+—aL(Ty)(7-18)`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 124 页｜OCR 原文：`AA Ar AAS`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 124 页｜OCR 原文：`Vz=Avhod*(rile)Ken(Todda+C1 a)|Plu T.IAR]+e.)Plu(T.d4}`｜怀疑点：OCR 平均置信度 27 偏低；括号不成对
+- 第 124 页｜OCR 原文：`T,={4[27:Gone`｜怀疑点：括号不成对
+- 第 126 页｜OCR 原文：`JRE BAEK aE`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
+- 第 127 页｜OCR 原文：`本也h—UNE PERE,b=the);`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
+- 第 127 页｜OCR 原文：`nf=mA`｜怀疑点：OCR 平均置信度 21 偏低
+- 第 127 页｜OCR 原文：`Ap=pi—fp=uth)一pg一旋+L)一pz)g(8-2)`｜怀疑点：括号不成对
+- 第 131 页｜OCR 原文：`Re 7 fl A FT LA BE ON LT`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 132 页｜OCR 原文：`hf LE.`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 133 页｜OCR 原文：`BAK.`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 134 页｜OCR 原文：`v ars(Crh`｜怀疑点：OCR 平均置信度 33 偏低；括号不成对
+- 第 134 页｜OCR 原文：`EAA Ht`｜怀疑点：OCR 平均置信度 11 偏低
+- 第 134 页｜OCR 原文：`Re)FURR Se EF AES Bl ETRE`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 135 页｜OCR 原文：`aN YY eran rte ream mmnrs.`｜怀疑点：OCR 平均置信度 18 偏低
+- 第 135 页｜OCR 原文：`wy CURT ARNE.IRA HBR IE ERR`｜怀疑点：OCR 平均置信度 36 偏低；含疑似 OCR 错读的字母串
+- 第 135 页｜OCR 原文：`PY ae`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 137 页｜OCR 原文：`OFEF SS`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 137 页｜OCR 原文：`we To 1`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 137 页｜OCR 原文：`;=a g A Sb mA—ke,FO`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 138 页｜OCR 原文：`a 8 FB A so BH=A awe`｜怀疑点：OCR 平均置信度 38 偏低
+- 第 138 页｜OCR 原文：`ce i oe ne`｜怀疑点：OCR 平均置信度 16 偏低
+- 第 138 页｜OCR 原文：`A[nd Peele oe ibe`｜怀疑点：OCR 平均置信度 17 偏低；括号不成对
+- 第 138 页｜OCR 原文：`ey 8 es`｜怀疑点：OCR 平均置信度 13 偏低
+- 第 138 页｜OCR 原文：`=,ACE Hea`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 138 页｜OCR 原文：`A J JR CA HFEF BA BT`｜怀疑点：OCR 平均置信度 37 偏低；含疑似 OCR 错读的字母串
+- 第 139 页｜OCR 原文：`att p BARE PRES oe BELA`｜怀疑点：OCR 平均置信度 23 偏低；含疑似 OCR 错读的字母串
+- 第 139 页｜OCR 原文：`En=UB(8-1D`｜怀疑点：括号不成对
+- 第 139 页｜OCR 原文：`JR SAS IRAR HBA AOR NBA IEE B ARIE EL`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
+- 第 140 页｜OCR 原文：`alg ARR`｜怀疑点：OCR 平均置信度 8 偏低
+- 第 140 页｜OCR 原文：`sea人=SLY 4)Cit`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
+- 第 140 页｜OCR 原文：`H BAT 1aG em F`｜怀疑点：OCR 平均置信度 33 偏低
+- 第 140 页｜OCR 原文：`RAE.`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 140 页｜OCR 原文：`B.PRSAXHMRRRRAEE.ANCETCEKERER.CMBR.HM`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
+- 第 141 页｜OCR 原文：`BLL FRESE AR BIE RE`｜怀疑点：OCR 平均置信度 28 偏低；含疑似 OCR 错读的字母串
+- 第 141 页｜OCR 原文：`的力Fs BITS.PAR AL Ma=)`｜怀疑点：OCR 平均置信度 42 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 141 页｜OCR 原文：`fabs tang ARLE HE Tig BR UE ORR TST`｜怀疑点：OCR 平均置信度 27 偏低；含疑似 OCR 错读的字母串
+- 第 143 页｜OCR 原文：`LITT 77-TI)Laat Ad,=30 YO)Bop=Kip`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 143 页｜OCR 原文：`RRR AEs`｜怀疑点：OCR 平均置信度 7 偏低
+- 第 143 页｜OCR 原文：`ABR EB`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 143 页｜OCR 原文：`bdo=Bop=Kip 13)`｜怀疑点：OCR 平均置信度 25 偏低；括号不成对
+- 第 143 页｜OCR 原文：`Q=Ky(8-14)`｜怀疑点：OCR 平均置信度 33 偏低
+- 第 143 页｜OCR 原文：`oo et Get(Se)+AB)te](8-16)`｜怀疑点：括号不成对
+- 第 144 页｜OCR 原文：`ey=LiAdslde)|5 100%=|Ady/dy|X 100%(8-20)`｜怀疑点：括号不成对
+- 第 144 页｜OCR 原文：`c=G49+(ZH)+(GE)+]`｜怀疑点：OCR 平均置信度 26 偏低；括号不成对
+- 第 144 页｜OCR 原文：`AC=C,—Cu=Cf 2 M42+-2(A40)"+.)`｜怀疑点：括号不成对
+- 第 144 页｜OCR 原文：`e=2{1+(2)+(Ft)+](8-21)`｜怀疑点：括号不成对
+- 第 145 页｜OCR 原文：`<=ea)|x 100%=(a%)"x 100%(8-23)`｜怀疑点：括号不成对
+- 第 145 页｜OCR 原文：`Gre,(Gah de tau)!(G,ad tae bade)=doe=Ket`｜怀疑点：OCR 平均置信度 26 偏低
+- 第 146 页｜OCR 原文：`|||Fall]=1||`｜怀疑点：括号不成对
+- 第 146 页｜OCR 原文：`|1 1é{]”t z a=|`｜怀疑点：括号不成对
+- 第 146 页｜OCR 原文：`perf#iL|“=|`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 146 页｜OCR 原文：`I a`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 147 页｜OCR 原文：`it Spear`｜怀疑点：OCR 平均置信度 18 偏低
+- 第 147 页｜OCR 原文：`See a I 6`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 148 页｜OCR 原文：`Ks E CN ca`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 148 页｜OCR 原文：`“4D.Ds S58Rt,[ARR T=>R,//}-----上_，`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
+- 第 148 页｜OCR 原文：`U,=WER Rs)1 ReRs)Tn Ar`｜怀疑点：OCR 平均置信度 33 偏低；括号不成对
+- 第 148 页｜OCR 原文：`=+1)eRe\`｜怀疑点：括号不成对
+- 第 148 页｜OCR 原文：`RR,RR)=(hh+hoR ER`｜怀疑点：OCR 平均置信度 18 偏低
+- 第 150 页｜OCR 原文：`Rea C.+Cy Ci.+Ca`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 151 页｜OCR 原文：`|GB Key+y+B=ec+24)+2(8-41)`｜怀疑点：OCR 平均置信度 32 偏低；括号不成对
+- 第 154 页｜OCR 原文：`pod yE iE=`｜怀疑点：OCR 平均置信度 20 偏低
+- 第 155 页｜OCR 原文：`I RW ERIK.RB`｜怀疑点：OCR 平均置信度 42 偏低；含疑似 OCR 错读的字母串
+- 第 155 页｜OCR 原文：`mein Vey N(UB ERS.eFC ER`｜怀疑点：括号不成对
+- 第 155 页｜OCR 原文：`Ry kh JB VC EAE SE`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 164 页｜OCR 原文：`SAT.(RUF Rb KE Mh Ee eT ET`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
+- 第 164 页｜OCR 原文：`pam oo`｜怀疑点：OCR 平均置信度 19 偏低
+- 第 169 页｜OCR 原文：`LPR`｜怀疑点：OCR 平均置信度 36 偏低
+- 第 169 页｜OCR 原文：`AAA Vi AN`｜怀疑点：OCR 平均置信度 32 偏低
+- 第 169 页｜OCR 原文：`AT as WW`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 169 页｜OCR 原文：`PFA G FF 7 RD.`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 170 页｜OCR 原文：`d=ata Pam(9-3)`｜怀疑点：OCR 平均置信度 38 偏低
+- 第 171 页｜OCR 原文：`10 05 9(2)0=Um 1(F)](9-6)`｜怀疑点：括号不成对
+- 第 171 页｜OCR 原文：`KBB RF te ABE Di EE`｜怀疑点：OCR 平均置信度 29 偏低
+- 第 172 页｜OCR 原文：`v=tm(1)(9-7)`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 172 页｜OCR 原文：`RHP OWE.`｜怀疑点：OCR 平均置信度 5 偏低
+- 第 174 页｜OCR 原文：`f=Sey=fay《9-12)`｜怀疑点：括号不成对
+- 第 176 页｜OCR 原文：`m=1—2)4 f=(4)+aresin”二(9-17)`｜怀疑点：OCR 平均置信度 38 偏低；括号不成对
+- 第 176 页｜OCR 原文：`gy=Py=a(1-125 5 et(9-21)`｜怀疑点：OCR 平均置信度 42 偏低；括号不成对
+- 第 177 页｜OCR 原文：`ta)`｜怀疑点：OCR 平均置信度 31 偏低；括号不成对
+- 第 178 页｜OCR 原文：`wo BEBE RET AY FABLE`｜怀疑点：OCR 平均置信度 41 偏低；含疑似 OCR 错读的字母串
+- 第 180 页｜OCR 原文：`f=Saeco**](9-32)`｜怀疑点：括号不成对
+- 第 181 页｜OCR 原文：`APS ee Se GE A Bs GE ak Hs HS A`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 181 页｜OCR 原文：`或wy=[22(£)tom jar(9-40)`｜怀疑点：括号不成对
+- 第 181 页｜OCR 原文：`ak HERBIER,R=,FMT LH 9-3。`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 182 页｜OCR 原文：`fete Lier PIM eee HG Getto Ett d)`｜怀疑点：OCR 平均置信度 17 偏低；括号不成对
+- 第 182 页｜OCR 原文：`BLIGE AES eH BARA.AGS SU HE KL eR wae Oa`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
+- 第 183 页｜OCR 原文：`v=(1一e)[oe(9-48)`｜怀疑点：括号不成对
+- 第 184 页｜OCR 原文：`mee Mh`｜怀疑点：OCR 平均置信度 33 偏低
+- 第 185 页｜OCR 原文：`|+=芝`｜怀疑点：OCR 平均置信度 21 偏低
+- 第 185 页｜OCR 原文：`XH ARE`｜怀疑点：OCR 平均置信度 37 偏低
+- 第 185 页｜OCR 原文：`a ee ee ee ee wv`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 186 页｜OCR 原文：`ay=Aa,[Zap(9-52)||74a`｜怀疑点：括号不成对
+- 第 186 页｜OCR 原文：`a=KKK,SS`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 187 页｜OCR 原文：`In=f(D?—a’up(9-54)`｜怀疑点：括号不成对
+- 第 188 页｜OCR 原文：`NHK.PEPSI AE.RE 2`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
+- 第 189 页｜OCR 原文：`被测液体wy=ac,[E[OOP`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
+- 第 189 页｜OCR 原文：`av=din)Oe(9-60)`｜怀疑点：括号不成对
+- 第 189 页｜OCR 原文：`BETH gh.gy ABE LORE EAI OA BU Za HE ABS A BALE Pa BE`｜怀疑点：OCR 平均置信度 33 偏低；含疑似 OCR 错读的字母串
+- 第 190 页｜OCR 原文：`Ww=eae|e[Pa y~,/®[2 Fab/`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
+- 第 190 页｜OCR 原文：`SA oo.pS ATER ERAS F EE`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 190 页｜OCR 原文：`RIA SS Ror`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 191 页｜OCR 原文：`sth U Fe a OU AE ht HERS`｜怀疑点：OCR 平均置信度 21 偏低；含疑似 OCR 错读的字母串
+- 第 191 页｜OCR 原文：`ts=`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 192 页｜OCR 原文：`=|pce`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 192 页｜OCR 原文：`PF oa`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 192 页｜OCR 原文：`e=ml1t+Alt—2)](9-66)`｜怀疑点：括号不成对
+- 第 192 页｜OCR 原文：`Gm=PFy一gypo[1十Bi—£9]=aypo+qypoPlto—t)(9-67)`｜怀疑点：括号不成对
+- 第 193 页｜OCR 原文：`|am=ly=eK 4)"=K J Bp=K 4]Atpo 5=C[ap F(9-71)`｜怀疑点：括号不成对
+- 第 193 页｜OCR 原文：`A C.—BR,C.=K,/0 Do’`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 193 页｜OCR 原文：`oot`｜怀疑点：OCR 平均置信度 6 偏低
+- 第 193 页｜OCR 原文：`SCH mn IRI LTE As`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 194 页｜OCR 原文：`rrwimecnonisnee coma|=|`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 194 页｜OCR 原文：`e=f(6 APs pisk)`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 194 页｜OCR 原文：`d,=dm[1+AG一20)](9-75)`｜怀疑点：括号不成对
+- 第 195 页｜OCR 原文：`p=NAGA ph(9-78)`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 195 页｜OCR 原文：`i a`｜怀疑点：OCR 平均置信度 16 偏低
+- 第 197 页｜OCR 原文：`a a`｜怀疑点：OCR 平均置信度 24 偏低
+- 第 199 页｜OCR 原文：`if FLERE E和圆简形厚度e AHERLA,E=(0.02~0.05)`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 199 页｜OCR 原文：`ZN C1)AER ADR(ELS Tah A EECA HE`｜怀疑点：OCR 平均置信度 31 偏低；含疑似 OCR 错读的字母串
+- 第 199 页｜OCR 原文：`B=(©.02~0.05)Ds 0,RATA ee OA,(PERF`｜怀疑点：OCR 平均置信度 38 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 199 页｜OCR 原文：`ae eee SSE MEE Ye MeO OF D=50`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 200 页｜OCR 原文：`aL=[o.2—(22828 0.5225)"la(0-1)`｜怀疑点：括号不成对
+- 第 200 页｜OCR 原文：`SRARTOEARL,WUE E Nee 0.1D。当8B<0.5 HY,r1=0.2d-£0.02d,`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 200 页｜OCR 原文：`re=4£0.08d 4 920.5 if,ry=0.2d+£0.006d,r=F+0.01d.`｜怀疑点：OCR 平均置信度 36 偏低
+- 第 201 页｜OCR 原文：`S EVES Ii ASE.HEFL TEI AE`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
+- 第 201 页｜OCR 原文：`YY ARSED HE a PE`｜怀疑点：OCR 平均置信度 29 偏低；含疑似 OCR 错读的字母串
+- 第 201 页｜OCR 原文：`F203 g=4~10mm RSP LETHE Z)=25.4mm,下游`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 203 页｜OCR 原文：`SDSS ce`｜怀疑点：OCR 平均置信度 0 偏低；含疑似 OCR 错读的字母串
+- 第 203 页｜OCR 原文：`jw[=[neo ale fe feof`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
+- 第 204 页｜OCR 原文：`P+FB tag re(10-2)`｜怀疑点：OCR 平均置信度 32 偏低
+- 第 205 页｜OCR 原文：`q=ad?[zap=Ed’[=a do-1)`｜怀疑点：OCR 平均置信度 31 偏低；括号不成对
+- 第 205 页｜OCR 原文：`dn=-7 XE v瑟太一a 2 gD/2m Mp(10-12)`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 205 页｜OCR 原文：`=Cap[2,,-Co/2_`｜怀疑点：括号不成对
+- 第 205 页｜OCR 原文：`qv一ae Ed?[ap=ac p°D?[ap(10-15)`｜怀疑点：括号不成对
+- 第 206 页｜OCR 原文：`*tF DAID/2 RR,L’1=1,L’,=0.47,HF L120.433 3，因此pt 1g")`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
+- 第 206 页｜OCR 原文：`e=1—(0.41+0.3581(10-18)`｜怀疑点：括号不成对
+- 第 207 页｜OCR 原文：`HERE TANTEI`｜怀疑点：OCR 平均置信度 11 偏低；含疑似 OCR 错读的字母串
+- 第 207 页｜OCR 原文：`HR HI`｜怀疑点：OCR 平均置信度 32 偏低
+- 第 207 页｜OCR 原文：`EH LER JUTE NTN`｜怀疑点：OCR 平均置信度 19 偏低；含疑似 OCR 错读的字母串
+- 第 207 页｜OCR 原文：`Tit 21M arommnensnitomms 058 ns 07`｜怀疑点：OCR 平均置信度 32 偏低
+- 第 207 页｜OCR 原文：`oer Ou Pri ou Lo IERIE`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
+- 第 207 页｜OCR 原文：`oss LL PERSE Eto 05 ost nels`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
+- 第 207 页｜OCR 原文：`sf 2 SH`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 207 页｜OCR 原文：`CTT ea ny`｜怀疑点：OCR 平均置信度 25 偏低
+- 第 207 页｜OCR 原文：`oos UI CHR He 02`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 207 页｜OCR 原文：`OSH NERDY sma-ac[TTTTTT`｜怀疑点：OCR 平均置信度 29 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 207 页｜OCR 原文：`eos Pee Tn 2 vo te PT`｜怀疑点：OCR 平均置信度 24 偏低
+- 第 207 页｜OCR 原文：`ott HE of tL`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 208 页｜OCR 原文：`Aw=(1—Bap(10-21)`｜怀疑点：括号不成对
+- 第 210 页｜OCR 原文：`Aa ede Sto Bp`｜怀疑点：OCR 平均置信度 0 偏低
+- 第 210 页｜OCR 原文：`PEE AMA Co=C.o,Bl 8一0.637 83,BiRRHRAKM MRAM C...`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 211 页｜OCR 原文：`A C,‘|=[esse 0.60329|=6.5X10°<5xX 10>`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
+- 第 211 页｜OCR 原文：`cit L`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 211 页｜OCR 原文：`RK c=1.3,`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 212 页｜OCR 原文：`Ap=APnne(Gmuch/Gnumax)?=210 X 103 X(2ee=134.4 x 103(Pa)`｜怀疑点：括号不成对
+- 第 213 页｜OCR 原文：`8=(1+37)`｜怀疑点：OCR 平均置信度 43 偏低
+- 第 213 页｜OCR 原文：`a.=D.(TF x)`｜怀疑点：OCR 平均置信度 26 偏低
+- 第 213 页｜OCR 原文：`(1)第一步:WORE Co=0.95,eo=0.99,AULA`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 213 页｜OCR 原文：`则A=(l+x2)一[+=0.65748`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
+- 第 213 页｜OCR 原文：`ve.{i=(1-228).1]`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
+- 第 214 页｜OCR 原文：`a=(1+34)°°=[+=0.657 04`｜怀疑点：括号不成对
+- 第 214 页｜OCR 原文：`Cz=0.990 0—0.226 2B41一(0.00175甩2一0.003 3 my(go ye`｜怀疑点：括号不成对
+- 第 214 页｜OCR 原文：`2=O.»226 Beh”(0.001 TSBe!—0-008 3B)Rena`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 214 页｜OCR 原文：`e=9(1 pi)(-*a)Apa 1—p'(1—92s)`｜怀疑点：OCR 平均置信度 16 偏低
+- 第 214 页｜OCR 原文：`h&=(1+x3)=(1+qq7eaR)一0.65700`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 214 页｜OCR 原文：`C=0.990 0—0.226 22,¢!—(0.001 754%—0.003 3 r(guy"`｜怀疑点：括号不成对
+- 第 214 页｜OCR 原文：`x(Xi`｜怀疑点：括号不成对
+- 第 214 页｜OCR 原文：`mat)`｜怀疑点：OCR 平均置信度 32 偏低；括号不成对
+- 第 215 页｜OCR 原文：`HE B=0.65,EWRUSS—BH IE 90°85,RUSS—BEE ae A Pe BL`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
+- 第 215 页｜OCR 原文：`a=[(E)+(2)+(72a)(B)+(六)(学)+4(@)+48)]`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
+- 第 216 页｜OCR 原文：`EATERY 95 YN Ais EMOTE`｜怀疑点：OCR 平均置信度 29 偏低；含疑似 OCR 错读的字母串
+- 第 216 页｜OCR 原文：`‘se=ZS66 5 100%=0.67%`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 216 页｜OCR 原文：`coc AE LHC RL 5`｜怀疑点：OCR 平均置信度 26 偏低
+- 第 217 页｜OCR 原文：`==séWF MEOH,4 B>0.6 HT,AF`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 217 页｜OCR 原文：`%40.1%,%—+0.2%,2a=+1.0%`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 217 页｜OCR 原文：`be=[(E)+(2)+(ge)(B)+(aa)(8)+3(8)+4 2]`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 217 页｜OCR 原文：`=[0.9+0.02+(79 ge7 oF)0.28+(9-570)`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
+- 第 218 页｜OCR 原文：`©=1—(0.484+1.548 eb(&=+2.5 92%)(10-28)`｜怀疑点：括号不成对
+- 第 219 页｜OCR 原文：`Ie isms`｜怀疑点：OCR 平均置信度 13 偏低
+- 第 219 页｜OCR 原文：`A Le 5`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 219 页｜OCR 原文：`Ry ae`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 223 页｜OCR 原文：`sat H=/\a==ne`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 224 页｜OCR 原文：`go)PLZ`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
+- 第 225 页｜OCR 原文：`OZ Doken_L.ag DAM RA CEE A LOE A`｜怀疑点：OCR 平均置信度 24 偏低
+- 第 226 页｜OCR 原文：`i SURE SMR kK 8 6S OQ EP`｜怀疑点：OCR 平均置信度 36 偏低；含疑似 OCR 错读的字母串
+- 第 226 页｜OCR 原文：`Apo=Leig—Hoeg—(L—Hose多了1 7 BEEBE a`｜怀疑点：OCR 平均置信度 40 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 227 页｜OCR 原文：`=COPS.2 Pease rence cae`｜怀疑点：OCR 平均置信度 16 偏低；含疑似 OCR 错读的字母串
+- 第 227 页｜OCR 原文：`=((L—Dp,+bale—CHop,;`｜怀疑点：括号不成对
+- 第 227 页｜OCR 原文：`=L(p,—pg—lp,—pg#`｜怀疑点：括号不成对
+- 第 228 页｜OCR 原文：`Abu=(L—Dre+oat—Hopes—(L—Hoe(11-8)`｜怀疑点：括号不成对
+- 第 228 页｜OCR 原文：`CL—Deve 8—Howe—CL—Ho peg=CL—L005 8—Hopwsg—(L—Ho psg`｜怀疑点：括号不成对
+- 第 228 页｜OCR 原文：`Ap=(L—D pws+hag—Lose(11-10)`｜怀疑点：括号不成对
+- 第 228 页｜OCR 原文：`L=Sy FO(11-117`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
+- 第 228 页｜OCR 原文：`EPIRA,Aps=pse—035 3 Apv一ore一ou。`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 228 页｜OCR 原文：`Ap=Abs—AH(ou—pf=Le—pe—ow—pad&—Hp—pe`｜怀疑点：括号不成对
+- 第 228 页｜OCR 原文：`1—Mena pede+Loy=pag—Ap(1-13)`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 228 页｜OCR 原文：`KA pep.Pe LAPD F AK 5 REE`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
+- 第 228 页｜OCR 原文：`(pw—pg=Ki—Kip`｜怀疑点：括号不成对
+- 第 229 页｜OCR 原文：`五一开关2=“Ki—Kip C1-14)`｜怀疑点：括号不成对
+- 第 229 页｜OCR 原文：`a p`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 229 页｜OCR 原文：`=77 tf`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 229 页｜OCR 原文：`Ap=pi—p-=Low~[CH+AD vg+(L—Hy—AMD pg|`｜怀疑点：括号不成对
+- 第 229 页｜OCR 原文：`=(L—Hy—AA)(pw—eB`｜怀疑点：括号不成对
+- 第 229 页｜OCR 原文：`Ap’一办一办=Lipsg—Lipsg=Li(oe—ps8`｜怀疑点：括号不成对
+- 第 230 页｜OCR 原文：`ST We PUL IE Hr EAL BOP GEE ST`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 230 页｜OCR 原文：`Tay ST AA A AAAS.Loe`｜怀疑点：OCR 平均置信度 34 偏低；含疑似 OCR 错读的字母串
+- 第 230 页｜OCR 原文：`Eg Doe ae pee woe fn XS`｜怀疑点：OCR 平均置信度 25 偏低
+- 第 230 页｜OCR 原文：`HES BETA LAH if ERE Tt Ii`｜怀疑点：OCR 平均置信度 17 偏低；含疑似 OCR 错读的字母串
+- 第 230 页｜OCR 原文：`Ap=pi p-=(L-—mMag+mows—Howg—(L—Dosg(11-16)`｜怀疑点：括号不成对
+- 第 230 页｜OCR 原文：`SO og FALE`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
+- 第 231 页｜OCR 原文：`名IGG Co RF]C=FE`｜怀疑点：OCR 平均置信度 29 偏低；括号不成对
+- 第 231 页｜OCR 原文：`NEXT`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 231 页｜OCR 原文：`BU Re`｜怀疑点：OCR 平均置信度 27 偏低
+- 第 232 页｜OCR 原文：`dd i`｜怀疑点：OCR 平均置信度 29 偏低
+- 第 232 页｜OCR 原文：`ty 2a`｜怀疑点：OCR 平均置信度 36 偏低
+- 第 234 页｜OCR 原文：`a=[ke(11-18)`｜怀疑点：括号不成对
+- 第 234 页｜OCR 原文：`Ho SBR`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 234 页｜OCR 原文：`a=2 Ate`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 234 页｜OCR 原文：`Il=Ihe“`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 236 页｜OCR 原文：`POS SHe“r=”Pee eae可`｜怀疑点：OCR 平均置信度 11 偏低
+- 第 236 页｜OCR 原文：`a I`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 238 页｜OCR 原文：`SATU.BeOS LOR Ce AE HH TT`｜怀疑点：OCR 平均置信度 27 偏低；含疑似 OCR 错读的字母串
+- 第 239 页｜OCR 原文：`sh R-—SK HR.R=8.315]Xmol«K);`｜怀疑点：括号不成对
+- 第 241 页｜OCR 原文：`SS RSS`｜怀疑点：OCR 平均置信度 15 偏低
+- 第 241 页｜OCR 原文：`SSS SSS`｜怀疑点：OCR 平均置信度 11 偏低
+- 第 241 页｜OCR 原文：`SUH suet ST ES`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 241 页｜OCR 原文：`meee ie`｜怀疑点：OCR 平均置信度 9 偏低
+- 第 243 页｜OCR 原文：`rie an`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 244 页｜OCR 原文：`Fe ENS FS ae ATR EAR Be 4 4 4 7`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 245 页｜OCR 原文：`R=BINT:2X pee SR=Hie aie—a)(2-4)`｜怀疑点：OCR 平均置信度 40 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 246 页｜OCR 原文：`Pew.SENSE`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
+- 第 248 页｜OCR 原文：`加=U 2 Beat i`｜怀疑点：OCR 平均置信度 25 偏低
+- 第 248 页｜OCR 原文：`UU U OD sire=|`｜怀疑点：OCR 平均置信度 33 偏低
+- 第 249 页｜OCR 原文：`nee 2 Bee AAR eR OE)`｜怀疑点：OCR 平均置信度 9 偏低；括号不成对
+- 第 249 页｜OCR 原文：`SEN RPO RS ATEN SS SOA ROR LE`｜怀疑点：OCR 平均置信度 28 偏低；含疑似 OCR 错读的字母串
+- 第 250 页｜OCR 原文：`wo MP Tow`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 250 页｜OCR 原文：`Z=Rit eta pike tel Le pe Fr|(13-4)`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 250 页｜OCR 原文：`式中Qo EARLE FR HE IE,Qo=`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
+- 第 252 页｜OCR 原文：`中入pi=ood7uF`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 252 页｜OCR 原文：`Ska abn cael`｜怀疑点：OCR 平均置信度 22 偏低
+- 第 252 页｜OCR 原文：`[ie=`｜怀疑点：括号不成对
+- 第 252 页｜OCR 原文：`O.1p1F O.1pF O`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 252 页｜OCR 原文：`(1)A=AURA.ER tae EB]op----------`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 252 页｜OCR 原文：`WAAL.RARER A.LE`｜怀疑点：OCR 平均置信度 34 偏低；含疑似 OCR 错读的字母串
+- 第 253 页｜OCR 原文：`PARE RE`｜怀疑点：OCR 平均置信度 27 偏低；含疑似 OCR 错读的字母串
+- 第 253 页｜OCR 原文：`lf]rab`｜怀疑点：OCR 平均置信度 8 偏低；括号不成对
+- 第 253 页｜OCR 原文：`|=INN`｜怀疑点：OCR 平均置信度 36 偏低
+- 第 253 页｜OCR 原文：`eT[EE`｜怀疑点：OCR 平均置信度 20 偏低；括号不成对
+- 第 253 页｜OCR 原文：`at ean em Eoin om)`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对
+- 第 254 页｜OCR 原文：`tos on`｜怀疑点：OCR 平均置信度 43 偏低
+- 第 255 页｜OCR 原文：`ob TOE`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 255 页｜OCR 原文：`f COMO Pte]aston`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
+- 第 255 页｜OCR 原文：`en eG ANVA`｜怀疑点：OCR 平均置信度 26 偏低；含疑似 OCR 错读的字母串
+- 第 256 页｜OCR 原文：`ome=f$[(2)+(£2)++(£4)]=[Estat+Stab e+Shad)`｜怀疑点：括号不成对
+- 第 256 页｜OCR 原文：`=JF(ait OF 4-4 0%)`｜怀疑点：OCR 平均置信度 33 偏低
+- 第 256 页｜OCR 原文：`um=[Rees+Rin)(13-10)`｜怀疑点：括号不成对
+- 第 257 页｜OCR 原文：`2=_=H AA RS(ETEK,TRALEE`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对；含疑似 OCR 错读的字母串
+- 第 257 页｜OCR 原文：`ie a STRESSORS HE REE AY TELE`｜怀疑点：OCR 平均置信度 22 偏低；含疑似 OCR 错读的字母串
+- 第 257 页｜OCR 原文：`tak=27]aa.fe)3 wi`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
+- 第 258 页｜OCR 原文：`E=—W mH`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 258 页｜OCR 原文：`v=ds_A$sinwt)=w$F coswt`｜怀疑点：括号不成对
+- 第 258 页｜OCR 原文：`Ene,dt=WBIS(13-13)`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 259 页｜OCR 原文：`—m©Re=CA(X,—Xs)+KG—Xo)(13-19)`｜怀疑点：括号不成对
+- 第 260 页｜OCR 原文：`RG=0.7,ao=15,WAPERBIAHA T一1/50s，经计算得`｜怀疑点：含疑似 OCR 错读的字母串
+- 第 260 页｜OCR 原文：`HG)="11.586 22"+0.659 22?(13-25)`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
+- 第 262 页｜OCR 原文：`HOF nH L|=`｜怀疑点：OCR 平均置信度 26 偏低
+- 第 263 页｜OCR 原文：`(=)BEN SSR FARRAR`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
+- 第 263 页｜OCR 原文：`LP)`｜怀疑点：OCR 平均置信度 0 偏低；括号不成对
+- 第 264 页｜OCR 原文：`K=Fx/LB`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 264 页｜OCR 原文：`AH fx Seni Ss`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 264 页｜OCR 原文：`fe)=KN()`｜怀疑点：括号不成对
+- 第 264 页｜OCR 原文：`Na)=Fons(O*)GQ-e"%)(3-32)`｜怀疑点：OCR 平均置信度 35 偏低；括号不成对
+- 第 264 页｜OCR 原文：`Wis)=Oy Lbs 7 TET(13-33)`｜怀疑点：括号不成对
+- 第 264 页｜OCR 原文：`At,B=K./K,Bit—TbH Wis),HB REN`｜怀疑点：OCR 平均置信度 16 偏低；括号不成对
+- 第 265 页｜OCR 原文：`即Wo)=—B(13-35)`｜怀疑点：括号不成对
+- 第 266 页｜OCR 原文：`ant 7 Te`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 266 页｜OCR 原文：`went TRS)aa`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
+- 第 271 页｜OCR 原文：`wol>[»[=|»[*[*[#|[»]@]™`｜怀疑点：OCR 平均置信度 0 偏低；括号不成对
+- 第 272 页｜OCR 原文：`of TwoToTeTaTeTw TwoTa`｜怀疑点：OCR 平均置信度 10 偏低
+- 第 272 页｜OCR 原文：`melee[=[*[«[*[*[le]`｜怀疑点：OCR 平均置信度 0 偏低；括号不成对
+- 第 272 页｜OCR 原文：`mole[etel*lel=[e[*=[#[=`｜怀疑点：OCR 平均置信度 3 偏低；括号不成对
+- 第 275 页｜OCR 原文：`Pd ed ea edie eed ak`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 275 页｜OCR 原文：`YE 0.1 5.0 15.0 20.0 25.0 30.0 CO)`｜怀疑点：括号不成对
+- 第 276 页｜OCR 原文：`soso 4 4 vos 6 oS OF S04 8 8`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 276 页｜OCR 原文：`se SSO 7.NS 4a aoe SS a`｜怀疑点：OCR 平均置信度 29 偏低
+- 第 276 页｜OCR 原文：`38 8=B&B gs S/s N@7 ee ee`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 276 页｜OCR 原文：`=+2 8 mH®81g 8 8¢es 5s 8`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 276 页｜OCR 原文：`人ao+a Cla=m+«©==@oOo一`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 276 页｜OCR 原文：`KEloloa@of[e=nun WwW-OG©ne 2`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
+- 第 276 页｜OCR 原文：`=~/|B S§SIs«os 6 6S KY mh x ec 6 6S&`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 276 页｜OCR 原文：`BlSsl|rt}eis==F x+ys+节+y+y+x¥`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 276 页｜OCR 原文：`a a«s a@on=oOo x 8 oc©&`｜怀疑点：OCR 平均置信度 45 偏低
+- 第 276 页｜OCR 原文：`o/%72 2*CO DP==OM Ww~~O09 NHN HK中`｜怀疑点：OCR 平均置信度 26 偏低
+- 第 276 页｜OCR 原文：`a fF OD GD oo DOD DUD UMD a DPD DPD DBD DH`｜怀疑点：OCR 平均置信度 31 偏低
+- 第 276 页｜OCR 原文：`fee(2 7 8 7 8 7 S S A x cs a Sb Ss`｜怀疑点：括号不成对
+- 第 276 页｜OCR 原文：`BMS)s-A a a Bo oe a a a AS A NN`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
+- 第 276 页｜OCR 原文：`Bre`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 276 页｜OCR 原文：`al@r]e7 Ss 8 2 8=S&S a SAN&a 2@&&`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`==]+2 2 q a©=o&©`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`>io oO+2=8 Oo=©qe— -`｜怀疑点：OCR 平均置信度 38 偏低
+- 第 277 页｜OCR 原文：`Elo ry rad tied=i a N a Ny Cel oo oe)i)+`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
+- 第 277 页｜OCR 原文：`&a 9 00 a Sr加Q ry Q fre)°=~`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对
+- 第 277 页｜OCR 原文：`its)Lol Y cp Oo©Oo n wo,CN a so n i=}`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`i nN Land wD oO ss a《0 Se Nn=)中tt`｜怀疑点：OCR 平均置信度 39 偏低；括号不成对
+- 第 277 页｜OCR 原文：`a oo&wo w st i)N bond i=)Q oo o Sy`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`N Nn a vet inl=i=}CD oO o i=]i=}+co`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`Ss&S 8 BS Ss=“&8&&BBS%28`｜怀疑点：OCR 平均置信度 43 偏低
+- 第 277 页｜OCR 原文：`i=][J Q Co o Q i=4 Oo oS[=己=][<3 oS`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
+- 第 277 页｜OCR 原文：`So=is o is}isi Oo Co is}is Co=i=)i=`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`S Q i=4 i=]oe i=]Q i=o So i}c=人加Q`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`o Oo o oO心o i=is)Co o So=Cc i=)`｜怀疑点：括号不成对
+- 第 277 页｜OCR 原文：`Pred`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 277 页｜OCR 原文：`=7 ee eS 7 2 2 Ss os as&s`｜怀疑点：OCR 平均置信度 35 偏低
+- 第 278 页｜OCR 原文：`a DO 6[CR CE`｜怀疑点：OCR 平均置信度 32 偏低；括号不成对
+- 第 278 页｜OCR 原文：`a oO oe ee`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 278 页｜OCR 原文：`CE>=mo mp Fs中&`｜怀疑点：OCR 平均置信度 40 偏低
+- 第 278 页｜OCR 原文：`rT)CC SS Se`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
+- 第 278 页｜OCR 原文：`B+Oo So&©©o ow Ss o@A 0 c=oo~`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 278 页｜OCR 原文：`x§—>3=3 j++>`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 278 页｜OCR 原文：`=A PD OC CGC oo on fF NOOSE UMM Co Of@DH CO`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
+- 第 278 页｜OCR 原文：`后a oe Se aS a=8`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 278 页｜OCR 原文：`no oOo se CB NN mo 7m©OS=nN—s*DB©BD`｜怀疑点：OCR 平均置信度 41 偏低
+- 第 278 页｜OCR 原文：`=z a©A NAN oo ae HOO ce 6s¥SCS Ss`｜怀疑点：OCR 平均置信度 42 偏低
+- 第 278 页｜OCR 原文：`Nn 9M CD CO rt[CR ES Nm HM lO`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
+- 第 278 页｜OCR 原文：`co 00S a gs eae`｜怀疑点：OCR 平均置信度 23 偏低
+- 第 278 页｜OCR 原文：`in oclUCmUmUNUUCUCNCLUWNN`｜怀疑点：OCR 平均置信度 9 偏低；含疑似 OCR 错读的字母串
+- 第 278 页｜OCR 原文：`wo a NN=Oo fF`｜怀疑点：OCR 平均置信度 43 偏低
+- 第 279 页｜OCR 原文：`中oD&O©只=mem Oo DOD OUD~o©Db WwW`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 279 页｜OCR 原文：`SS MSN 7M OF Se st mp 6 6`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 279 页｜OCR 原文：`Q~29 8S FH oO Oo H=©o MP WwW 5`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 279 页｜OCR 原文：`fe NN NH MM OO SH ey oF Fm 8 lO>=CO`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 279 页｜OCR 原文：`eo a+o ve=©eo-e 0`｜怀疑点：OCR 平均置信度 39 偏低
+- 第 279 页｜OCR 原文：`Si/e=+B&B&aA 4 B@HK.::.|站`｜怀疑点：OCR 平均置信度 37 偏低
+- 第 279 页｜OCR 原文：`a=FS F 8 So FE 8i[s&8 8 S e/&`｜怀疑点：括号不成对
+- 第 280 页｜OCR 原文：`D=Dzo[1十Mptt一25)];d一dzo[1十Mu人一25)]`｜怀疑点：括号不成对
+- 第 280 页｜OCR 原文：`D=Dzo[1十Mp(一20)]id=dol 1+au(t—20)]`｜怀疑点：括号不成对
+- 第 280 页｜OCR 原文：`EEC LAT wo)`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
+- 第 280 页｜OCR 原文：`a a`｜怀疑点：OCR 平均置信度 29 偏低
+- 第 280 页｜OCR 原文：`Lows`｜怀疑点：OCR 平均置信度 33 偏低
+- 第 281 页｜OCR 原文：`FABLE B`｜怀疑点：OCR 平均置信度 39 偏低；含疑似 OCR 错读的字母串
+- 第 282 页｜OCR 原文：`=1.20`｜怀疑点：OCR 平均置信度 20 偏低
+- 第 282 页｜OCR 原文：`«=1.30`｜怀疑点：OCR 平均置信度 3 偏低
+- 第 282 页｜OCR 原文：`K=1.40`｜怀疑点：OCR 平均置信度 0 偏低
+- 第 282 页｜OCR 原文：`n=l.66`｜怀疑点：OCR 平均置信度 44 偏低
+- 第 284 页｜OCR 原文：`«=1.20`｜怀疑点：OCR 平均置信度 37 偏低
+- 第 284 页｜OCR 原文：`«=1.66`｜怀疑点：OCR 平均置信度 34 偏低
+- 第 285 页｜OCR 原文：`Rep=20 003g=80 Hy,—3%°`｜怀疑点：OCR 平均置信度 28 偏低
+- 第 286 页｜OCR 原文：`(对其他取东法|0.7|4 D=75mmit,+4%`｜怀疑点：括号不成对
+- 第 287 页｜OCR 原文：`CEB-64B wisest`｜怀疑点：OCR 平均置信度 30 偏低
+- 第 292 页｜OCR 原文：`LAH pe as,=2汪军`｜怀疑点：OCR 平均置信度 40 偏低
+
+## 表格未还原（31 条）
+
+- 第 23 页｜OCR 原文：`表2-2列出了不同显著性水平e及自由度，时，相应的上分布的置信系数上〈a,v)的`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 23 页｜OCR 原文：`表2-2 4分布的置信系数+(a,v)`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 26 页｜OCR 原文：`表2-3格拉布斯准则临界值T_(mn，o)`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 35 页｜OCR 原文：`表3-1 ITS一90定义的固定点`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 37 页｜OCR 原文：`表3-3 ITS—90与EPT—76以及ITS一90与IPTV一68之间的差值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 40 页｜OCR 原文：`表3-4列出一些测温仪表以及它们的工作原理。其中序号1一5是常用的测温仪表，`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 40 页｜OCR 原文：`表3-4温度计分类表`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 44 页｜OCR 原文：`表3-6液体压力式温产计常用工作液体的主要技术数据`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 44 页｜OCR 原文：`表3-7常用液体及其有关数据`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 51 页｜OCR 原文：`表4-1补偿导线的`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 55 页｜OCR 原文：`表4-2常用标准化热电偶简要`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 58 页｜OCR 原文：`表4-3 a缘材料`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 59 页｜OCR 原文：`表4-4热电偶用保护套管的材料`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 60 页｜OCR 原文：`表4-5对不同套管推荐的最高工作温度c`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 61 页｜OCR 原文：`表4-6铠装热电偶外径、热端形式与时间常数的关系`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 69 页｜OCR 原文：`表4-10铠装热电阻的时间常数、引出线直径和引出线电阻值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 78 页｜OCR 原文：`表5-1动圈表型号各节、各位的代号及意义`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 92 页｜OCR 原文：`表5-2系数乘法器SG671真值表`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 126 页｜OCR 原文：`表8-1各种压力单位的换算关系`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 127 页｜OCR 原文：`表8-2。`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 127 页｜OCR 原文：`表8-2常用封液在不同温度下的密度`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 164 页｜OCR 原文：`表8-5活塞式压力计的准确度等级AR。`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 166 页｜OCR 原文：`表8-6压力量值传递系统表`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 172 页｜OCR 原文：`表9-1光省管道速度分布公式中的二值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 172 页｜OCR 原文：`表9-2光滑管道中平均流速与最大流速之比及平均流速所在位置`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 172 页｜OCR 原文：`表9-3光滑管道中直径上的平均流速与最大流速之比`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 185 页｜OCR 原文：`表9-S各测点的权值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 186 页｜OCR 原文：`表9-5中互和L为矩形管道的高和宽。y和<z为测点在高和宽的方向上与管壁之间的`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 202 页｜OCR 原文：`表10-2节流件上下游侧的最小直管段长度`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 203 页｜OCR 原文：`表10-3孔板上游侧管道相对粗糙度上限`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+- 第 217 页｜OCR 原文：`表10-7 aim由此也可看出，被测介质参数改变对流`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+
