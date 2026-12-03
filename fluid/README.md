@@ -4,7 +4,9 @@
 
 - 上册《流体力学第三版上册（丁祖荣）》：54.8 MB / 266 页。
 - 下册《流体力学第三版下册（丁祖荣）》：102.6 MB / 299 页。
-- 两本都在本仓库 **Release v1.1** 的资产里（下册 102.6 MB 超 git 单文件 100 MB 上限，只能放 Release 资产；Release 资产上限 2 GB）。
+- 两本都在本仓库 **Release v1.1** 的资产里（下册 102.6 MB 超 git 单文件 100 MB 上限，只能放 Release 资产；Release 资产上限 2 GB）。资产文件名（注意：gh 上传中文文件名会变成 `default.pdf`，所以改用了英文名）：
+  - 上册：`fluid-mechanics-vol1-upper.pdf`（54,787,514 字节）— <https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.1/fluid-mechanics-vol1-upper.pdf>
+  - 下册：`fluid-mechanics-vol2-lower.pdf`（102,645,322 字节）— <https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.1/fluid-mechanics-vol2-lower.pdf>
 - 云盘文件夹「热工测量」（ID `149z-vp5MknU1XEoQuj9wTZgTzLCF5h0A`）里也有同名文件。
 
 ## 转制进度（截至 2026-12-03 17:32）
