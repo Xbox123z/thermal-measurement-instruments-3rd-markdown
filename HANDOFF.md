@@ -76,6 +76,8 @@
 
 ## 账号与额度
 
+- ⚠️ 接管 AI 备注（19:40–20:30）：②③成品已 push 到 GitHub main（commit def2cc6）；本执行环境无 Google Drive 凭据，四件成品（HTML×2 + PDF×2）尚未同步 Drive，下次有 Drive 环境时补传（文件夹「热工测量」`149z-vp5MknU1XEoQuj9wTZgTzLCF5h0A`）。
+
 - Google 账号 `z8463384@gmail.com`（Google AI Pro；Gemini 网页版 Neon；Arena.ai 同账号登录）。
 - agy CLI：`~/.local/bin/agy`（版本 1.5.17）。模型档位规则：带后缀的模型只接受与后缀完全一致的 `--effort`（如 `gemini-4-neon-xhigh` 只接受 `--effort xhigh`）；3 个 Orchestrator 模型不接受 `--effort`。省略 `--effort` 按后缀档位跑。
 - 额度（17:16 实测）：agy Gemini 14 个模型全活着（Neon XHigh/High/Medium/Low、Carbon High/Medium/Low、Hydrogen XHigh/High/Medium/Low、Orchestrator Neon/Carbon/Argon），Gemini 五小时额度仍 100%。Claude（第三方额度）Opus/Sonnet 429，报错 `Resets in 162h55m57s`（约 12 月 10 日重置），不要用。
