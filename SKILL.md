@@ -1,6 +1,6 @@
 # 学习 Skill：教科书转 Markdown + 习题解答规范
 
-> 本文件是给任何一个新开对话的 AI 看的：拿到本仓库地址，就按下面两套方法干活。已做成的例子：①电路邱关源第 6 版（仓库 `Xbox123z/circuit-qiu-6th-markdown`）；②传热学 28 题（本仓库 `heat-transfer/`）；③热工测量第 3 版（本仓库，教科书 Markdown + 两份习题做题包）。
+> 本文件是给任何一个新开对话的 AI 看的：拿到本仓库地址，就按下面两套方法干活。已做成的例子：①电路邱关源第 6 版（仓库 `Xbox123z/circuit-qiu-6th-markdown`）；②传热学 28 题（本仓库 `heat-transfer/`）；③热工测量第 3 版（本仓库，教科书 Markdown + 61/110 两份习题终版）；④流体力学第三版上、下册（本仓库 `fluid-upper/`、`fluid-lower/`，Release v1.2）；⑤流体力学作业 25 题（本仓库 `fluid/`）。
 
 ## A. 教科书 PDF → Markdown 工作流
 
@@ -59,8 +59,10 @@
 - Claude（第三方额度，与 Gemini 分开算）：2026-12-03 实测 429 至约 12 月 10 日，不要用；用之前先探活。
 - Gemini 网页版 Neon（Google AI Pro 账号）：做题和转录的备用路；长回答不稳定，分段做。
 
-## C. 三个已做成的例子
+## C. 已做成的例子（本仓库）
 
 1. **电路 邱关源 第 6 版**：仓库 `Xbox123z/circuit-qiu-6th-markdown`，Markdown + 715 张裁图 + zip，Release v1.0。结构先例：单个 `.md` + `images/` + `pages/` + `TEXTBOOK-INDEX.md` + `QA-uncertain.md`。
-2. **传热学作业 28 题**：本仓库 `heat-transfer/`，HTML（6,354,309 字节）+ PDF（5,114,356 字节，18 页 A4），公式 MathJax SVG 预渲染，0 个代码框。已同步 Drive。
-3. **热工测量 第 3 版**：本仓库。教科书 Markdown（676,042 字节 / 11,315 行 / 293 页，Release v1.0）+ 61 题做题包（`homework/`，0/61 待做）+ 110 题做题包（`review/`，答案 110/110 已填，待核验 / 预渲染 / 出 PDF）。
+2. **传热学作业 28 题**：本仓库 `heat-transfer/`，HTML（6,354,309 字节）+ PDF（5,114,356 字节，18 页 A4），公式 MathJax SVG 预渲染，0 个代码框；另有逐字比对报告（28/28 一致）。已同步 Drive。
+3. **热工测量 第 3 版**：本仓库。教科书 Markdown（676,042 字节 / 11,315 行 / 293 页，Release v1.0）+ 61 题终版（`homework/homework_solutions_final.html` + `习题61题_完整解答.pdf`，26 页，61/61）+ 110 题终版（`review/review_solutions_final.html` + `复习题110题_完整解答.pdf`，31 页，110/110）。成品均已同步 Drive。
+4. **流体力学 第三版 上、下册（丁祖荣）**：本仓库 `fluid-upper/`、`fluid-lower/`，Release v1.2。脚本 OCR 全文 Markdown（上册 13,523 行 / 499,143 字节，下册 9,661 行 / 427,288 字节），各附 QA-uncertain.md（上册 270 条、下册 1,446 条）；完整包 `.zip` 内含全部逐页原图（`pages/`）+ 裁图（`images/`），Markdown 每处图均有页图指示，可完整还原书本信息；两本原书 PDF 在 Release v1.1。Gemini 网页版正按 QA 清单逐页校对，改正进 v1.3。已同步 Drive。
+5. **流体力学作业 25 题**：本仓库 `fluid/流体力学作业25题_完整解答.html` + `fluid/流体力学作业25题_完整解答.pdf`（19 页），前半抄题留空白答题区、后半重抄题 + 详细解答，公式预渲染。已同步 Drive。
