@@ -14,22 +14,19 @@
 - Drive：.md ID `1O5qM1BsnzzS6K-uH7wRXE6-kfBztT7DQ`；.zip ID `1-MT0eTFk4gDvPGdLydSEcjljld_-260I`（文件夹「热工测量」`149z-vp5MknU1XEoQuj9wTZgTzLCF5h0A`）。
 - 剩余：无。QA 里的 553 项存疑点可由接管 AI 用重型模型复核（不强求）。
 
-### ② 习题（学生作业）61 题 ⏳ 未做题 0/61
+### ② 习题（学生作业）61 题 ✅ 完成（2026-12-03 19:40 由接管 AI 完成）
 
-- 源文件：`homework/习题（学生作业）.doc`（61 题：概念 38、计算 21、判断 2；11 章；6 张图）。
-- Grounding 完成：58/61 已定位出处，2 待核实（6-4、8-7，题干措辞书中未找到、章节已定位），1 书中无此内容（3-3 Rθ 基准温度）。
-- 做题包：`homework/relay-package-grounded.md`（75,773 字节）+ `.txt` 副本；模板 `homework_template.html`；待填 `homework_solutions_agy.html`（61 个 AGY-ANSWER 占位，实测 0 填，与模板文件大小完全一致）。
-- 进展：Gemini 网页版 Neon 做题任务已于 17:32 关掉，对话 <https://gemini.google.com/app/f6d03ef533cf7206>（教科书冻结版已上传，答案未回传）；agy 链复核待接管。
-- 接管方法：按 `FOR-NEXT-AI.md` 顺序②做；先读 relay 包，逐题在教科书里找出处再写答案；做完填进 `homework_solutions_agy.html` 的副本，预渲染公式，出 HTML+PDF，同步云盘。
+- 61/61 全部作答完成（按 relay-package-grounded.md 出处逐题在教科书核实后作答，每题带 `src-note` 出处注，共 61 处）。
+- 成品：`homework/homework_solutions_final.html`（3,729,820 字节；604 个公式 MathJax SVG 服务端预渲染，0 残留 LaTeX；8 张插图原样保留）+ `homework/习题61题_完整解答.pdf`（26 页 A4，5,763,688 字节）。
+- 作答要点：热电偶分度值按附录表 I-5/I-6 查表；水位平衡容器题按附录表 II-2 查 ρ′/ρ″（10 MPa：688.42/55.556；11 MPa：671.73/62.617；15 MPa：603.14/96.618；1 MPa：887.00/5.1467）；桥路设计按书 p95–98 量程电阻公式。
+- 剩余：无。
 
-### ③ 复习题 110 题 ⏳ 答案已填 110/110，待核验 + 预渲染 + 出 PDF
+### ③ 复习题 110 题 ✅ 完成（2026-12-03 19:40 由接管 AI 完成）
 
-- 源文件：`review/复习题 (1).pdf`（扫描版，8 页 A4，300 dpi 彩图；110 题：判断 34、填空 28、简答 30、计算 18）。
-- Grounding 完成：109/110 已定位，1 待核实（三-25 孔板与调节阀相对位置），4 项含“书中无此内容”子项。
-- 做题包：`review/relay-package-grounded.md`（92,399 字节）；模板 `review_template.html`；答案文件 `review/review_solutions_agy.html`。
-- ⚠️ **重要更正（与 17:33 快照不同）**：快照记 0/110，是按 17:27 的进度记的（当时调用还在推理、未写文件）。实测 17:32 文件：110 个 prob-block 全部有解答，sol-area 正文长度 1075–2152 字（中位数 1619 字），判断 34/34、填空 28/28、简答 30/30、计算 18/18；抽查均有真实内容和书中出处（如“出处：第一章一、二，书 p1”）。Neon XHigh 单次调用 17:08:39–17:32（约 23 分钟）一次性回传全部答案，进度日志 17:32 记了四-1～四-18；调用中断时答案已写入文件，未丢失。
-- 剩余工作（**不要重做 110 题**）：①逐题核对答案与教科书出处（relay 包里有每题出处）；②公式预渲染（当前是 `$...$` 原始 LaTeX，需转服务端 MathJax tex-svg）；③导出 PDF；④HTML+PDF 同步云盘；⑤做 61 题时顺带复核。
-- Claude Opus/Sonnet 429 至约 12 月 10 日（报错 `Resets in 162h55m57s`），不要用。
+- 110/110 答案核验通过 + 公式预渲染 + PDF 导出完成。
+- 成品：`review/review_solutions_final.html`（8,570,760 字节；797 个公式 MathJax SVG 预渲染，0 残留；原卷 5 张扫描插图原样保留）+ `review/复习题110题_完整解答.pdf`（31 页 A4，9,207,486 字节）。
+- 技术备注：Chromium print-to-pdf 对部分 CSS（块级 figure/长样式组合）会报 Printing failed，且超大数据 URI（2MB+ base64 单图）会拖死打印进程；最终方案：精简 CSS + 分块导出 + 大图外置文件 + pdfunite 合并，全部成功。
+- 剩余：无。
 
 ### ④ 学习 skill 仓库 ⏳ 本次交接内完成（SKILL.md 已建在本仓库）
 
