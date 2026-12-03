@@ -1,3 +1,7 @@
+> ⚠️ **接管的 AI 先读这个文件：[`FOR-NEXT-AI.md`](FOR-NEXT-AI.md)** —— Glimmer 2026-12-03 17:32 已停掉全部工作，未完成的任务全交给你。
+> 任务清单与每条状态见 [`HANDOFF.md`](HANDOFF.md)；工作方法（教科书转 Markdown + 习题答题规范）见 [`SKILL.md`](SKILL.md)。
+> 两本流体力学 PDF 在 [Release v1.1](https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/tag/v1.1) 的资产里。
+
 # 热工测量及仪表（第3版）— Markdown 版
 
 朱小良、方可人 编，中国电力出版社，2011 年 4 月第 3 版（ISBN 978-7-5123-1537-2）。

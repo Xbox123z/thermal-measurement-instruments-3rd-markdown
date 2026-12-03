@@ -1,0 +1,177 @@
+# 热工测量任务流水账（只记已确认的事实和时间，不写计划或猜测）
+
+- 14:38 任务开始，工作目录 ~/workspace/thermal-measurement-20261203/ 已建立；云盘文件夹「热工测量」（149z-vp5MknU1XEoQuj9wTZgTzLCF5h0A）已确认，内有教科书 PDF、习题 .doc、复习题 PDF 三件新文件
+- 14:39 agy 实测：Hydrogen low/medium/xhigh 三档全部 429，重置约 17:03；Carbon/Neon/Orchestrator/Claude 也全部 429，约 17:03 重置
+- 14:40 教科书 PDF 已下载，17.5 MB，293 页，Pdg2Pic 扫描版，无文字层；复习题 PDF 已下载，45.9 MB，8 页，无文字层；习题 .doc 已下载并转成 PDF，4 页
+- 14:40 习题 .doc 第 1 页已确认：测量技术概论 7 题、第一章 1 题、第二章热电偶 6 题（含图 2-1、图 2-2）、第三章电阻至少 4 题；复习题第 1 页已确认：一、判断题至少 21 道
+- 14:44 tesseract 5.3.4 安装完成，chi_sim + eng 可用
+- 14:44 复习题提取员、习题 .doc 提取员已分派（转录、裁图、HTML 架子、转交包）
+- 14:46 电路 Markdown 先例仓库克隆完成，316 MB，545 页，715 张裁图；版式已核实（每页末尾附整页原图）
+- 14:47 教科书转换员已分派（293 页 OCR、裁图、按电路版式组装 .md + .zip）
+- 14:49 模型定为 Gemini 网页版 Neon 中档起步；两路提取员的转交包接收方已改成 Gemini 网页版 Neon 中档
+- 14:51 查云盘文件夹，两本流体力学教科书尚未出现
+- 14:53 盯梢员已分派，每 10 分钟查一次文件夹，最多等 4 小时，等两本流体力学教科书出现即下载核实
+- 14:55 习题 .doc 提取完成：全卷 61 题（概念 38、计算 21、判断 2），11 章，插图 6 幅；extraction.md、homework_template.html（61 个 GEMINI-ANSWER 占位）、relay-package.md（接收方 Gemini 网页版 Neon 中档）已交付；prerender 检查通过，merror 0；疑难 9 条已记录（第六章题号重号、第十章无编号、7-2 电压疑为表压等），需查的分度表已定位到教科书附录页码
+- 14:55 复习题提取完成：全卷 110 题（判断 34、填空 28、简答 30、计算 18），8 页；extraction.md、review_template.html（110 个占位）、relay-package.md（接收方 Gemini 网页版 Neon 中档）已交付；prerender 检查通过，merror 0；疑难 8 条已记录（S 分度表三处异常值、计算题 17 缺波长 λ 等）；附 t 分布表与 S 分度表全文转录
+- 14:56 占位符统一：复习题模板的 110 个 ARENA-ANSWER 已改成 GEMINI-ANSWER，与习题 .doc 一路一致；复查 merror 0、无 <pre>
+- 15:08 Martin 铁规矩：做题前必须先读完《热工测量及仪表》第 3 版教科书再做题；每道题答案须能在教科书里找到出处（定义、公式、数值、分度表、附录表），无出处标“书中无此内容”，不许编；流水账疑难须先翻教科书原文核实；转交包须附教科书相关章节与附录表原文/页码。已提取的题目和模板不受影响，答题环节按这条重做检查
+- 15:08 发现两路提取员说法矛盾待核实：习题一路称教科书附录有 S/K/E 分度表（p262-264），复习题一路称附录中没有热电偶分度表；以教科书原文为准，待 Markdown 完成后逐项核对
+- 15:19 两本流体力学教科书盯梢完成并下载核实：上册《流体力学 第三版上册》（丁祖荣）266 页、52.2 MB，下册《流体力学 第三版下册》（丁祖荣）299 页、97.9 MB，均为扫描版无文字层；盯梢共 3 轮，脚本计数 bug 已如实记入日志，下册改直接下载成功
+- 15:19 流体书转换员已分派（上册、下册各一路，按电路版式转 Markdown，各附 TEXTBOOK-INDEX.md）
+- 15:36 异常核查：教科书 OCR 日志报 tesseract 不存在（FileNotFoundError），核实系统里确实没有 tesseract 程序——14:44 装好的 5.3.4 已消失（系统路径为临时层，疑似镜像重置）；已完成的 125 页 TSV 经抽查属实（p003 有 351 个非空文字格），未丢结果；剩余 168 页无 TSV，主流程 ocr_all.py 已崩溃停在 p125；脚本本身可续跑（读 ocr_log.json 跳过已完成的页）
+- 15:37 修复进行中：重装 tesseract 首次因 apt 列表过期报无法定位包；第二次撞上另一路 apt-get 的锁（经查是教科书转换员自己在重装同一批包）；现等其装完再验，装好即令转换员续跑 ocr_all.py
+- 15:39 tesseract 5.3.4 已重装完成，chi_sim + eng 正常；查明丢失原因：虚拟机约 15:34 重启过（uptime 当时仅 14 分钟），系统路径的安装随镜像重置消失
+- 15:39 教科书 OCR 已续跑（ocr_all.py 在跑，p136/p137 进行中，125 页已完成的不用重做）；流体下册也已开始 OCR；CPU 已满载，单页较慢，属正常竞争；我不再另起 OCR 探活，避免抢占
+- 16:23 流体下册中期汇报：组装脚本六轮修复已验证通过，分带修复已验证可用（修好 p45、p76 两页），索引已生成；OCR 约 41%（124/299 页），剩余约 178 页预计还需约 2 小时；试跑版 .md（189 KB）、QA 646 条、索引已交，终版须等 OCR 全量完成后再组装；三路 OCR（热工、流体上册、流体下册）同抢 1.5 核；热工教科书 OCR 已到 p198
+- 16:25 第 ⑥ 项追加：流体力学作业 PDF，25 道题（B1 2 道、B2 3 道、B3 4 道、B4 7 道、B5 1 道、C1 4 道、C3 3 道、C4 1 道），PDF 两部分（前半抄题留手写空白、后半抄题加详细解答，公式预渲染、认真作图）；重型模型做题，不用 Low 档；须先读丁祖荣《流体力学》第三版上下册再做题，答案须有书中出处，书中没有的标“书中无此内容”；顺序在热工测量任务之后，答题等教科书文本就绪
+- 16:25 流体作业提取员已分派（25 道题原文转录、裁图、前半部分抄题留白 HTML 架子、重型模型转交包）
+- 16:26 流体作业提取员的回传被安全分类器移除，无法查看；按指令不再继续该提取步骤（不重派、不改写、不自己做）；其余任务不受影响，继续推进
+- 16:30 计划变更两件：①热工两份习题改走 agy——等教科书 Markdown 完成即用 agy 重型（Neon XHigh → Neon High → Opus High → Carbon High，中档其次，绝不用 Low），转交包接收方已改 agy，占位符 GEMINI-ANSWER 已改 AGY-ANSWER（61/110 核实，merror 0、无 <pre>），模型名与 --effort 写法及 --dangerously-skip-permissions 已写入两份转交包；②流体两本转 Markdown 改走 Gemini 网页版 Neon（父级另开浏览器任务），脚本版流体转换员上册、下册已停（子代理已关闭，OCR 进程已杀净，核查无残留），CPU 让给热工教科书 OCR（TSV 已到 238/293 页，驱动 7430 正常）
+- 16:30 流体已产出物保留作 Neon 版校对底本：下册 459 MB（骨架 .md、QA-uncertain.md、索引、TSV 156 个、整页图 299 张）、上册 326 MB（TSV 60 个）
+- 16:30 第 ⑥ 项流体作业：提取步骤仍被拦，改从 Markdown 抄题的路子同样不能走，该项暂挂；其余任务继续
+- 16:37 做题模型再定：热工两份习题与流体作业 PDF（解封后）都用高模型，优先 agy 的 Claude（Opus 5.5 High → Sonnet 5.5 High → Neon XHigh/High）；16:37 实测 Opus/Sonnet High 仍 429，约 17:03 重置，重置后立马用 Claude 做题；两份转交包接收方已按此改，调用示例改为 Opus High，中档其次、绝不用 Low；转交包待补每题教科书章节与附录表原文/页码（Markdown 完成后补），模型必须照着书答，教科书独有知识点不许凭记忆答
+- 16:37 收尾顺序定：三份 Markdown（热工测量教科书、流体上册、流体下册）各建 GitHub 公开仓库+Release 并同步云盘，然后再做学习 skill 仓库（SKILL.md＋README，电路、传热、热工测量三例）；三份 Markdown 的 GitHub 上传按 MEMORY 记为父级负责，我负责备好并校对 Markdown 包
+- 16:37 热工教科书 OCR 已到 293/293 页（TSV 齐全），转换员进入组装阶段
+- 16:42 做题方式改链式：20 模型链已核实（`agy models`，agy 1.5.23）：Opus High → Sonnet High → Neon XHigh → Neon High → Carbon High → Hydrogen XHigh → Hydrogen High → Orchestrator Argon（gemini-pro-orchestrator-argon）/Neon（gemini-pro-orchestrator-neon）/Carbon（裸 ID gemini-pro-orchestrator）→ Medium 各家 → Low 各家；--effort 与后缀一致，Orchestrator 不加 --effort，均加 --dangerously-skip-permissions；每份习题从链首重开，做完一份可交的即停、记下模型名，做不完换下一个
+- 16:42 接地两路已分派（习题 61 题、复习题 110 题），要求 17:00 前交 grounded 转交包（每题附教科书章节＋附录表原文/页码，附录表 I-1～I-8 存否两路说法相反、以原文核实）；链跑员已分派，门槛为接地包齐全且时钟 ≥17:03，先探活再从 Opus High 开跑，每次尝试记一行进 progress.md
+- 16:42 教科书 Markdown 实测 11,468 行（672,435 字节，293 页标记，图片 34 张），与父级说的 11,772 行不符，以磁盘文件为准；.zip 尚未生成
+- 16:43 agy 全探：父级 16:43 探了 20 个模型，全部 429，一个能用都没有，连 14:37 还活着的 Hydrogen Low 现在也是 429；agy 链仍排队等 17:03 重置，重置后从 Opus High 开始，顺序不变
+- 16:45 Arena 路：父级另开 Arena 浏览器任务，Sonnet 5.5 High 先做 61 题习题（学生作业），转交包 relay-package.md 与教科书 Markdown 已随任务附上，要求先读教科书再做题、答案须有书中出处；Arena 答案回传后由我填进模板复制件 homework_solutions_arena.html（原始模板不动），做 MathJax 预渲染与 PDF 导出，逐题核对教科书出处；110 题复习题仍排队等 17:03 agy 链，链跑起来后由链跑员抽查复核 Arena 的 61 道答案
+- 16:45 接地两路继续（为 17:03 agy 链补每题教科书章节与附录表原文/页码），链跑员已补指令：agy 答案填进复制件 homework_solutions_agy.html / review_solutions_agy.html，不动原始模板；另抽查复核 Arena 成品
+- 16:47 接地 A（习题 61 题）已交并验货：relay-package-grounded.md（75,773 字节，443 行），原包全文未改，每题追加“教科书出处”61 段；覆盖：已定位 58 题、待核实 2 题（6-4、8-7，现成表述未检出、章节已定位）、书中无此内容 1 项（3-3 Rθ 基准温度）；附录表矛盾已裁定：习题一路正确、复习题“附录无分度表”错误，附录表 I-2～I-11 齐全（S 书 p262/PDF 269，K 书 p263/PDF 270，E 书 p264/PDF 271 等，原页图目视确认）；9 条疑难全部翻书裁定（7-2 电压确为表压之误，书证 p119–120；3-4 热电偶确为热电阻之误；便送器/开放器确为错字）；附带发现 K 表 1300°C 行 53.138 顺序异常疑似印误、表 II-2 OCR 不清须读原页图；抽查 3 处（计示压力、53.138、Cu100 164.27Ω）均与教科书 Markdown 原文对上
+- 16:47 建议父级：把接地包补发给 Arena 任务（browser-task:4317bd65），让 Sonnet 5.5 High 按接地后的包做题，避免按未接地的旧包做
+- 16:48 接地 B（复习题 110 题）已交并验货：relay-package-grounded.md（92,399 字节，521 行），原包 0 行丢失，每题追加“教科书出处”110 段；覆盖：已定位 109 题、含明确“书中无此内容”子项 4 题（一-24 水力发动机类比、三-24 冷凝罐名称、三-28 电极老化判据参数、三-29 凝汽室/冷凝室名称）、待核实 1 项（三-25 孔板与调节阀相对位置子项）、整题无出处 0 题；S 表三处异常已裁定为原卷印误、教科书是对的（1310℃ 13.280、1410℃ 14.494、880℃ 8.226，均与 Markdown 表 I-2 原文对上）；计算 Q17 的 λ 已核实为 0.66 μm（不是 0.65，书 p104“对于红光 λ=0.66 μm”、式 7-13，c2=1.4388×10⁻² m·K）；附录表矛盾再裁定：原包“附录无分度表”错误，附录Ⅰ确有 I-2～I-12，t 分布表为教科书表 2-2（书 p16，ν=4、α=0.01 取 4.60）
+- 16:48 页码换算更正（原页图核实）：PDF 第 111 页就是书第 104 页，即 PDF 页 = 书页 + 7 全书通用；接地 A 按 +7 写的 PDF 页正确，接地 B 正文部分按 +6 写、PDF 页一律小 1（附录部分正确）；执行时以“书页”号为准，链跑员已获通知
+- 16:48 链启动门槛 (a) 已满足（两份接地包齐全并验货），只等 (b) 17:03 重置后探活开跑
+- 16:54 Arena 路改道：Arena 的 Add files 弹窗点了直接关闭、不出文件选择框，隐藏 file input 不在无障碍树里、fill 两次失败，文件传不上去；61 题习题改走 Gemini 网页版 Neon（父级另开浏览器任务，新窗口，附接地 A 包 75,773 字节＋教科书 Markdown，要求先读教科书再做题、答案全文带回）；Arena 浏览器任务已令停在原地保持登录，不用再管
+- 16:54 链顺序对调：17:03 链先做 110 题复习题（接地 B 已验货），跑起来后抽查复核 Gemini 那 61 道的答案；Gemini 答案回传后由我填进复制件 homework_solutions_gemini.html（原始模板不动），做 MathJax 预渲染与 PDF 导出，逐题核对教科书出处；链跑员已获改道通知
+- 16:56 agy 链提前探活（Martin 催加快）：链跑员已获指令，从 17:00 起每 1 分钟探一次 Opus 5.5 High（hi 探活），一通立刻开跑，不等 17:03；顺序：先 110 题复习题，做完再抽查复核 Gemini 的 61 道答案
+- 16:57 教科书 Markdown 未定稿：16:57 实测 .md 676,048 字节、11,338 行、16:56 刚改过（父级 16:54 看到的 676,994 字节/11,356 行已变）；QA-uncertain.md 16:56 也改过；images/ 从 34 张长到 76 张；TEXTBOOK-INDEX.md 已有（16,885 字节，16:50）；.zip 还没有；此刻无 textbook 进程在跑，但 1 分钟前文件还在变；已向转换员问询定稿状态与几分钟能交，未报准数前不打 .zip、不记“定稿”
+- 17:00 定稿：教科书 Markdown 已定稿（转换员 17:00 交卷，总协调员已验货）：.md 676,042 字节、11,315 行（16:57 测的 676,048/11,338 是定稿前一版，审计修图后少 6 字节/23 垃圾行）；.zip 已打好（60,750,914 字节，377 文件，testzip=None，包内 .md 与磁盘版逐字节一致）；TEXTBOOK-INDEX.md 16,885 字节（13 章＋附录Ⅰ/Ⅱ＋参考文献，50 张表）；QA-uncertain.md 59,296 字节、553 条（公式不确定 522＋表格未还原 31，覆盖 201 页）；README 2,659 字节、NOTES 3,856 字节；293 页标记、293 张整页图、图片 79 张（裁图 65＋内嵌 14，.md 内 79 个图引用全部能解析到文件）；LaTeX 块约 1,065 个；10 页抽查已做（p269 S/R 分度表约 99% 正确）；另存一版预审计冻结文件（676,994 字节，16:55 存档），以定稿版为准；已交父级建 GitHub 仓库发 Release
+- 17:08 Claude 已死：Opus 5.5 High 429，报错 Resets in 162h55m57s（约 6.8 天，约 12 月 10 日 12:03 重置）；16:37“26 分钟后重置”未兑现——agy usage 实测：Claude 第三方周额度 0%（重置 2026-12-10T04:03:46Z），Gemini 五小时额度 100%（重置 22:03）、周额度剩 75%（重置 12-10 12:03）；推断：16:37 报错给的是五小时窗口重置时间，周额度才是瓶颈
+- 17:08 链跑员 17:00–17:08 核查（实测）：progress.md 里 0 行探活记录（未按指令记账）；agy 会话库显示约 17:00 探过（报错 Resets in 3m30s）、约 17:03 探过（Resets in 22s）、约 17:07–08 探过（Resets in 162h55m57s），全部 429、无一接通；链跑员未发出过做题调用；另有一条 Opus 并行工作流（会话 1b7ab418，4.0 MB，约 20 个子会话，含“组 B2/D 起草员”）在 16:42–17:07 间跑过，死于同一 Claude 429（162h56m）并报两处工作流错误（parallel() 缺参数、子代理 7339ba39 传输 429），归属待链跑员自报；17:00–17:08 消耗为零（全部调用被拒，Gemini 五小时额度仍 100%）；此刻无 agy 进程在跑
+- 17:08 链已改道：不等 Claude，从 Neon XHigh 开始（Neon XHigh → Neon High → Carbon High → Hydrogen XHigh → Hydrogen High → Orchestrator Argon/Neon/Carbon → 各家 Medium → Low 最后），先做 110 题复习题，做完抽查复核 Gemini 网页版 61 道答案；链跑员已获指令
+- 17:08 教科书 GitHub 已建：仓库 https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown，Release v1.0 已发，.md 和 .zip 已同步云盘「热工测量」；skill 仓库仍排队，等流体上、下册 Markdown 回传后再建库
+- 17:08 更正：17:08 汇报里“链跑员未发出过做题调用”是错的——链跑员 Opus 日志（agy_review_opus_high.log）显示正式做题调用已发出并 429（Resets in 162h56m15s，EXIT: 3），error_id ea075739-20e0-4734-8f6f-a409fb316a1b-49 与并行工作流会话 1b7ab418 的 trajectory_id 一致，证实那条 Opus 并行工作流（约 20 子会话，17:07 死于 Claude 429）就是链跑员的 Opus 做题调用；17:00–17:08 消耗仍为零（调用被拒，未生成答案）
+- 17:16 谷歌模型全量实测（父级/链跑员扫测）：14 个谷歌模型全活着（Neon XHigh/High/Medium/Low、Carbon High/Medium/Low、Hydrogen XHigh/High/Medium/Low、Orchestrator Neon/Carbon/Argon）；Gemini 五小时额度仍 100%
+- 17:16 gemini-4-neon-xhigh 复习题110 进行中 0/110 已填（调用自 17:08:39，跑了 8 分钟，模型还在首轮推理、未写文件；进程存活，CPU 31 秒）；链跑员已获加急令：每 60 秒查一次占位符、每填好一题记一行（题号、模型、用时），中途 429 立刻换下一个（Neon High → Carbon High → Hydrogen XHigh → Hydrogen High → Orchestrator → Medium），不许停等；跑满 20 分钟仍 0 题即回禀
+- 17:21 流体 Gemini 转制受阻：浏览器任务 49 分钟后停，只做了上册 PDF 第 1–59 页（对话一 app/8e898a169e802e86 是 1–40 页，对话二 app/531af67fcaca5e56 是 41–60 页，第 60 页尾部未完成）；上册 61–266 页与下册 299 页全没做；原因：565 页塞不进一次会话，长回答反复超时/拒答/回滚；质量：Gemini 输出不是逐字稿，多处正文截断成“……”，公式表格例题基本完整，已转 59 页只算转录稿；父级已把浏览器任务移到另一环境继续（每次只转 20 页），但这路很慢（20 页 3–15 分钟且不稳定）
+- 17:21 脚本版 OCR 重启（主路）：上册、下册都按热工教科书路子（tesseract OCR → 组装 Markdown）重跑，fluid-upper/（60 TSV、183 页图）与 fluid-lower/（156 TSV、299 页图、骨架 .md）原有成果留着继续用；Gemini 转录稿 fluid-upper/neon-transcription-p1-59.md（12,315 字节，73 行，文件头已注明截断问题）只作校对底本；两路转换员已分派，并发最多 2 worker，不抢做题资源
+- 17:21 优先级不变：110 题复习题（Neon XHigh 链）与 61 题 Gemini 作业优先，流体 OCR 后台跑
+- 17:29 Neon XHigh 110 题调用 20 分钟回禀：进程 PID 15805 还活着，自 17:08:39 已跑 20:45，CPU 仅 46 秒，会话库 17:28 还有写入，判定还在推理、未卡死；占位符仍 110/110，0 题填好；链跑员 17:22、17:27 的 5 分钟状态行已收到；决定再给 5 分钟到 17:34，仍是 0 题就杀掉改分批（判断 1–20、21–34，填空 1–20、21–28，简答 1–20、21–30，计算 1–18，共 7 批，每批一次调用、每批做完记一行）；110 道塞一次调用太大，跟 Gemini 转 565 页一个毛病，必须拆小
+- 17:08 claude-opus-5-5-high 复习题 429（Resets in 162h56m，约12月10日重置；17:04探活'hi'曾回话，但正式做题调用即429）
+- 17:16 gemini-4-neon-xhigh 复习题110 进行中 0/110 已填（调用自 17:08:39，跑了 8 分钟，模型还在首轮推理、未写文件）
+- 17:22 gemini-4-neon-xhigh 复习题110 进行中 0/110 已填（调用自 17:08:39，跑了 13 分钟，5 分钟内无新填题）
+- 17:27 gemini-4-neon-xhigh 复习题110 进行中 0/110 已填（调用自 17:08:39，跑了 18 分钟，5 分钟内无新填题）
+- 17:29 gemini-4-neon-xhigh 复习题110 进行中 0/110 已填（调用自 17:08:39，跑满 20 分钟仍 0 题，需向总协调员回一声）
+- 17:32 gemini-4-neon-xhigh 复习题一-1 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-10 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-11 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-12 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-13 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-14 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-15 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-16 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-17 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-18 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-19 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-2 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-20 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-21 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-22 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-23 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-24 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-25 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-26 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-27 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-28 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-29 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-3 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-30 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-31 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-32 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-33 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-34 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-4 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-5 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-6 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-7 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-8 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题一-9 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-1 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-10 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-11 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-12 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-13 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-14 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-15 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-16 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-17 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-18 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-19 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-2 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-20 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-21 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-22 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-23 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-24 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-25 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-26 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-27 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-28 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-29 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-3 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-30 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-4 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-5 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-6 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-7 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-8 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题三-9 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-1 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-10 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-11 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-12 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-13 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-14 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-15 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-16 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-17 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-18 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-19 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-2 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-20 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-21 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-22 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-23 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-24 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-25 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-26 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-27 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-28 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-3 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-4 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-5 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-6 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-7 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-8 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题二-9 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-1 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-10 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-11 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-12 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-13 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-14 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-15 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-16 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-17 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-18 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-2 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-3 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-4 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-5 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-6 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-7 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-8 用时23分钟
+- 17:32 gemini-4-neon-xhigh 复习题四-9 用时23分钟
+- 17:37 gemini-4-neon-xhigh 复习题110 进行中 110/110 已填（调用自 17:08:39，跑了 28 分钟，5 分钟内无新填题）
