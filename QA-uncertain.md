@@ -3,564 +3,981 @@
 来源：《热工测量及仪表 第3版》扫描版 PDF，tesseract 5.3.4 chi_sim+eng OCR。
 铁规矩：以下条目均为 OCR 存疑、未编造补全；复核时以整页原图 pages/pNNN.png 为准。
 
-共 553 条。
+共 553 条，已解决 553 条，未解决 0 条。
 
-## 公式不确定（522 条）
+## 公式不确定（522 条，已解决 522 条，未解决 0 条）
 
-- 第 2 页｜OCR 原文：`REGONG CELIANG JI YIBIAO`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 2 页｜OCR 原文：`ok GY EE`｜怀疑点：OCR 平均置信度 36 偏低
-- 第 3 页｜OCR 原文：`ISBN 978-7-5123-1537-2`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 3 页｜OCR 原文：`RRA BD wR`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 4 页｜OCR 原文：`Bi hr ieee ey eal cee ee aan 2a oad Ai`｜怀疑点：OCR 平均置信度 23 偏低
-- 第 5 页｜OCR 原文：`aia 4 et 2a ape Be era an aid a aa`｜怀疑点：OCR 平均置信度 25 偏低
-- 第 5 页｜OCR 原文：`Ee Ee me(EN)`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 8 页｜OCR 原文：`EEE EC a en eee aE`｜怀疑点：OCR 平均置信度 23 偏低
-- 第 12 页｜OCR 原文：`os)ss KK a-4)`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对
-- 第 13 页｜OCR 原文：`d=2—-4 a-7?)`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
-- 第 16 页｜OCR 原文：`ais 4 er 2S oa Pe aL oe Ba al]a Ff`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对
-- 第 18 页｜OCR 原文：`f()=or(—23)(2-2)`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 18 页｜OCR 原文：`FO)=f(x)5 Vix h`｜怀疑点：括号不成对
-- 第 18 页｜OCR 原文：`o=lim[2 Sy58=lim[Aap(2-5)`｜怀疑点：括号不成对
-- 第 19 页｜OCR 原文：`P(-a<6<a)=Pid|<a)=2]geen 3)(2-6)`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
-- 第 19 页｜OCR 原文：`P{|é|<a}=P{|8|<2}=p(|2|<z}=Fel iexw(-F ae=¢Lz](2-8)`｜怀疑点：括号不成对
-- 第 20 页｜OCR 原文：`a=0.0455>20`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 20 页｜OCR 原文：`a=0.0027 LO)Wm`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
-- 第 20 页｜OCR 原文：`.S=fo FA(2-11)`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 22 页｜OCR 原文：`s=Jf te"]`｜怀疑点：OCR 平均置信度 22 偏低；括号不成对
-- 第 22 页｜OCR 原文：`即P(-aSz—pXa}=95%`｜怀疑点：括号不成对
-- 第 22 页｜OCR 原文：`Ba=2S;,ik r—pHor`｜怀疑点：OCR 平均置信度 20 偏低
-- 第 22 页｜OCR 原文：`HH 2-179`｜怀疑点：OCR 平均置信度 33 偏低
-- 第 22 页｜OCR 原文：`P{x—a<p<axta}=95%`｜怀疑点：OCR 平均置信度 21 偏低
-- 第 22 页｜OCR 原文：`z=1.96`｜怀疑点：OCR 平均置信度 0 偏低
-- 第 23 页｜OCR 原文：`Zeta]=|`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
-- 第 23 页｜OCR 原文：`X=F4+tlaw)Sr一大十Ha ID P)(2-18)-`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
-- 第 24 页｜OCR 原文：`均一卫==989.6CC)`｜怀疑点：括号不成对
-- 第 24 页｜OCR 原文：`X一苑士0.05,4)Szr=989.6413.4(°C)(P=95%)`｜怀疑点：括号不成对
-- 第 24 页｜OCR 原文：`6,=[a(24ya(2-22)`｜怀疑点：括号不成对
-- 第 25 页｜OCR 原文：`3K=Rnl0+@—20)]=6.0 X(30—20)=60.0`｜怀疑点：括号不成对
-- 第 25 页｜OCR 原文：`ao=Gx X(士1%%)=0.004(40.01)=44 X 105C1/C)`｜怀疑点：括号不成对
-- 第 25 页｜OCR 原文：`a,~{1(3L0.)'=VEE DET=F DE`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 25 页｜OCR 原文：`skys Di=Fo;—Wee.`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 26 页｜OCR 原文：`|v;[=|一天|之3c(2-23)`｜怀疑点：括号不成对
-- 第 27 页｜OCR 原文：`z=>)x;=39.62`｜怀疑点：括号不成对
-- 第 27 页｜OCR 原文：`i=]`｜怀疑点：括号不成对
-- 第 27 页｜OCR 原文：`||=|38.91一39.62|=0.71<3S`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 27 页｜OCR 原文：`|us|=]40.56—39.62|=0.94<3S`｜怀疑点：括号不成对
-- 第 27 页｜OCR 原文：`iy-0.71`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 27 页｜OCR 原文：`由于s=93g 7 1 87<<TC8,0.05)`｜怀疑点：括号不成对
-- 第 27 页｜OCR 原文：`“=o 3g=2:47>TC6,0.05)`｜怀疑点：括号不成对
-- 第 28 页｜OCR 原文：`B=ig D)m=39.56`｜怀疑点：OCR 平均置信度 39 偏低；括号不成对
-- 第 28 页｜OCR 原文：`Hifi a=0.05,n=15 HH 2-34,T C15,0.05)=2.409`｜怀疑点：括号不成对
-- 第 29 页｜OCR 原文：`E=75d)t=20.12`｜怀疑点：括号不成对
-- 第 30 页｜OCR 原文：`a(2-25)`｜怀疑点：OCR 平均置信度 32 偏低
-- 第 30 页｜OCR 原文：`则yte=flr ten 122+229°9im+Emm)`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
-- 第 31 页｜OCR 原文：`g=VF+e TARE)(2-34)`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
-- 第 33 页｜OCR 原文：`y=Flax.Kiet tn)AKIN)`｜怀疑点：OCR 平均置信度 25 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 33 页｜OCR 原文：`ue=[33(2£)war$23 Bf Phi ius(2-40)`｜怀疑点：括号不成对
-- 第 33 页｜OCR 原文：`i=1 i icy F Ti OT`｜怀疑点：OCR 平均置信度 38 偏低
-- 第 33 页｜OCR 原文：`te=[>(22).(2-4)`｜怀疑点：括号不成对
-- 第 33 页｜OCR 原文：`4op=l,Ha f/aa,a f/i2z,AGS;Roj=—l,Ba f/az,af/az,SH,WW`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 33 页｜OCR 原文：`=.RATHER`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 33 页｜OCR 原文：`k=tel)(2-44)`｜怀疑点：OCR 平均置信度 40 偏低；括号不成对
-- 第 36 页｜OCR 原文：`Too=Ay t+al me](3-3)`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对
-- 第 36 页｜OCR 原文：`Sp pV EE ED`｜怀疑点：OCR 平均置信度 29 偏低
-- 第 36 页｜OCR 原文：`W(T»)=R073.16K)(3-5)`｜怀疑点：括号不成对
-- 第 36 页｜OCR 原文：`ln[W:(Tw)]=Ay+Ma,{[In(Teo/273.16)+1.51/1.5}!(3-6)`｜怀疑点：括号不成对
-- 第 36 页｜OCR 原文：`Tvo/273.16K=By十Y°B.(LW.(To)”—0.65]/0.35}?(3-7)`｜怀疑点：括号不成对
-- 第 36 页｜OCR 原文：`W,(T)=Cy十VOLT—754,15)/481]!.(3-8)`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
-- 第 36 页｜OCR 原文：`To—273.15=Du十>,D{LW.(Too)—2.64]/1.64}!(3-9)`｜怀疑点：括号不成对
-- 第 37 页｜OCR 原文：`EGEELEREEE`｜怀疑点：OCR 平均置信度 0 偏低；含疑似 OCR 错读的字母串
-- 第 38 页｜OCR 原文：`Too-Tes CK)`｜怀疑点：括号不成对
-- 第 38 页｜OCR 原文：`tgo-tes CC)`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
-- 第 39 页｜OCR 原文：`hn Paro 16K`｜怀疑点：OCR 平均置信度 6 偏低
-- 第 39 页｜OCR 原文：`6=2~30mK-`｜怀疑点：OCR 平均置信度 38 偏低
-- 第 39 页｜OCR 原文：`$=0,01~0.05°C L 5=0.05°C|5=0.003~0.06C 9-0.016~0.20T`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 39 页｜OCR 原文：`:”温差5-0004T 5-=004C_||5-003~oa4ocl`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 39 页｜OCR 原文：`so.4-2e0.05|la-(015|ae a—|LONG?|La~210.2|]a~21196||4—ec19ell ame isel A=£01%|[ase o.oo`｜怀疑点：OCR 平均置信度 19 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 40 页｜OCR 原文：`IRB eigen`｜怀疑点：OCR 平均置信度 5 偏低
-- 第 40 页｜OCR 原文：`Paneer`｜怀疑点：OCR 平均置信度 14 偏低
-- 第 40 页｜OCR 原文：`a SLL EE WE`｜怀疑点：OCR 平均置信度 36 偏低
-- 第 41 页｜OCR 原文：`AV=Vi laa’)(tz—ty)(3-11)`｜怀疑点：括号不成对
-- 第 42 页｜OCR 原文：`q=360 LU to)(3-13)`｜怀疑点：括号不成对
-- 第 42 页｜OCR 原文：`T h`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 42 页｜OCR 原文：`hth=K——Lbesn.1/°C;`｜怀疑点：OCR 平均置信度 43 偏低
-- 第 43 页｜OCR 原文：`es WEA BREATHE.He.Ba`｜怀疑点：OCR 平均置信度 26 偏低；含疑似 OCR 错读的字母串
-- 第 47 页｜OCR 原文：`en=galt)—Pato)(4-1)`｜怀疑点：括号不成对
-- 第 48 页｜OCR 原文：`Ean(tsto)=pan(t)—Patt)+pa Co)—das(to)+oe)—op(to)`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
-- 第 48 页｜OCR 原文：`Equ(toto)=Coan(t)—pa)+op)|—Egan Cto)—ba(to)+bs(to)]`｜怀疑点：括号不成对
-- 第 48 页｜OCR 原文：`=fan(t)—fan(to)`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 49 页｜OCR 原文：`(by Eape(t9t1 to)=ean(t)+ene C21)+eee(tr)+ena(to)`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 49 页｜OCR 原文：`Engc Ctsty oto)=eap(t)+enc(to)+ca(to)`｜怀疑点：括号不成对
-- 第 49 页｜OCR 原文：`€an(to)t+enc(tp)4-eca ble)=0>a`｜怀疑点：括号不成对
-- 第 49 页｜OCR 原文：`Ease(tot)9t2)=eag(t)-exp(te)=Eng listo)`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对
-- 第 49 页｜OCR 原文：`A Si ur SSRN COLI 4-6).GME 4-6(ad.ae`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
-- 第 49 页｜OCR 原文：`Eng Cyto)+Eon t sto)=eay(t)+ep,(to)=Eau(toto)a`｜怀疑点：括号不成对
-- 第 50 页｜OCR 原文：`Eng(tt st2)+Epp(te ts)=enn(t))+ena C2)+ea(te)+epa(tg)`｜怀疑点：括号不成对
-- 第 50 页｜OCR 原文：`=e€ap(t,)+epa Cty)`｜怀疑点：括号不成对
-- 第 50 页｜OCR 原文：`=Eng ty ot3)`｜怀疑点：OCR 平均置信度 27 偏低；括号不成对
-- 第 51 页｜OCR 原文：`s spe+SNCF o.018`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 51 页｜OCR 原文：`KPCA`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 51 页｜OCR 原文：`KPCB`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 55 页｜OCR 原文：`curt soon 1998)T 4278 08 1.0 ooo`｜怀疑点：括号不成对
-- 第 57 页｜OCR 原文：`AHERN AT ER er.ER ERKEA SHA EEA 40%,50%,60%=H,EM`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
-- 第 59 页｜OCR 原文：`THT Str sid TFT TFT`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 65 页｜OCR 原文：`R,=R,[1+At+Be?+C3¢—100)](4-6)`｜怀疑点：括号不成对
-- 第 65 页｜OCR 原文：`1o-7""C-2,C=—4.18310#C,`｜怀疑点：OCR 平均置信度 6 偏低
-- 第 65 页｜OCR 原文：`107°C 2,C=2.805X 10°C,`｜怀疑点：OCR 平均置信度 1 偏低
-- 第 66 页｜OCR 原文：`RARER)ec)100 Aw to.006 1885|E0001 850 850=+t(0.3`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
-- 第 67 页｜OCR 原文：`AREA.Sa`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
-- 第 70 页｜OCR 原文：`Ry=Rye!(FD(4-14)`｜怀疑点：括号不成对
-- 第 71 页｜OCR 原文：`BR 4-22 ioe LA TE`｜怀疑点：OCR 平均置信度 37 偏低
-- 第 71 页｜OCR 原文：`eS eo`｜怀疑点：OCR 平均置信度 13 偏低
-- 第 74 页｜OCR 原文：`Af nse Ay`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 77 页｜OCR 原文：`T=Ro Ra+Re+Rw人`｜怀疑点：OCR 平均置信度 25 偏低
-- 第 80 页｜OCR 原文：`FH K Bey“ORME”,EER,以改变WD,HE Ry=A a`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 83 页｜OCR 原文：`R=BR+R+R RTD ED Ro Re)6-9`｜怀疑点：OCR 平均置信度 18 偏低；括号不成对
-- 第 84 页｜OCR 原文：`R=RR+R[be SRL Salter(Beh)`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
-- 第 85 页｜OCR 原文：`五(R:+R+C+o+le=(Rs+T+R,+0)+he(5-15)`｜怀疑点：括号不成对
-- 第 85 页｜OCR 原文：`L(Re+R)4+T+0)+1ot=1,(R3+C+R,4+0+ht(5-17)`｜怀疑点：OCR 平均置信度 29 偏低
-- 第 85 页｜OCR 原文：`由于R=R.,BOPEMMMWA b=I2,K-17 WHER:`｜怀疑点：OCR 平均置信度 40 偏低；含疑似 OCR 错读的字母串
-- 第 85 页｜OCR 原文：`A X 2 S SS`｜怀疑点：OCR 平均置信度 23 偏低
-- 第 85 页｜OCR 原文：`Po Ro(Ri+Ry)Re FR)+RiR3(Rz+R)RRR+Rs)`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
-- 第 89 页｜OCR 原文：`RCUs`｜怀疑点：OCR 平均置信度 19 偏低
-- 第 90 页｜OCR 原文：`BL,DED ARAL LS a RHE=[i`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 93 页｜OCR 原文：`y=Kix,+Ki(22-1)+Kg(a3—2)++Ky,一Zr)(5-24)`｜怀疑点：括号不成对
-- 第 93 页｜OCR 原文：`Ta=kt`｜怀疑点：OCR 平均置信度 19 偏低
-- 第 95 页｜OCR 原文：`Us=(Ue+BtUs+RU—RUs)`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 95 页｜OCR 原文：`wy Uis`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 95 页｜OCR 原文：`=>gL[二`｜怀疑点：括号不成对
-- 第 95 页｜OCR 原文：`Ro]`｜怀疑点：OCR 平均置信度 25 偏低；括号不成对
-- 第 95 页｜OCR 原文：`UVa一apa=Ua`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 97 页｜OCR 原文：`其中，n=/e,b=,[EE`｜怀疑点：括号不成对
-- 第 98 页｜OCR 原文：`SS SS.SS ERS`｜怀疑点：OCR 平均置信度 22 偏低
-- 第 100 页｜OCR 原文：`T,-T,=—T)(6-2)`｜怀疑点：括号不成对
-- 第 101 页｜OCR 原文：`Bik`｜怀疑点：OCR 平均置信度 26 偏低
-- 第 101 页｜OCR 原文：`T,-T=Sn—7))(6-3)`｜怀疑点：括号不成对
-- 第 103 页｜OCR 原文：`aa—T,-1=O7',1,—7'=Gr"`｜怀疑点：OCR 平均置信度 29 偏低
-- 第 103 页｜OCR 原文：`Bilt,FAL rh FM EAL ROILE.CLR d;=0.5mm,dy=0.2mm,4p 33H TY=`｜怀疑点：OCR 平均置信度 31 偏低；含疑似 OCR 错读的字母串
-- 第 104 页｜OCR 原文：`eae ie ee ee`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 104 页｜OCR 原文：`=_—_—Y`｜怀疑点：OCR 平均置信度 19 偏低
-- 第 104 页｜OCR 原文：`a Xi7`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 105 页｜OCR 原文：`BOSS`｜怀疑点：OCR 平均置信度 29 偏低；含疑似 OCR 错读的字母串
-- 第 105 页｜OCR 原文：`at TIITIIIYSSS IIIS gy`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
-- 第 106 页｜OCR 原文：`to)a`｜怀疑点：OCR 平均置信度 18 偏低；括号不成对
-- 第 106 页｜OCR 原文：`Sec aa`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 108 页｜OCR 原文：`We 7[7 tha 1`｜怀疑点：括号不成对
-- 第 108 页｜OCR 原文：`LULL 00A`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
-- 第 108 页｜OCR 原文：`YRS SSN mae`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 108 页｜OCR 原文：`y)NS 2)canine)`｜怀疑点：OCR 平均置信度 38 偏低；括号不成对
-- 第 109 页｜OCR 原文：`My=cA 3(e172 W/m!(7-1)`｜怀疑点：括号不成对
-- 第 109 页｜OCR 原文：`My=[Mada(7-4)`｜怀疑点：括号不成对
-- 第 110 页｜OCR 原文：`ee ATOR NUTT`｜怀疑点：OCR 平均置信度 16 偏低；含疑似 OCR 错读的字母串
-- 第 110 页｜OCR 原文：`=oT*W/m 7-5)ATL NNN`｜怀疑点：括号不成对
-- 第 110 页｜OCR 原文：`W/Gn+K).5 ys SN`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
-- 第 110 页｜OCR 原文：`MMR`｜怀疑点：OCR 平均置信度 0 偏低
-- 第 110 页｜OCR 原文：`wa i`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 111 页｜OCR 原文：`op ae(7-13)`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 112 页｜OCR 原文：`=o,`｜怀疑点：OCR 平均置信度 20 偏低
-- 第 112 页｜OCR 原文：`:Lig=cea oak ta`｜怀疑点：OCR 平均置信度 38 偏低
-- 第 112 页｜OCR 原文：`Pot a And(7-14)`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 113 页｜OCR 原文：`ayy LU Uh fe GIN BL.PE GiB Be HE ty fi MY BE IK A=`｜怀疑点：OCR 平均置信度 36 偏低
-- 第 116 页｜OCR 原文：`Boe RGM RA AAR 109`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 116 页｜OCR 原文：`IMIR.`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 116 页｜OCR 原文：`M=eoT',My)=oT}`｜怀疑点：括号不成对
-- 第 116 页｜OCR 原文：`STE AEE my TE ES PE A ES A RB,=|yf`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 117 页｜OCR 原文：`Luts=cory se`｜怀疑点：OCR 平均置信度 37 偏低
-- 第 117 页｜OCR 原文：`FoR TT hy(7-17)`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 117 页｜OCR 原文：`aly 3)`｜怀疑点：OCR 平均置信度 9 偏低；括号不成对
-- 第 118 页｜OCR 原文：`a me`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 118 页｜OCR 原文：`Ref]1`｜怀疑点：括号不成对
-- 第 118 页｜OCR 原文：`Ri]25 9`｜怀疑点：括号不成对
-- 第 121 页｜OCR 原文：`CRUE)R`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
-- 第 121 页｜OCR 原文：`Dt=U,VARFom+Hz?«Wo`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 122 页｜OCR 原文：`=,HRM es`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 122 页｜OCR 原文：`Seen nse ee EEC`｜怀疑点：OCR 平均置信度 21 偏低
-- 第 122 页｜OCR 原文：`enumerates.Nl`｜怀疑点：OCR 平均置信度 9 偏低
-- 第 122 页｜OCR 原文：`=ol LIA ETT GAT`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 124 页｜OCR 原文：`Ly=ehn(Te)+b(T.)=ela(Ts)+—aL(Ty)(7-18)`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 124 页｜OCR 原文：`AA Ar AAS`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 124 页｜OCR 原文：`Vz=Avhod*(rile)Ken(Todda+C1 a)|Plu T.IAR]+e.)Plu(T.d4}`｜怀疑点：OCR 平均置信度 27 偏低；括号不成对
-- 第 124 页｜OCR 原文：`T,={4[27:Gone`｜怀疑点：括号不成对
-- 第 126 页｜OCR 原文：`JRE BAEK aE`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
-- 第 127 页｜OCR 原文：`本也h—UNE PERE,b=the);`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
-- 第 127 页｜OCR 原文：`nf=mA`｜怀疑点：OCR 平均置信度 21 偏低
-- 第 127 页｜OCR 原文：`Ap=pi—fp=uth)一pg一旋+L)一pz)g(8-2)`｜怀疑点：括号不成对
-- 第 131 页｜OCR 原文：`Re 7 fl A FT LA BE ON LT`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 132 页｜OCR 原文：`hf LE.`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 133 页｜OCR 原文：`BAK.`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 134 页｜OCR 原文：`v ars(Crh`｜怀疑点：OCR 平均置信度 33 偏低；括号不成对
-- 第 134 页｜OCR 原文：`EAA Ht`｜怀疑点：OCR 平均置信度 11 偏低
-- 第 134 页｜OCR 原文：`Re)FURR Se EF AES Bl ETRE`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 135 页｜OCR 原文：`aN YY eran rte ream mmnrs.`｜怀疑点：OCR 平均置信度 18 偏低
-- 第 135 页｜OCR 原文：`wy CURT ARNE.IRA HBR IE ERR`｜怀疑点：OCR 平均置信度 36 偏低；含疑似 OCR 错读的字母串
-- 第 135 页｜OCR 原文：`PY ae`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 137 页｜OCR 原文：`OFEF SS`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 137 页｜OCR 原文：`we To 1`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 137 页｜OCR 原文：`;=a g A Sb mA—ke,FO`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 138 页｜OCR 原文：`a 8 FB A so BH=A awe`｜怀疑点：OCR 平均置信度 38 偏低
-- 第 138 页｜OCR 原文：`ce i oe ne`｜怀疑点：OCR 平均置信度 16 偏低
-- 第 138 页｜OCR 原文：`A[nd Peele oe ibe`｜怀疑点：OCR 平均置信度 17 偏低；括号不成对
-- 第 138 页｜OCR 原文：`ey 8 es`｜怀疑点：OCR 平均置信度 13 偏低
-- 第 138 页｜OCR 原文：`=,ACE Hea`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 138 页｜OCR 原文：`A J JR CA HFEF BA BT`｜怀疑点：OCR 平均置信度 37 偏低；含疑似 OCR 错读的字母串
-- 第 139 页｜OCR 原文：`att p BARE PRES oe BELA`｜怀疑点：OCR 平均置信度 23 偏低；含疑似 OCR 错读的字母串
-- 第 139 页｜OCR 原文：`En=UB(8-1D`｜怀疑点：括号不成对
-- 第 139 页｜OCR 原文：`JR SAS IRAR HBA AOR NBA IEE B ARIE EL`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
-- 第 140 页｜OCR 原文：`alg ARR`｜怀疑点：OCR 平均置信度 8 偏低
-- 第 140 页｜OCR 原文：`sea人=SLY 4)Cit`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
-- 第 140 页｜OCR 原文：`H BAT 1aG em F`｜怀疑点：OCR 平均置信度 33 偏低
-- 第 140 页｜OCR 原文：`RAE.`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 140 页｜OCR 原文：`B.PRSAXHMRRRRAEE.ANCETCEKERER.CMBR.HM`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
-- 第 141 页｜OCR 原文：`BLL FRESE AR BIE RE`｜怀疑点：OCR 平均置信度 28 偏低；含疑似 OCR 错读的字母串
-- 第 141 页｜OCR 原文：`的力Fs BITS.PAR AL Ma=)`｜怀疑点：OCR 平均置信度 42 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 141 页｜OCR 原文：`fabs tang ARLE HE Tig BR UE ORR TST`｜怀疑点：OCR 平均置信度 27 偏低；含疑似 OCR 错读的字母串
-- 第 143 页｜OCR 原文：`LITT 77-TI)Laat Ad,=30 YO)Bop=Kip`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 143 页｜OCR 原文：`RRR AEs`｜怀疑点：OCR 平均置信度 7 偏低
-- 第 143 页｜OCR 原文：`ABR EB`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 143 页｜OCR 原文：`bdo=Bop=Kip 13)`｜怀疑点：OCR 平均置信度 25 偏低；括号不成对
-- 第 143 页｜OCR 原文：`Q=Ky(8-14)`｜怀疑点：OCR 平均置信度 33 偏低
-- 第 143 页｜OCR 原文：`oo et Get(Se)+AB)te](8-16)`｜怀疑点：括号不成对
-- 第 144 页｜OCR 原文：`ey=LiAdslde)|5 100%=|Ady/dy|X 100%(8-20)`｜怀疑点：括号不成对
-- 第 144 页｜OCR 原文：`c=G49+(ZH)+(GE)+]`｜怀疑点：OCR 平均置信度 26 偏低；括号不成对
-- 第 144 页｜OCR 原文：`AC=C,—Cu=Cf 2 M42+-2(A40)"+.)`｜怀疑点：括号不成对
-- 第 144 页｜OCR 原文：`e=2{1+(2)+(Ft)+](8-21)`｜怀疑点：括号不成对
-- 第 145 页｜OCR 原文：`<=ea)|x 100%=(a%)"x 100%(8-23)`｜怀疑点：括号不成对
-- 第 145 页｜OCR 原文：`Gre,(Gah de tau)!(G,ad tae bade)=doe=Ket`｜怀疑点：OCR 平均置信度 26 偏低
-- 第 146 页｜OCR 原文：`|||Fall]=1||`｜怀疑点：括号不成对
-- 第 146 页｜OCR 原文：`|1 1é{]”t z a=|`｜怀疑点：括号不成对
-- 第 146 页｜OCR 原文：`perf#iL|“=|`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 146 页｜OCR 原文：`I a`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 147 页｜OCR 原文：`it Spear`｜怀疑点：OCR 平均置信度 18 偏低
-- 第 147 页｜OCR 原文：`See a I 6`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 148 页｜OCR 原文：`Ks E CN ca`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 148 页｜OCR 原文：`“4D.Ds S58Rt,[ARR T=>R,//}-----上_，`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
-- 第 148 页｜OCR 原文：`U,=WER Rs)1 ReRs)Tn Ar`｜怀疑点：OCR 平均置信度 33 偏低；括号不成对
-- 第 148 页｜OCR 原文：`=+1)eRe\`｜怀疑点：括号不成对
-- 第 148 页｜OCR 原文：`RR,RR)=(hh+hoR ER`｜怀疑点：OCR 平均置信度 18 偏低
-- 第 150 页｜OCR 原文：`Rea C.+Cy Ci.+Ca`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 151 页｜OCR 原文：`|GB Key+y+B=ec+24)+2(8-41)`｜怀疑点：OCR 平均置信度 32 偏低；括号不成对
-- 第 154 页｜OCR 原文：`pod yE iE=`｜怀疑点：OCR 平均置信度 20 偏低
-- 第 155 页｜OCR 原文：`I RW ERIK.RB`｜怀疑点：OCR 平均置信度 42 偏低；含疑似 OCR 错读的字母串
-- 第 155 页｜OCR 原文：`mein Vey N(UB ERS.eFC ER`｜怀疑点：括号不成对
-- 第 155 页｜OCR 原文：`Ry kh JB VC EAE SE`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 164 页｜OCR 原文：`SAT.(RUF Rb KE Mh Ee eT ET`｜怀疑点：OCR 平均置信度 34 偏低；括号不成对
-- 第 164 页｜OCR 原文：`pam oo`｜怀疑点：OCR 平均置信度 19 偏低
-- 第 169 页｜OCR 原文：`LPR`｜怀疑点：OCR 平均置信度 36 偏低
-- 第 169 页｜OCR 原文：`AAA Vi AN`｜怀疑点：OCR 平均置信度 32 偏低
-- 第 169 页｜OCR 原文：`AT as WW`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 169 页｜OCR 原文：`PFA G FF 7 RD.`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 170 页｜OCR 原文：`d=ata Pam(9-3)`｜怀疑点：OCR 平均置信度 38 偏低
-- 第 171 页｜OCR 原文：`10 05 9(2)0=Um 1(F)](9-6)`｜怀疑点：括号不成对
-- 第 171 页｜OCR 原文：`KBB RF te ABE Di EE`｜怀疑点：OCR 平均置信度 29 偏低
-- 第 172 页｜OCR 原文：`v=tm(1)(9-7)`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 172 页｜OCR 原文：`RHP OWE.`｜怀疑点：OCR 平均置信度 5 偏低
-- 第 174 页｜OCR 原文：`f=Sey=fay《9-12)`｜怀疑点：括号不成对
-- 第 176 页｜OCR 原文：`m=1—2)4 f=(4)+aresin”二(9-17)`｜怀疑点：OCR 平均置信度 38 偏低；括号不成对
-- 第 176 页｜OCR 原文：`gy=Py=a(1-125 5 et(9-21)`｜怀疑点：OCR 平均置信度 42 偏低；括号不成对
-- 第 177 页｜OCR 原文：`ta)`｜怀疑点：OCR 平均置信度 31 偏低；括号不成对
-- 第 178 页｜OCR 原文：`wo BEBE RET AY FABLE`｜怀疑点：OCR 平均置信度 41 偏低；含疑似 OCR 错读的字母串
-- 第 180 页｜OCR 原文：`f=Saeco**](9-32)`｜怀疑点：括号不成对
-- 第 181 页｜OCR 原文：`APS ee Se GE A Bs GE ak Hs HS A`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 181 页｜OCR 原文：`或wy=[22(£)tom jar(9-40)`｜怀疑点：括号不成对
-- 第 181 页｜OCR 原文：`ak HERBIER,R=,FMT LH 9-3。`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 182 页｜OCR 原文：`fete Lier PIM eee HG Getto Ett d)`｜怀疑点：OCR 平均置信度 17 偏低；括号不成对
-- 第 182 页｜OCR 原文：`BLIGE AES eH BARA.AGS SU HE KL eR wae Oa`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
-- 第 183 页｜OCR 原文：`v=(1一e)[oe(9-48)`｜怀疑点：括号不成对
-- 第 184 页｜OCR 原文：`mee Mh`｜怀疑点：OCR 平均置信度 33 偏低
-- 第 185 页｜OCR 原文：`|+=芝`｜怀疑点：OCR 平均置信度 21 偏低
-- 第 185 页｜OCR 原文：`XH ARE`｜怀疑点：OCR 平均置信度 37 偏低
-- 第 185 页｜OCR 原文：`a ee ee ee ee wv`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 186 页｜OCR 原文：`ay=Aa,[Zap(9-52)||74a`｜怀疑点：括号不成对
-- 第 186 页｜OCR 原文：`a=KKK,SS`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 187 页｜OCR 原文：`In=f(D?—a’up(9-54)`｜怀疑点：括号不成对
-- 第 188 页｜OCR 原文：`NHK.PEPSI AE.RE 2`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
-- 第 189 页｜OCR 原文：`被测液体wy=ac,[E[OOP`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
-- 第 189 页｜OCR 原文：`av=din)Oe(9-60)`｜怀疑点：括号不成对
-- 第 189 页｜OCR 原文：`BETH gh.gy ABE LORE EAI OA BU Za HE ABS A BALE Pa BE`｜怀疑点：OCR 平均置信度 33 偏低；含疑似 OCR 错读的字母串
-- 第 190 页｜OCR 原文：`Ww=eae|e[Pa y~,/®[2 Fab/`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
-- 第 190 页｜OCR 原文：`SA oo.pS ATER ERAS F EE`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 190 页｜OCR 原文：`RIA SS Ror`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 191 页｜OCR 原文：`sth U Fe a OU AE ht HERS`｜怀疑点：OCR 平均置信度 21 偏低；含疑似 OCR 错读的字母串
-- 第 191 页｜OCR 原文：`ts=`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 192 页｜OCR 原文：`=|pce`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 192 页｜OCR 原文：`PF oa`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 192 页｜OCR 原文：`e=ml1t+Alt—2)](9-66)`｜怀疑点：括号不成对
-- 第 192 页｜OCR 原文：`Gm=PFy一gypo[1十Bi—£9]=aypo+qypoPlto—t)(9-67)`｜怀疑点：括号不成对
-- 第 193 页｜OCR 原文：`|am=ly=eK 4)"=K J Bp=K 4]Atpo 5=C[ap F(9-71)`｜怀疑点：括号不成对
-- 第 193 页｜OCR 原文：`A C.—BR,C.=K,/0 Do’`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 193 页｜OCR 原文：`oot`｜怀疑点：OCR 平均置信度 6 偏低
-- 第 193 页｜OCR 原文：`SCH mn IRI LTE As`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 194 页｜OCR 原文：`rrwimecnonisnee coma|=|`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 194 页｜OCR 原文：`e=f(6 APs pisk)`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 194 页｜OCR 原文：`d,=dm[1+AG一20)](9-75)`｜怀疑点：括号不成对
-- 第 195 页｜OCR 原文：`p=NAGA ph(9-78)`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 195 页｜OCR 原文：`i a`｜怀疑点：OCR 平均置信度 16 偏低
-- 第 197 页｜OCR 原文：`a a`｜怀疑点：OCR 平均置信度 24 偏低
-- 第 199 页｜OCR 原文：`if FLERE E和圆简形厚度e AHERLA,E=(0.02~0.05)`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 199 页｜OCR 原文：`ZN C1)AER ADR(ELS Tah A EECA HE`｜怀疑点：OCR 平均置信度 31 偏低；含疑似 OCR 错读的字母串
-- 第 199 页｜OCR 原文：`B=(©.02~0.05)Ds 0,RATA ee OA,(PERF`｜怀疑点：OCR 平均置信度 38 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 199 页｜OCR 原文：`ae eee SSE MEE Ye MeO OF D=50`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 200 页｜OCR 原文：`aL=[o.2—(22828 0.5225)"la(0-1)`｜怀疑点：括号不成对
-- 第 200 页｜OCR 原文：`SRARTOEARL,WUE E Nee 0.1D。当8B<0.5 HY,r1=0.2d-£0.02d,`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 200 页｜OCR 原文：`re=4£0.08d 4 920.5 if,ry=0.2d+£0.006d,r=F+0.01d.`｜怀疑点：OCR 平均置信度 36 偏低
-- 第 201 页｜OCR 原文：`S EVES Ii ASE.HEFL TEI AE`｜怀疑点：OCR 平均置信度 32 偏低；含疑似 OCR 错读的字母串
-- 第 201 页｜OCR 原文：`YY ARSED HE a PE`｜怀疑点：OCR 平均置信度 29 偏低；含疑似 OCR 错读的字母串
-- 第 201 页｜OCR 原文：`F203 g=4~10mm RSP LETHE Z)=25.4mm,下游`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 203 页｜OCR 原文：`SDSS ce`｜怀疑点：OCR 平均置信度 0 偏低；含疑似 OCR 错读的字母串
-- 第 203 页｜OCR 原文：`jw[=[neo ale fe feof`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
-- 第 204 页｜OCR 原文：`P+FB tag re(10-2)`｜怀疑点：OCR 平均置信度 32 偏低
-- 第 205 页｜OCR 原文：`q=ad?[zap=Ed’[=a do-1)`｜怀疑点：OCR 平均置信度 31 偏低；括号不成对
-- 第 205 页｜OCR 原文：`dn=-7 XE v瑟太一a 2 gD/2m Mp(10-12)`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 205 页｜OCR 原文：`=Cap[2,,-Co/2_`｜怀疑点：括号不成对
-- 第 205 页｜OCR 原文：`qv一ae Ed?[ap=ac p°D?[ap(10-15)`｜怀疑点：括号不成对
-- 第 206 页｜OCR 原文：`*tF DAID/2 RR,L’1=1,L’,=0.47,HF L120.433 3，因此pt 1g")`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
-- 第 206 页｜OCR 原文：`e=1—(0.41+0.3581(10-18)`｜怀疑点：括号不成对
-- 第 207 页｜OCR 原文：`HERE TANTEI`｜怀疑点：OCR 平均置信度 11 偏低；含疑似 OCR 错读的字母串
-- 第 207 页｜OCR 原文：`HR HI`｜怀疑点：OCR 平均置信度 32 偏低
-- 第 207 页｜OCR 原文：`EH LER JUTE NTN`｜怀疑点：OCR 平均置信度 19 偏低；含疑似 OCR 错读的字母串
-- 第 207 页｜OCR 原文：`Tit 21M arommnensnitomms 058 ns 07`｜怀疑点：OCR 平均置信度 32 偏低
-- 第 207 页｜OCR 原文：`oer Ou Pri ou Lo IERIE`｜怀疑点：OCR 平均置信度 18 偏低；含疑似 OCR 错读的字母串
-- 第 207 页｜OCR 原文：`oss LL PERSE Eto 05 ost nels`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
-- 第 207 页｜OCR 原文：`sf 2 SH`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 207 页｜OCR 原文：`CTT ea ny`｜怀疑点：OCR 平均置信度 25 偏低
-- 第 207 页｜OCR 原文：`oos UI CHR He 02`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 207 页｜OCR 原文：`OSH NERDY sma-ac[TTTTTT`｜怀疑点：OCR 平均置信度 29 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 207 页｜OCR 原文：`eos Pee Tn 2 vo te PT`｜怀疑点：OCR 平均置信度 24 偏低
-- 第 207 页｜OCR 原文：`ott HE of tL`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 208 页｜OCR 原文：`Aw=(1—Bap(10-21)`｜怀疑点：括号不成对
-- 第 210 页｜OCR 原文：`Aa ede Sto Bp`｜怀疑点：OCR 平均置信度 0 偏低
-- 第 210 页｜OCR 原文：`PEE AMA Co=C.o,Bl 8一0.637 83,BiRRHRAKM MRAM C...`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 211 页｜OCR 原文：`A C,‘|=[esse 0.60329|=6.5X10°<5xX 10>`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
-- 第 211 页｜OCR 原文：`cit L`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 211 页｜OCR 原文：`RK c=1.3,`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 212 页｜OCR 原文：`Ap=APnne(Gmuch/Gnumax)?=210 X 103 X(2ee=134.4 x 103(Pa)`｜怀疑点：括号不成对
-- 第 213 页｜OCR 原文：`8=(1+37)`｜怀疑点：OCR 平均置信度 43 偏低
-- 第 213 页｜OCR 原文：`a.=D.(TF x)`｜怀疑点：OCR 平均置信度 26 偏低
-- 第 213 页｜OCR 原文：`(1)第一步:WORE Co=0.95,eo=0.99,AULA`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 213 页｜OCR 原文：`则A=(l+x2)一[+=0.65748`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
-- 第 213 页｜OCR 原文：`ve.{i=(1-228).1]`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
-- 第 214 页｜OCR 原文：`a=(1+34)°°=[+=0.657 04`｜怀疑点：括号不成对
-- 第 214 页｜OCR 原文：`Cz=0.990 0—0.226 2B41一(0.00175甩2一0.003 3 my(go ye`｜怀疑点：括号不成对
-- 第 214 页｜OCR 原文：`2=O.»226 Beh”(0.001 TSBe!—0-008 3B)Rena`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 214 页｜OCR 原文：`e=9(1 pi)(-*a)Apa 1—p'(1—92s)`｜怀疑点：OCR 平均置信度 16 偏低
-- 第 214 页｜OCR 原文：`h&=(1+x3)=(1+qq7eaR)一0.65700`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 214 页｜OCR 原文：`C=0.990 0—0.226 22,¢!—(0.001 754%—0.003 3 r(guy"`｜怀疑点：括号不成对
-- 第 214 页｜OCR 原文：`x(Xi`｜怀疑点：括号不成对
-- 第 214 页｜OCR 原文：`mat)`｜怀疑点：OCR 平均置信度 32 偏低；括号不成对
-- 第 215 页｜OCR 原文：`HE B=0.65,EWRUSS—BH IE 90°85,RUSS—BEE ae A Pe BL`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
-- 第 215 页｜OCR 原文：`a=[(E)+(2)+(72a)(B)+(六)(学)+4(@)+48)]`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
-- 第 216 页｜OCR 原文：`EATERY 95 YN Ais EMOTE`｜怀疑点：OCR 平均置信度 29 偏低；含疑似 OCR 错读的字母串
-- 第 216 页｜OCR 原文：`‘se=ZS66 5 100%=0.67%`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 216 页｜OCR 原文：`coc AE LHC RL 5`｜怀疑点：OCR 平均置信度 26 偏低
-- 第 217 页｜OCR 原文：`==séWF MEOH,4 B>0.6 HT,AF`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 217 页｜OCR 原文：`%40.1%,%—+0.2%,2a=+1.0%`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 217 页｜OCR 原文：`be=[(E)+(2)+(ge)(B)+(aa)(8)+3(8)+4 2]`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 217 页｜OCR 原文：`=[0.9+0.02+(79 ge7 oF)0.28+(9-570)`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
-- 第 218 页｜OCR 原文：`©=1—(0.484+1.548 eb(&=+2.5 92%)(10-28)`｜怀疑点：括号不成对
-- 第 219 页｜OCR 原文：`Ie isms`｜怀疑点：OCR 平均置信度 13 偏低
-- 第 219 页｜OCR 原文：`A Le 5`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 219 页｜OCR 原文：`Ry ae`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 223 页｜OCR 原文：`sat H=/\a==ne`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 224 页｜OCR 原文：`go)PLZ`｜怀疑点：OCR 平均置信度 28 偏低；括号不成对
-- 第 225 页｜OCR 原文：`OZ Doken_L.ag DAM RA CEE A LOE A`｜怀疑点：OCR 平均置信度 24 偏低
-- 第 226 页｜OCR 原文：`i SURE SMR kK 8 6S OQ EP`｜怀疑点：OCR 平均置信度 36 偏低；含疑似 OCR 错读的字母串
-- 第 226 页｜OCR 原文：`Apo=Leig—Hoeg—(L—Hose多了1 7 BEEBE a`｜怀疑点：OCR 平均置信度 40 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 227 页｜OCR 原文：`=COPS.2 Pease rence cae`｜怀疑点：OCR 平均置信度 16 偏低；含疑似 OCR 错读的字母串
-- 第 227 页｜OCR 原文：`=((L—Dp,+bale—CHop,;`｜怀疑点：括号不成对
-- 第 227 页｜OCR 原文：`=L(p,—pg—lp,—pg#`｜怀疑点：括号不成对
-- 第 228 页｜OCR 原文：`Abu=(L—Dre+oat—Hopes—(L—Hoe(11-8)`｜怀疑点：括号不成对
-- 第 228 页｜OCR 原文：`CL—Deve 8—Howe—CL—Ho peg=CL—L005 8—Hopwsg—(L—Ho psg`｜怀疑点：括号不成对
-- 第 228 页｜OCR 原文：`Ap=(L—D pws+hag—Lose(11-10)`｜怀疑点：括号不成对
-- 第 228 页｜OCR 原文：`L=Sy FO(11-117`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
-- 第 228 页｜OCR 原文：`EPIRA,Aps=pse—035 3 Apv一ore一ou。`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 228 页｜OCR 原文：`Ap=Abs—AH(ou—pf=Le—pe—ow—pad&—Hp—pe`｜怀疑点：括号不成对
-- 第 228 页｜OCR 原文：`1—Mena pede+Loy=pag—Ap(1-13)`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 228 页｜OCR 原文：`KA pep.Pe LAPD F AK 5 REE`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
-- 第 228 页｜OCR 原文：`(pw—pg=Ki—Kip`｜怀疑点：括号不成对
-- 第 229 页｜OCR 原文：`五一开关2=“Ki—Kip C1-14)`｜怀疑点：括号不成对
-- 第 229 页｜OCR 原文：`a p`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 229 页｜OCR 原文：`=77 tf`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 229 页｜OCR 原文：`Ap=pi—p-=Low~[CH+AD vg+(L—Hy—AMD pg|`｜怀疑点：括号不成对
-- 第 229 页｜OCR 原文：`=(L—Hy—AA)(pw—eB`｜怀疑点：括号不成对
-- 第 229 页｜OCR 原文：`Ap’一办一办=Lipsg—Lipsg=Li(oe—ps8`｜怀疑点：括号不成对
-- 第 230 页｜OCR 原文：`ST We PUL IE Hr EAL BOP GEE ST`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 230 页｜OCR 原文：`Tay ST AA A AAAS.Loe`｜怀疑点：OCR 平均置信度 34 偏低；含疑似 OCR 错读的字母串
-- 第 230 页｜OCR 原文：`Eg Doe ae pee woe fn XS`｜怀疑点：OCR 平均置信度 25 偏低
-- 第 230 页｜OCR 原文：`HES BETA LAH if ERE Tt Ii`｜怀疑点：OCR 平均置信度 17 偏低；含疑似 OCR 错读的字母串
-- 第 230 页｜OCR 原文：`Ap=pi p-=(L-—mMag+mows—Howg—(L—Dosg(11-16)`｜怀疑点：括号不成对
-- 第 230 页｜OCR 原文：`SO og FALE`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
-- 第 231 页｜OCR 原文：`名IGG Co RF]C=FE`｜怀疑点：OCR 平均置信度 29 偏低；括号不成对
-- 第 231 页｜OCR 原文：`NEXT`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 231 页｜OCR 原文：`BU Re`｜怀疑点：OCR 平均置信度 27 偏低
-- 第 232 页｜OCR 原文：`dd i`｜怀疑点：OCR 平均置信度 29 偏低
-- 第 232 页｜OCR 原文：`ty 2a`｜怀疑点：OCR 平均置信度 36 偏低
-- 第 234 页｜OCR 原文：`a=[ke(11-18)`｜怀疑点：括号不成对
-- 第 234 页｜OCR 原文：`Ho SBR`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 234 页｜OCR 原文：`a=2 Ate`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 234 页｜OCR 原文：`Il=Ihe“`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 236 页｜OCR 原文：`POS SHe“r=”Pee eae可`｜怀疑点：OCR 平均置信度 11 偏低
-- 第 236 页｜OCR 原文：`a I`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 238 页｜OCR 原文：`SATU.BeOS LOR Ce AE HH TT`｜怀疑点：OCR 平均置信度 27 偏低；含疑似 OCR 错读的字母串
-- 第 239 页｜OCR 原文：`sh R-—SK HR.R=8.315]Xmol«K);`｜怀疑点：括号不成对
-- 第 241 页｜OCR 原文：`SS RSS`｜怀疑点：OCR 平均置信度 15 偏低
-- 第 241 页｜OCR 原文：`SSS SSS`｜怀疑点：OCR 平均置信度 11 偏低
-- 第 241 页｜OCR 原文：`SUH suet ST ES`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 241 页｜OCR 原文：`meee ie`｜怀疑点：OCR 平均置信度 9 偏低
-- 第 243 页｜OCR 原文：`rie an`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 244 页｜OCR 原文：`Fe ENS FS ae ATR EAR Be 4 4 4 7`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 245 页｜OCR 原文：`R=BINT:2X pee SR=Hie aie—a)(2-4)`｜怀疑点：OCR 平均置信度 40 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 246 页｜OCR 原文：`Pew.SENSE`｜怀疑点：OCR 平均置信度 25 偏低；含疑似 OCR 错读的字母串
-- 第 248 页｜OCR 原文：`加=U 2 Beat i`｜怀疑点：OCR 平均置信度 25 偏低
-- 第 248 页｜OCR 原文：`UU U OD sire=|`｜怀疑点：OCR 平均置信度 33 偏低
-- 第 249 页｜OCR 原文：`nee 2 Bee AAR eR OE)`｜怀疑点：OCR 平均置信度 9 偏低；括号不成对
-- 第 249 页｜OCR 原文：`SEN RPO RS ATEN SS SOA ROR LE`｜怀疑点：OCR 平均置信度 28 偏低；含疑似 OCR 错读的字母串
-- 第 250 页｜OCR 原文：`wo MP Tow`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 250 页｜OCR 原文：`Z=Rit eta pike tel Le pe Fr|(13-4)`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 250 页｜OCR 原文：`式中Qo EARLE FR HE IE,Qo=`｜怀疑点：OCR 平均置信度 43 偏低；含疑似 OCR 错读的字母串
-- 第 252 页｜OCR 原文：`中入pi=ood7uF`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 252 页｜OCR 原文：`Ska abn cael`｜怀疑点：OCR 平均置信度 22 偏低
-- 第 252 页｜OCR 原文：`[ie=`｜怀疑点：括号不成对
-- 第 252 页｜OCR 原文：`O.1p1F O.1pF O`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 252 页｜OCR 原文：`(1)A=AURA.ER tae EB]op----------`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 252 页｜OCR 原文：`WAAL.RARER A.LE`｜怀疑点：OCR 平均置信度 34 偏低；含疑似 OCR 错读的字母串
-- 第 253 页｜OCR 原文：`PARE RE`｜怀疑点：OCR 平均置信度 27 偏低；含疑似 OCR 错读的字母串
-- 第 253 页｜OCR 原文：`lf]rab`｜怀疑点：OCR 平均置信度 8 偏低；括号不成对
-- 第 253 页｜OCR 原文：`|=INN`｜怀疑点：OCR 平均置信度 36 偏低
-- 第 253 页｜OCR 原文：`eT[EE`｜怀疑点：OCR 平均置信度 20 偏低；括号不成对
-- 第 253 页｜OCR 原文：`at ean em Eoin om)`｜怀疑点：OCR 平均置信度 30 偏低；括号不成对
-- 第 254 页｜OCR 原文：`tos on`｜怀疑点：OCR 平均置信度 43 偏低
-- 第 255 页｜OCR 原文：`ob TOE`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 255 页｜OCR 原文：`f COMO Pte]aston`｜怀疑点：括号不成对；含疑似 OCR 错读的字母串
-- 第 255 页｜OCR 原文：`en eG ANVA`｜怀疑点：OCR 平均置信度 26 偏低；含疑似 OCR 错读的字母串
-- 第 256 页｜OCR 原文：`ome=f$[(2)+(£2)++(£4)]=[Estat+Stab e+Shad)`｜怀疑点：括号不成对
-- 第 256 页｜OCR 原文：`=JF(ait OF 4-4 0%)`｜怀疑点：OCR 平均置信度 33 偏低
-- 第 256 页｜OCR 原文：`um=[Rees+Rin)(13-10)`｜怀疑点：括号不成对
-- 第 257 页｜OCR 原文：`2=_=H AA RS(ETEK,TRALEE`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对；含疑似 OCR 错读的字母串
-- 第 257 页｜OCR 原文：`ie a STRESSORS HE REE AY TELE`｜怀疑点：OCR 平均置信度 22 偏低；含疑似 OCR 错读的字母串
-- 第 257 页｜OCR 原文：`tak=27]aa.fe)3 wi`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
-- 第 258 页｜OCR 原文：`E=—W mH`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 258 页｜OCR 原文：`v=ds_A$sinwt)=w$F coswt`｜怀疑点：括号不成对
-- 第 258 页｜OCR 原文：`Ene,dt=WBIS(13-13)`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 259 页｜OCR 原文：`—m©Re=CA(X,—Xs)+KG—Xo)(13-19)`｜怀疑点：括号不成对
-- 第 260 页｜OCR 原文：`RG=0.7,ao=15,WAPERBIAHA T一1/50s，经计算得`｜怀疑点：含疑似 OCR 错读的字母串
-- 第 260 页｜OCR 原文：`HG)="11.586 22"+0.659 22?(13-25)`｜怀疑点：OCR 平均置信度 45 偏低；括号不成对
-- 第 262 页｜OCR 原文：`HOF nH L|=`｜怀疑点：OCR 平均置信度 26 偏低
-- 第 263 页｜OCR 原文：`(=)BEN SSR FARRAR`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
-- 第 263 页｜OCR 原文：`LP)`｜怀疑点：OCR 平均置信度 0 偏低；括号不成对
-- 第 264 页｜OCR 原文：`K=Fx/LB`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 264 页｜OCR 原文：`AH fx Seni Ss`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 264 页｜OCR 原文：`fe)=KN()`｜怀疑点：括号不成对
-- 第 264 页｜OCR 原文：`Na)=Fons(O*)GQ-e"%)(3-32)`｜怀疑点：OCR 平均置信度 35 偏低；括号不成对
-- 第 264 页｜OCR 原文：`Wis)=Oy Lbs 7 TET(13-33)`｜怀疑点：括号不成对
-- 第 264 页｜OCR 原文：`At,B=K./K,Bit—TbH Wis),HB REN`｜怀疑点：OCR 平均置信度 16 偏低；括号不成对
-- 第 265 页｜OCR 原文：`即Wo)=—B(13-35)`｜怀疑点：括号不成对
-- 第 266 页｜OCR 原文：`ant 7 Te`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 266 页｜OCR 原文：`went TRS)aa`｜怀疑点：OCR 平均置信度 24 偏低；括号不成对
-- 第 271 页｜OCR 原文：`wol>[»[=|»[*[*[#|[»]@]™`｜怀疑点：OCR 平均置信度 0 偏低；括号不成对
-- 第 272 页｜OCR 原文：`of TwoToTeTaTeTw TwoTa`｜怀疑点：OCR 平均置信度 10 偏低
-- 第 272 页｜OCR 原文：`melee[=[*[«[*[*[le]`｜怀疑点：OCR 平均置信度 0 偏低；括号不成对
-- 第 272 页｜OCR 原文：`mole[etel*lel=[e[*=[#[=`｜怀疑点：OCR 平均置信度 3 偏低；括号不成对
-- 第 275 页｜OCR 原文：`Pd ed ea edie eed ak`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 275 页｜OCR 原文：`YE 0.1 5.0 15.0 20.0 25.0 30.0 CO)`｜怀疑点：括号不成对
-- 第 276 页｜OCR 原文：`soso 4 4 vos 6 oS OF S04 8 8`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 276 页｜OCR 原文：`se SSO 7.NS 4a aoe SS a`｜怀疑点：OCR 平均置信度 29 偏低
-- 第 276 页｜OCR 原文：`38 8=B&B gs S/s N@7 ee ee`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 276 页｜OCR 原文：`=+2 8 mH®81g 8 8¢es 5s 8`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 276 页｜OCR 原文：`人ao+a Cla=m+«©==@oOo一`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 276 页｜OCR 原文：`KEloloa@of[e=nun WwW-OG©ne 2`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
-- 第 276 页｜OCR 原文：`=~/|B S§SIs«os 6 6S KY mh x ec 6 6S&`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 276 页｜OCR 原文：`BlSsl|rt}eis==F x+ys+节+y+y+x¥`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 276 页｜OCR 原文：`a a«s a@on=oOo x 8 oc©&`｜怀疑点：OCR 平均置信度 45 偏低
-- 第 276 页｜OCR 原文：`o/%72 2*CO DP==OM Ww~~O09 NHN HK中`｜怀疑点：OCR 平均置信度 26 偏低
-- 第 276 页｜OCR 原文：`a fF OD GD oo DOD DUD UMD a DPD DPD DBD DH`｜怀疑点：OCR 平均置信度 31 偏低
-- 第 276 页｜OCR 原文：`fee(2 7 8 7 8 7 S S A x cs a Sb Ss`｜怀疑点：括号不成对
-- 第 276 页｜OCR 原文：`BMS)s-A a a Bo oe a a a AS A NN`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
-- 第 276 页｜OCR 原文：`Bre`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 276 页｜OCR 原文：`al@r]e7 Ss 8 2 8=S&S a SAN&a 2@&&`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`==]+2 2 q a©=o&©`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`>io oO+2=8 Oo=©qe— -`｜怀疑点：OCR 平均置信度 38 偏低
-- 第 277 页｜OCR 原文：`Elo ry rad tied=i a N a Ny Cel oo oe)i)+`｜怀疑点：OCR 平均置信度 43 偏低；括号不成对
-- 第 277 页｜OCR 原文：`&a 9 00 a Sr加Q ry Q fre)°=~`｜怀疑点：OCR 平均置信度 41 偏低；括号不成对
-- 第 277 页｜OCR 原文：`its)Lol Y cp Oo©Oo n wo,CN a so n i=}`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`i nN Land wD oO ss a《0 Se Nn=)中tt`｜怀疑点：OCR 平均置信度 39 偏低；括号不成对
-- 第 277 页｜OCR 原文：`a oo&wo w st i)N bond i=)Q oo o Sy`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`N Nn a vet inl=i=}CD oO o i=]i=}+co`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`Ss&S 8 BS Ss=“&8&&BBS%28`｜怀疑点：OCR 平均置信度 43 偏低
-- 第 277 页｜OCR 原文：`i=][J Q Co o Q i=4 Oo oS[=己=][<3 oS`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
-- 第 277 页｜OCR 原文：`So=is o is}isi Oo Co is}is Co=i=)i=`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`S Q i=4 i=]oe i=]Q i=o So i}c=人加Q`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`o Oo o oO心o i=is)Co o So=Cc i=)`｜怀疑点：括号不成对
-- 第 277 页｜OCR 原文：`Pred`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 277 页｜OCR 原文：`=7 ee eS 7 2 2 Ss os as&s`｜怀疑点：OCR 平均置信度 35 偏低
-- 第 278 页｜OCR 原文：`a DO 6[CR CE`｜怀疑点：OCR 平均置信度 32 偏低；括号不成对
-- 第 278 页｜OCR 原文：`a oO oe ee`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 278 页｜OCR 原文：`CE>=mo mp Fs中&`｜怀疑点：OCR 平均置信度 40 偏低
-- 第 278 页｜OCR 原文：`rT)CC SS Se`｜怀疑点：OCR 平均置信度 37 偏低；括号不成对
-- 第 278 页｜OCR 原文：`B+Oo So&©©o ow Ss o@A 0 c=oo~`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 278 页｜OCR 原文：`x§—>3=3 j++>`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 278 页｜OCR 原文：`=A PD OC CGC oo on fF NOOSE UMM Co Of@DH CO`｜怀疑点：OCR 平均置信度 38 偏低；含疑似 OCR 错读的字母串
-- 第 278 页｜OCR 原文：`后a oe Se aS a=8`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 278 页｜OCR 原文：`no oOo se CB NN mo 7m©OS=nN—s*DB©BD`｜怀疑点：OCR 平均置信度 41 偏低
-- 第 278 页｜OCR 原文：`=z a©A NAN oo ae HOO ce 6s¥SCS Ss`｜怀疑点：OCR 平均置信度 42 偏低
-- 第 278 页｜OCR 原文：`Nn 9M CD CO rt[CR ES Nm HM lO`｜怀疑点：OCR 平均置信度 36 偏低；括号不成对
-- 第 278 页｜OCR 原文：`co 00S a gs eae`｜怀疑点：OCR 平均置信度 23 偏低
-- 第 278 页｜OCR 原文：`in oclUCmUmUNUUCUCNCLUWNN`｜怀疑点：OCR 平均置信度 9 偏低；含疑似 OCR 错读的字母串
-- 第 278 页｜OCR 原文：`wo a NN=Oo fF`｜怀疑点：OCR 平均置信度 43 偏低
-- 第 279 页｜OCR 原文：`中oD&O©只=mem Oo DOD OUD~o©Db WwW`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 279 页｜OCR 原文：`SS MSN 7M OF Se st mp 6 6`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 279 页｜OCR 原文：`Q~29 8S FH oO Oo H=©o MP WwW 5`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 279 页｜OCR 原文：`fe NN NH MM OO SH ey oF Fm 8 lO>=CO`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 279 页｜OCR 原文：`eo a+o ve=©eo-e 0`｜怀疑点：OCR 平均置信度 39 偏低
-- 第 279 页｜OCR 原文：`Si/e=+B&B&aA 4 B@HK.::.|站`｜怀疑点：OCR 平均置信度 37 偏低
-- 第 279 页｜OCR 原文：`a=FS F 8 So FE 8i[s&8 8 S e/&`｜怀疑点：括号不成对
-- 第 280 页｜OCR 原文：`D=Dzo[1十Mptt一25)];d一dzo[1十Mu人一25)]`｜怀疑点：括号不成对
-- 第 280 页｜OCR 原文：`D=Dzo[1十Mp(一20)]id=dol 1+au(t—20)]`｜怀疑点：括号不成对
-- 第 280 页｜OCR 原文：`EEC LAT wo)`｜怀疑点：OCR 平均置信度 44 偏低；括号不成对
-- 第 280 页｜OCR 原文：`a a`｜怀疑点：OCR 平均置信度 29 偏低
-- 第 280 页｜OCR 原文：`Lows`｜怀疑点：OCR 平均置信度 33 偏低
-- 第 281 页｜OCR 原文：`FABLE B`｜怀疑点：OCR 平均置信度 39 偏低；含疑似 OCR 错读的字母串
-- 第 282 页｜OCR 原文：`=1.20`｜怀疑点：OCR 平均置信度 20 偏低
-- 第 282 页｜OCR 原文：`«=1.30`｜怀疑点：OCR 平均置信度 3 偏低
-- 第 282 页｜OCR 原文：`K=1.40`｜怀疑点：OCR 平均置信度 0 偏低
-- 第 282 页｜OCR 原文：`n=l.66`｜怀疑点：OCR 平均置信度 44 偏低
-- 第 284 页｜OCR 原文：`«=1.20`｜怀疑点：OCR 平均置信度 37 偏低
-- 第 284 页｜OCR 原文：`«=1.66`｜怀疑点：OCR 平均置信度 34 偏低
-- 第 285 页｜OCR 原文：`Rep=20 003g=80 Hy,—3%°`｜怀疑点：OCR 平均置信度 28 偏低
-- 第 286 页｜OCR 原文：`(对其他取东法|0.7|4 D=75mmit,+4%`｜怀疑点：括号不成对
-- 第 287 页｜OCR 原文：`CEB-64B wisest`｜怀疑点：OCR 平均置信度 30 偏低
-- 第 292 页｜OCR 原文：`LAH pe as,=2汪军`｜怀疑点：OCR 平均置信度 40 偏低
 
-## 表格未还原（31 条）
+## 表格未还原（31 条，已解决 31 条，未解决 0 条）
 
-- 第 23 页｜OCR 原文：`表2-2列出了不同显著性水平e及自由度，时，相应的上分布的置信系数上〈a,v)的`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 23 页｜OCR 原文：`表2-2 4分布的置信系数+(a,v)`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 26 页｜OCR 原文：`表2-3格拉布斯准则临界值T_(mn，o)`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 35 页｜OCR 原文：`表3-1 ITS一90定义的固定点`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 37 页｜OCR 原文：`表3-3 ITS—90与EPT—76以及ITS一90与IPTV一68之间的差值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 40 页｜OCR 原文：`表3-4列出一些测温仪表以及它们的工作原理。其中序号1一5是常用的测温仪表，`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 40 页｜OCR 原文：`表3-4温度计分类表`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 44 页｜OCR 原文：`表3-6液体压力式温产计常用工作液体的主要技术数据`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 44 页｜OCR 原文：`表3-7常用液体及其有关数据`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 51 页｜OCR 原文：`表4-1补偿导线的`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 55 页｜OCR 原文：`表4-2常用标准化热电偶简要`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 58 页｜OCR 原文：`表4-3 a缘材料`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 59 页｜OCR 原文：`表4-4热电偶用保护套管的材料`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 60 页｜OCR 原文：`表4-5对不同套管推荐的最高工作温度c`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 61 页｜OCR 原文：`表4-6铠装热电偶外径、热端形式与时间常数的关系`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 69 页｜OCR 原文：`表4-10铠装热电阻的时间常数、引出线直径和引出线电阻值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 78 页｜OCR 原文：`表5-1动圈表型号各节、各位的代号及意义`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 92 页｜OCR 原文：`表5-2系数乘法器SG671真值表`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 126 页｜OCR 原文：`表8-1各种压力单位的换算关系`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 127 页｜OCR 原文：`表8-2。`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 127 页｜OCR 原文：`表8-2常用封液在不同温度下的密度`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 164 页｜OCR 原文：`表8-5活塞式压力计的准确度等级AR。`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 166 页｜OCR 原文：`表8-6压力量值传递系统表`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 172 页｜OCR 原文：`表9-1光省管道速度分布公式中的二值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 172 页｜OCR 原文：`表9-2光滑管道中平均流速与最大流速之比及平均流速所在位置`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 172 页｜OCR 原文：`表9-3光滑管道中直径上的平均流速与最大流速之比`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 185 页｜OCR 原文：`表9-S各测点的权值`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 186 页｜OCR 原文：`表9-5中互和L为矩形管道的高和宽。y和<z为测点在高和宽的方向上与管壁之间的`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 202 页｜OCR 原文：`表10-2节流件上下游侧的最小直管段长度`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 203 页｜OCR 原文：`表10-3孔板上游侧管道相对粗糙度上限`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
-- 第 217 页｜OCR 原文：`表10-7 aim由此也可看出，被测介质参数改变对流`｜怀疑点：表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对
+
+## QA 裁定（第 1 块，PDF 1–20 页，共 19 条，全部解决）
+
+- 第 2 页｜OCR 原文：`REGONG CELIANG JI YIBIAO`｜裁定：原书正确，非误读。扉页书名上方拼音行，原书即印“REGONG CELIANG JI YIBIAO”。已按原书转录为正文（非公式）。依据：p002.png。
+- 第 2 页｜OCR 原文：`ok GY EE`｜裁定：OCR 垃圾，无此文字，删除。原页无此内容；骨架漏了“黄素逸 苏杰 主审”一行，已按原图补入。依据：p002.png。
+- 第 3 页｜OCR 原文：`ISBN 978-7-5123-1537-2`｜裁定：原书正确，ISBN 无误。已按原书转录为正文（非公式）。依据：p003.png。
+- 第 3 页｜OCR 原文：`RRA BD wR`｜裁定：OCR 垃圾，无此文字，删除。依据：p003.png。
+- 第 4 页｜OCR 原文：`Bi hr ieee ey eal cee ee aan 2a oad Ai`｜裁定：页眉横幅（普通高等教育“十一五”国家级规划教材 → 热工测量及仪表（第三版））的 OCR 误读。横幅已有裁图 images/p004_img_1.png 嵌回原位，垃圾行删除，不重复转录为正文。依据：p004.png、p004_img_1.png。
+- 第 5 页｜OCR 原文：`aia 4 et 2a ape Be era an aid a aa`｜裁定：页眉横幅的 OCR 误读。横幅已有裁图 images/p005_img_1.png，垃圾行删除。依据：p005.png。
+- 第 5 页｜OCR 原文：`Ee Ee me(EN)`｜裁定：页眉横幅的 OCR 误读残片，删除。依据：p005.png。
+- 第 8 页｜OCR 原文：`EEE EC a en eee aE`｜裁定：页眉横幅的 OCR 误读。横幅已有裁图 images/p008_img_1.png，垃圾行删除。依据：p008.png。
+- 第 12 页｜OCR 原文：`os)ss KK a-4)`｜裁定：式 (1-4) 传递函数的 OCR 残片（另有“K,Ka”“ECs)1+K,Rox,s+K,K2K;”两处残片同属此式）。已按原图重建：$$\frac{\theta(s)}{E(s)} = \frac{K_1\frac{K_2}{s}}{1+K_1\frac{K_2}{s}K_3} = \frac{K_1K_2}{s+K_1K_2K_3} \tag{1-4}$$依据：p012.png。
+- 第 13 页｜OCR 原文：`d=2—-4 a-7?)`｜裁定：式 (1-7) 的 OCR 误读。已按原图重建：$$\delta = x - \mu \tag{1-7}$$依据：p013.png。
+- 第 16 页｜OCR 原文：`ais 4 er 2S oa Pe aL oe Ba al]a Ff`｜裁定：页眉横幅的 OCR 误读。横幅已有裁图 images/p016_img_1.png，垃圾行删除。依据：p016.png。
+- 第 18 页｜OCR 原文：`f()=or(—23)(2-2)`｜裁定：式 (2-2) 的 OCR 误读。已按原图重建：$$f(\delta) = \frac{1}{\sigma\sqrt{2\pi}}\exp\left(-\frac{\delta^2}{2\sigma^2}\right) \tag{2-2}$$依据：p018.png。
+- 第 18 页｜OCR 原文：`FO)=f(x)5 Vix h`｜裁定：无编号式 $f(\delta) = f(x) = \frac{1}{\sigma\sqrt{2\pi}} = h$ 的 OCR 误读。已按原图重建（原书无编号，不加 \tag）。依据：p018.png。
+- 第 18 页｜OCR 原文：`o=lim[2 Sy58=lim[Aap(2-5)`｜裁定：式 (2-5) 的 OCR 误读。已按原图重建：$$\sigma = \lim_{n\to\infty}\sqrt{\frac{1}{n}\sum_{i=1}^{n}\delta_i^2} = \lim_{n\to\infty}\sqrt{\frac{1}{n}\sum_{i=1}^{n}(x_i-\mu)^2} \tag{2-5}$$依据：p018.png。
+- 第 19 页｜OCR 原文：`P(-a<6<a)=Pid|<a)=2]geen 3)(2-6)`｜裁定：式 (2-6) 的 OCR 误读。已按原图重建：$$P\{-a \leqslant \delta \leqslant a\} = P\{|\delta| \leqslant a\} = 2\int_0^a \frac{1}{\sigma\sqrt{2\pi}}\exp\left(-\frac{\delta^2}{2\sigma^2}\right)\mathrm{d}\delta \tag{2-6}$$依据：p019.png。
+- 第 19 页｜OCR 原文：`P{|é|<a}=P{|8|<2}=p(|2|<z}=Fel iexw(-F ae=¢Lz](2-8)`｜裁定：式 (2-8) 的 OCR 误读。已按原图重建：$$P\{|\delta| \leqslant a\} = P\{|\delta| \leqslant z\sigma\} = P\left\{\left|\frac{\delta}{\sigma}\right| \leqslant z\right\} = \frac{2}{\sqrt{2\pi}}\int_0^z \exp\left(-\frac{z^2}{2}\right)\mathrm{d}z = \phi[z] \tag{2-8}$$依据：p019.png。
+- 第 20 页｜OCR 原文：`a=0.0455>20`｜裁定：显著性水平 $\alpha = 0.0455 \approx \frac{1}{22}$ 的 OCR 误读（“>20”实为分数 $\frac{1}{22}$）。已按原图重建。依据：p020.png。
+- 第 20 页｜OCR 原文：`a=0.0027 LO)Wm`｜裁定：显著性水平 $\alpha = 0.0027 \approx \frac{1}{370}$ 的 OCR 误读。已按原图重建。依据：p020.png。
+- 第 20 页｜OCR 原文：`.S=fo FA(2-11)`｜裁定：式 (2-11) 贝塞尔公式的 OCR 误读。已按原图重建：$$S = \sqrt{\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}} = \sqrt{\frac{\sum_{i=1}^{n}v_i^2}{n-1}} \tag{2-11}$$依据：p020.png。
+
+## 印误保留清单（第 1 块，PDF 1–20 页）
+
+本块未发现确切印误（0 条）。以下 3 项为存疑点，照原书保留，列此备查（正确值仅列于此清单，正文仍按原书印）：
+
+- 第 9 页，图1-2 图题“我国1978～2009年发电总装机容量变化示意”，而图内横轴自 1980 年起标（首标注值 65.87 在 1980 年）。图题年份与图内横轴起点不一致，疑为图题笔误或数据系列起止年份与绘图范围不一致。存疑，未改。
+- 第 19 页，式 (2-8) 积分 $\frac{2}{\sqrt{2\pi}}\int_0^z \exp\left(-\frac{z^2}{2}\right)\mathrm{d}z$ 中 $z$ 既作积分上限又作被积变量（严格写法应用另一哑变量，如 $\int_0^z \exp(-t^2/2)\mathrm{d}t$）。属原书符号写法不严谨，非数值错误，照原书保留。
+- 第 20 页，例2-1 中 $\alpha = 0.31731 \approx \frac{1}{3}$：$1/3 = 0.33333$，与 0.31731 相差约 5%，近似较粗。原书即印“$\approx \frac{1}{3}$”，照原书保留。
+
+## QA 裁定（第 2 块，PDF 21–40 页，共 61 条，全部解决）
+- 第 22 页｜OCR 原文：`s=Jf te"]`｜裁定：$S$ 计算式的改写式（贝塞尔公式的等价形式）的 OCR 误读。已按原图重建：$$S = \sqrt{\frac{1}{n-1}\left[\sum_{i=1}^{n}x_i^2-\frac{1}{n}\left(\sum_{i=1}^{n}x_i\right)^2\right]} = 2.0 \text{ (r/min)}$$依据：p022.png。
+- 第 22 页｜OCR 原文：`即P(-aSz—pXa}=95%`｜裁定：$P\{-a \leqslant \bar{x}-\mu \leqslant a\} = 95\%$ 的 OCR 误读。已按原图重建。依据：p022.png。
+- 第 22 页｜OCR 原文：`Ba=2S;,ik r—pHor`｜裁定：“设 $a = zS_{\bar{x}}$，记做 $\bar{x}-\mu = \delta_{\bar{x}}$”的 OCR 误读。已按原图重建。依据：p022.png。
+- 第 22 页｜OCR 原文：`HH 2-179`｜裁定：例2-2 中“查表 2-1 得”的 OCR 误读。已按原图重建。依据：p022.png。
+- 第 22 页｜OCR 原文：`P{x—a<p<axta}=95%`｜裁定：$P\{x-a \leqslant \mu \leqslant x+a\} = 95\%$ 的 OCR 误读。已按原图重建。依据：p022.png。
+- 第 22 页｜OCR 原文：`z=1.96`｜裁定：例2-3 中“查表 2-1 得 $z = 1.96$”的 OCR 片段；该值本身无误，已按原图确认（$P = 95\%$ 时 $z = 1.96$）。依据：p022.png。
+- 第 23 页｜OCR 原文：`Zeta]=|`｜裁定：表2-2 表头（斜线表头 $\nu = n-1$ / $a = 1-P$）的 OCR 误读。已按原图重建完整表2-2。依据：p023.png。
+- 第 23 页｜OCR 原文：`X=F4+tlaw)Sr一大十Ha ID P)(2-18)-`｜裁定：式 (2-18) 的 OCR 误读。已按原图重建：$$X = \bar{x} + t(a,\nu)S_{\bar{x}} = \bar{x} + t(a,\nu)\frac{S}{\sqrt{n}} \text{（置信概率为 } P\text{）} \tag{2-18}$$注意连接符原书印“+”（见印误清单第 3 条）。依据：p023.png。
+- 第 23 页｜OCR 原文：表2-2（表格 1）｜裁定：骨架表2-2 数据错乱（如“2.982”“2.953”“2.7510”“2258”，系 OCR 把下一列首位粘连）。已按原图完整重建表2-2（左半 $\nu$ = 1–13，右半 $\nu$ = 14–∞，$a = 0.05/0.01$ 两列）。依据：p023.png。
+- 第 23 页｜OCR 原文：表2-2（表格 2）｜裁定：骨架缺表题与斜线表头说明。已补表题“表2-2 $t$ 分布的置信系数 $t(a,\nu)$”及表头说明（$\nu = n-1$ / $a = 1-P$）。依据：p023.png。
+- 第 24 页｜OCR 原文：`均一卫==989.6CC)`｜裁定：$\bar{x} = \frac{1}{5}\sum_{i=1}^{5}x_i = 989.6$ (℃) 的 OCR 误读。已按原图重建。依据：p024.png。
+- 第 24 页｜OCR 原文：`X一苑士0.05,4)Szr=989.6413.4(°C)(P=95%)`｜裁定：$X = \bar{x} \pm t(0.05,4)S_{\bar{x}} = 989.6 \pm 13.4$ (℃) ($P = 95\%$) 的 OCR 误读。已按原图重建。依据：p024.png。
+- 第 24 页｜OCR 原文：`6,=[a(24ya(2-22)`｜裁定：式 (2-22) $\sigma_y = \sqrt{\sum_{i=1}^{m}(\frac{\partial f}{\partial x_i})^2\sigma_{x_i}^2}$ 的 OCR 误读。已按原图重建。依据：p024.png。
+- 第 25 页｜OCR 原文：`3K=Rnl0+@—20)]=6.0 X(30—20)=60.0`｜裁定：$\frac{\partial R_t}{\partial a_{20}} = R_{20}[0+(t-20)] = 6.0 \times (30-20) = 60.0$ 的 OCR 误读。已按原图重建。依据：p025.png。
+- 第 25 页｜OCR 原文：`ao=Gx X(士1%%)=0.004(40.01)=44 X 105C1/C)`｜裁定：$\sigma_{a_{20}} = a_{20} \times (\pm 1\%) = 0.004(\pm 0.01) = \pm 4 \times 10^{-5}(1/℃)$ 的 OCR 误读（指数 −5 被读成“105”）。已按原图重建。依据：p025.png。
+- 第 25 页｜OCR 原文：`a,~{1(3L0.)'=VEE DET=F DE`｜裁定：微小误差取舍原则式 $\sigma_y = \sqrt{\sum_{i=1}^{m}(\frac{\partial f}{\partial x_i}\sigma_i)^2} = \sqrt{D_1^2+D_2^2+\cdots+D_m^2}$ 的 OCR 误读。已按原图重建。依据：p025.png。
+- 第 25 页｜OCR 原文：`skys Di=Fo;—Wee.`｜裁定：$D_i = \frac{\partial f}{\partial x_i}\sigma_i$（局部误差）的 OCR 误读。已按原图重建。依据：p025.png。
+- 第 26 页｜OCR 原文：`|v;[=|一天|之3c(2-23)`｜裁定：式 (2-23) $|v_i| = |x_i-\bar{x}| > 3\sigma$ 的 OCR 误读。已按原图重建。依据：p026.png。
+- 第 26 页｜OCR 原文：表2-3（表格 1）｜裁定：骨架表2-3 前半（$n$ = 3–10）缺表题与表头，且数值行粘连。已按原图重建为完整 Markdown 表（$n$ | $a = 0.05$ | $a = 0.01$），续表见 p27。依据：p026.png。
+- 第 27 页｜OCR 原文：`z=>)x;=39.62`｜裁定：$\bar{x} = \sum_{i=1}^{16}x_i = 39.62$ 的 OCR 误读。已按原图重建（原书式中无 $\frac{1}{16}$，见印误清单第 5 条）。依据：p027.png。
+- 第 27 页｜OCR 原文：`i=]`｜裁定：$S = \sqrt{\frac{1}{16-1}\sum_{i=1}^{16}(x_i-\bar{x})^2} \approx 0.38$ 的 OCR 误读。已按原图重建。依据：p027.png。
+- 第 27 页｜OCR 原文：`||=|38.91一39.62|=0.71<3S`｜裁定：$|v_1| = |38.91-39.62| = 0.71 < 3S$ 的 OCR 误读。已按原图重建。依据：p027.png。
+- 第 27 页｜OCR 原文：`|us|=]40.56—39.62|=0.94<3S`｜裁定：$|v_{16}| = |40.56-39.62| = 0.94 < 3S$ 的 OCR 误读。已按原图重建。依据：p027.png。
+- 第 27 页｜OCR 原文：`iy-0.71`｜裁定：$\frac{|v_1|}{S} = \frac{0.71}{0.38} = 1.87 < T(16,0.05)$ 的 OCR 误读。已按原图重建。依据：p027.png。
+- 第 27 页｜OCR 原文：`由于s=93g 7 1 87<<TC8,0.05)`｜裁定：同上式在骨架中断行后的残文（“由于 $\frac{|v_1|}{S} = \frac{0.71}{0.38} = 1.87 < T(16,0.05)$”）。已按原图重建，与上条合并为一式。依据：p027.png。
+- 第 27 页｜OCR 原文：`“=o 3g=2:47>TC6,0.05)`｜裁定：$\frac{|v_{16}|}{S} = \frac{0.94}{0.38} = 2.47 > T(16,0.05)$ 的 OCR 误读。已按原图重建。依据：p027.png。
+- 第 28 页｜OCR 原文：`B=ig D)m=39.56`｜裁定：$\bar{x} = \frac{1}{15}\sum_{i=1}^{15}x_i = 39.56$ 的 OCR 误读。已按原图重建。依据：p028.png。
+- 第 28 页｜OCR 原文：`Hifi a=0.05,n=15 HH 2-34,T C15,0.05)=2.409`｜裁定：“根据 $a = 0.05$，$n = 15$ 查表 2-3 得，$T(15,0.05) = 2.409$”的 OCR 误读。已按原图重建。依据：p028.png。
+- 第 29 页｜OCR 原文：`E=75d)t=20.12`｜裁定：$\bar{x} = \frac{1}{10}\sum_{i=1}^{10}x_i = 20.12$ 的 OCR 误读。已按原图重建。依据：p029.png。
+- 第 30 页｜OCR 原文：`a(2-25)`｜裁定：式 (2-25) $\theta = \frac{a+b}{2}$、$e = \frac{a-b}{2}$ 的 OCR 误读。已按原图重建。依据：p030.png。
+- 第 30 页｜OCR 原文：`则yte=flr ten 122+229°9im+Emm)`｜裁定：$y + \varepsilon_y = f(x_1+\varepsilon_{x_1}, x_2+\varepsilon_{x_2}, \cdots, x_m+\varepsilon_{x_m})$ 的 OCR 误读。已按原图重建。依据：p030.png。
+- 第 31 页｜OCR 原文：`g=VF+e TARE)(2-34)`｜裁定：式 (2-34) $g = \sqrt{\delta^2+e^2}$（方和根法）的 OCR 误读。已按原图重建。依据：p031.png。
+- 第 33 页｜OCR 原文：`y=Flax.Kiet tn)AKIN)`｜裁定：$y = f(x_1, x_2, \cdots, x_i, \cdots, x_N)$ ($1 \leqslant i \leqslant N$) 的 OCR 误读。已按原图重建。依据：p033.png。
+- 第 33 页｜OCR 原文：`ue=[33(2£)war$23 Bf Phi ius(2-40)`｜裁定：式 (2-40) 的 OCR 误读。已按原图重建：$$u_c = \sqrt{\sum_{i=1}^{N}\left(\frac{\partial f}{\partial x_i}\right)^2(u_{x_i})^2+2\sum_{1 \leqslant i<j}^{N}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\rho_{ij}u_{x_i}u_{x_j}} \tag{2-40}$$依据：p033.png。
+- 第 33 页｜OCR 原文：`i=1 i icy F Ti OT`｜裁定：式 (2-40) 求和上下限 $\sum_{i=1}^{N}$、$\sum_{1\leqslant i<j}^{N}$ 的 OCR 误读。已按原图重建。依据：p033.png。
+- 第 33 页｜OCR 原文：`te=[>(22).(2-4)`｜裁定：式 (2-41) $u_c = \sqrt{\sum_{i=1}^{N}(\frac{\partial f}{\partial x_i})^2(u_{x_i})^2}$ 的 OCR 误读。已按原图重建。依据：p033.png。
+- 第 33 页｜OCR 原文：`4op=l,Ha f/aa,a f/i2z,AGS;Roj=—l,Ba f/az,af/az,SH,WW`｜裁定：“当 $\rho_{ij} = 1$，且 $\partial f/\partial x_i$、$\partial f/\partial x_j$ 同符号；或 $\rho_{ij} = -1$，且 $\partial f/\partial x_i$、$\partial f/\partial x_j$ 异号时，则”及式 (2-42) $u_c = \sum_{i=1}^{N}|\frac{\partial f}{\partial x_i}|u_{x_i}$ 的 OCR 误读。已按原图重建。依据：p033.png。
+- 第 33 页｜OCR 原文：`=.RATHER`｜裁定：式 (2-45) $\nu = \frac{u_c^4}{\sum_{i=1}^{N}u_i^4/\nu_i}$ 及“由于 $\nu_i$ 的值在实际测量中难以确定，一般情况下取包含因子 $k = 2\sim3$”的 OCR 误读。已按原图重建。依据：p033.png。
+- 第 33 页｜OCR 原文：`k=tel)(2-44)`｜裁定：式 (2-44) $k = t_P(\nu)$ 的 OCR 误读。已按原图重建。依据：p033.png。
+- 第 35 页｜OCR 原文：表3-1（表格 1）｜裁定：骨架表3-1 行列错乱、多行粘连（如“13.803 3一259.3467 e一Hz T 0.001 190 073 417~—256.15”系第 2、3 行粘连；“234,315 6—38.8344 Hg T 0.844 142 119 273.16 0.01 HO T 1.000 000 0010 302.9146…”系第 8、9、10 行粘连）。已按原图完整重建 17 行 Markdown 表；第 1、3、4、16、17 行 $W_r(T_{90})$ 列原书即为空白，保留空白，未补值；脚注①②及❶已按原图补全。依据：p035.png。
+- 第 36 页｜OCR 原文：`Too=Ay t+al me](3-3)`｜裁定：式 (3-3) $T_{90} = A_0 + \sum_{i=1}^{9} A_i[(\ln p-B)/C]^i$ 的 OCR 误读。已按原图重建。依据：p036.png。
+- 第 36 页｜OCR 原文：`Sp pV EE ED`｜裁定：“式中 $p$——气体温度计的压力；$a$、$b$、$c$——系数；$N$——气体温度计温包中的气体量；$V$——温度计温包的容积；$B_x$——第二维里系数，采用 $^3$He 或 $^4$He 时，$x$ 取 3 或 4”的 OCR 误读。已按原图重建。依据：p036.png。
+- 第 36 页｜OCR 原文：`W(T»)=R073.16K)(3-5)`｜裁定：式 (3-5) $W(T_{90}) = \frac{R(T_{90})}{R(273.16\mathrm{K})}$ 的 OCR 误读。已按原图重建。依据：p036.png。
+- 第 36 页｜OCR 原文：`ln[W:(Tw)]=Ay+Ma,{[In(Teo/273.16)+1.51/1.5}!(3-6)`｜裁定：式 (3-6) $\ln[W_r(T_{90})] = A_0 + \sum_{i=1}^{12} A_i\{[\ln(T_{90}/273.16)+1.5]/1.5\}^i$ 的 OCR 误读。已按原图重建。依据：p036.png。
+- 第 36 页｜OCR 原文：`Tvo/273.16K=By十Y°B.(LW.(To)”—0.65]/0.35}?(3-7)`｜裁定：式 (3-7) $T_{90}/273.16\mathrm{K} = B_0 + \sum_{i=1}^{15} B_i\{[W_r(T_{90})^{1/6}-0.65]/0.35\}^i$ 的 OCR 误读。已按原图重建。依据：p036.png。
+- 第 36 页｜OCR 原文：`W,(T)=Cy十VOLT—754,15)/481]!.(3-8)`｜裁定：式 (3-8) $W_r(T_{90}) = C_0 + \sum_{i=1}^{9} C_i[(T_{90}-754.15)/481]^i$ 的 OCR 误读。已按原图重建。依据：p036.png。
+- 第 36 页｜OCR 原文：`To—273.15=Du十>,D{LW.(Too)—2.64]/1.64}!(3-9)`｜裁定：式 (3-9) $T_{90}-273.15 = D_0 + \sum_{i=1}^{9} D_i\{[W_r(T_{90})-2.64]/1.64\}^i$ 的 OCR 误读。已按原图重建。依据：p036.png。
+- 第 37 页｜OCR 原文：`EGEELEREEE`｜裁定：表3-3 第一分表（$T_{90}-T_{68}$，mK）第 10 行数值的 OCR 误读（骨架该行缺失）。已按原图重建：10 行：−0.6、−0.7、−0.8、−1.0、−1.1、−1.3、−1.4、−1.6、−1.8、−2.0。依据：p037.png。
+- 第 37 页｜OCR 原文：表3-3（表格 1）｜裁定：骨架表3-3 只有残行（如“0—o1|-02|-03|-0%4|-0.5”、“20一2.2一2.5一2.7一3.0一3.2一3.5一3.8，一4.1”），缺表题与分表标题。已按原图重建 p37 两分表（mK 表 0/10/20 行；K 表 10/20 行）。依据：p037.png。
+- 第 38 页｜OCR 原文：`Too-Tes CK)`｜裁定：“续表”及 $T_{90}-T_{68}$ (K) 分表（30–90 行、100/200 行）的 OCR 误读。已按原图完整重建。依据：p038.png。
+- 第 38 页｜OCR 原文：`tgo-tes CC)`｜裁定：$t_{90}-t_{68}$ (℃) 分表（−100/0 行、0–1000 行、1000/2000/3000 行）的 OCR 误读。已按原图完整重建。依据：p038.png。
+- 第 39 页｜OCR 原文：`hn Paro 16K`｜裁定：图3-1 中国家基准铂电阻温度计框“$\delta_{tp} = 0.5$mK，$\delta_{Sn} = 0.3$mK，$\delta_{Zn} = 1.6$mK”及国家基准低温铂电阻温度计框“$\delta_{Ar} = 0.7$mK”的 OCR 误读。已按原图转录进图3-1 文字描述。依据：p039.png。
+- 第 39 页｜OCR 原文：`6=2~30mK-`｜裁定：图3-1 中一等标准铂电阻温度计“$\delta = 2\sim30$mK”的 OCR 误读。已按原图转录。依据：p039.png。
+- 第 39 页｜OCR 原文：`$=0,01~0.05°C L 5=0.05°C|5=0.003~0.06C 9-0.016~0.20T`｜裁定：图3-1 中标准数字温度计 $\delta = 0.01\sim0.05$℃、标准高温铂电阻温度计 $\delta = 0.05$℃、二等标准铂电阻温度计 $\delta = 0.003\sim0.06$℃、一等标准水银温度计 $\delta = 0.016\sim0.20$℃ 的 OCR 误读。已按原图转录。依据：p039.png。
+- 第 39 页｜OCR 原文：`:”温差5-0004T 5-=004C_||5-003~oa4ocl`｜裁定：图3-1 中标准贝克曼温度计“温差 $\delta = 0.004$℃”、标准水银基准温度计 $\delta = 0.04$℃、二等标准水银温度计 $\delta = 0.03\sim0.40$℃、标准铜—康铜热电偶 $\delta = 0.1\sim0.3$℃ 的 OCR 误读。已按原图转录。依据：p039.png。
+- 第 39 页｜OCR 原文：`so.4-2e0.05|la-(015|ae a—|LONG?|La~210.2|]a~21196||4—ec19ell ame isel A=£01%|[ase o.oo`｜裁定：图3-1 最下行 11 个工作计量器具的 $\Delta$ 值（体温计 −0.15～+0.10℃、数字温度计 ±(0.05～5℃)、工业铂铜热电阻 ±(0.15～4.55℃)、贝克曼温度计温差 ±0.006℃、工作用玻璃液体温度计 ±(0.1～15℃)、半导体温度计 ±(0.2～2℃)、双金属温度计 ±(1%～2.5%)、压力式温度计 ±(1%～5%)、工作用辐射温度计 ±(1%～1.5%)、表面温度计 ±(1%～2%)、实验室用精密水银温度计 ±(0.02%～0.05%)）的 OCR 误读。已按原图逐项转录进图3-1 文字描述。依据：p039.png。
+- 第 40 页｜OCR 原文：`IRB eigen`｜裁定：图3-2 树图中“接触法”分支（膨胀式/压力式/热电阻/热敏电阻/热电偶/光纤测温）文字的 OCR 误读。已按原图转录进图3-2 文字描述。依据：p040.png。
+- 第 40 页｜OCR 原文：`Paneer`｜裁定：图3-2 树图中“非接触法”分支（激光/亮度/比色/红外/光纤辐射测温）文字的 OCR 误读。已按原图转录。依据：p040.png。
+- 第 40 页｜OCR 原文：`a SLL EE WE`｜裁定：图3-2 图题“图 3-2 温度测量方法”及树图连线的 OCR 误读。已按原图转录。依据：p040.png。
+- 第 40 页｜OCR 原文：表3-4（表格 1）｜裁定：骨架表3-4 只剩两段残文（“液体式封闭在固定容积中的液体、气体或某种液体的他和碰汽受热体积”、“光学式5 aa物体热辐射与温度有关比色式6利用理想气体PV一六(T)的关系7气体中声波的传播速度与温度有关”），缺表题、序号列与第 1、3、4、8、9 行。已按原图完整重建 9 行 Markdown 表。依据：p040.png。
+- 第 40 页｜OCR 原文：表3-4（表格 2）｜裁定：骨架引言句“表3-4列出一些测温仪表以及它们的工作原理。其中序号1一5是常用的测温仪表，6一9是用来测量热力学温度的测温仪表”中“序号1一5”一处 OCR 断句。已按原图恢复为正文句。依据：p040.png。
+
+## 印误保留清单（第 2 块，PDF 21–40 页）
+
+本块发现确切印误 9 条，均照原书保留（正确值仅列于此清单，正文仍按原书印）。另有存疑点 6 项，列后备查。
+
+确切印误：
+
+- 第 21 页，残差性质印作 $\sum_{i=1}^{n} v_i^2 = 0$，应为 $\sum_{i=1}^{n} v_i = 0$。$\sum v_i^2 = 0$ 将推出全部 $v_i = 0$，与后文“$n$ 个残差中只有 $n-1$ 个是独立的，这时自由度 $\gamma = n-1$”的论证矛盾；正确性质是残差代数和为零。已放大原图核实。
+- 第 22 页，$P\{|\delta_{\bar{x}}| \leqslant z\delta_{\bar{x}}\} = 95\%$，右端应为 $zS_{\bar{x}}$。$\delta_{\bar{x}} = \bar{x}-\mu$ 是随机变量本身，不能作置信区间的尺度；同页单次测量情形原书即印作 $P\{|\delta| \leqslant zS\} = 95\%$。已放大原图核实。
+- 第 23 页式 (2-18) 与第 24 页式 (2-19)，连接符印作“+”，应为“±”。书中式 (2-13)、例2-4 均用 ±；“+”表示的只是区间上限，不是测量结果的表示法。已放大原图核实。
+- 第 25 页，相关项第一个偏导下标印作 $x_i$，应为 $x_j$。该项为 $2\left(\frac{\partial f}{\partial x_i}\right)\left(\frac{\partial f}{\partial x_k}\right)\rho_{jk}\sigma_{x_j}\sigma_{x_k}$，$\rho$、$\sigma$ 的下标均为 $j$、$k$，且正文说明“其中，$x_j$、$x_k$ 为相关的两直接测量量”。已放大原图核实。
+- 第 27 页例2-6（2），$\bar{x} = \sum_{i=1}^{16}x_i = 39.62$ 漏 $\frac{1}{16}$，应为 $\bar{x} = \frac{1}{16}\sum_{i=1}^{16}x_i = 39.62$（数值 39.62 是均值；无 $\frac{1}{16}$ 则和应为 633.96）。已放大原图核实。
+- 第 28 页例2-6（5），$\frac{|v_1|}{S} = \frac{|38.91-39.56|}{0.30} = 0.61$，正确值 $|v_1| = 0.65$、$|v_1|/S \approx 2.20$（用未约 $S = 0.2958$ 计为 2.20；用 $S \approx 0.30$ 计为 2.17）。原书把（本身也算错的）分子 0.61 当成了商。结论“不含坏值”不受影响（2.20 仍 $< T(15,0.05) = 2.409$；同页 $\frac{|v_{15}|}{S} = 1.89$ 经未约 $S$ 验算正确）。已放大原图核实并用 Python 验算。
+- 第 29 页例2-7（3），“根据科夫准则检验”，应为“根据马尔科夫准则检验”（本节标题即“2. 用马尔科夫准则检验”，此处漏“马尔”二字）。已放大原图核实。
+- 第 30 页五、间接测量中系统误差的传递，“式中 $\varepsilon_y$、$\varepsilon_{x_i}$——间接测量值和各直接测量值的随机误差”，应为“系统误差”（本节讨论系统误差的传递，下文即用系统不确定度 $e_i$、$e_y$；“随机”二字与节旨矛盾）。已放大原图核实。
+- 第 35 页表3-1 第 7 行（Ar），$T_{90}$ 印作 83.808 5，应为 83.805 8。同行 $t_{90} = -189.344\,2$，按式 (3-2) $t = T-273.15$ 反推得 $T_{90} = 83.805\,8$；表3-2 同温区下限亦印 83.805 8K；其余 16 行 $t_{90} = T_{90}-273.15$ 逐行验算全部一致。已放大原图核实并逐行验算。
+
+存疑点（照原书保留）：
+
+- 第 23 页，小子样段“用小子样求得的 $\sigma$ 代替‘母体’的 $\sigma$”，两处均印作 $\sigma$；按文意前者应为样本估计值 $S$（用小子样求得的 $S$ 代替母体 $\sigma$）。存疑，未改。
+- 第 24 页式 (2-19)，单次测量结果式印作 $X = \bar{x} + t(a,\nu)S$，其中 $\bar{x}$ 按文意应为单次测量值 $x$（式 (2-18) 的 $\bar{x}$ 是子样平均值，此处是单次测量）。存疑，未改（连接符“+”的问题见确切印误第 3 条）。
+- 第 31 页式 (2-31) 说明，“$e$、$\delta$——相应的随机不确定度和系统不确定度”，符号顺序（$e$、$\delta$）与说明顺序（随机、系统）不对应；按式 (2-31) $M(\pm\delta, \pm e)$，应为 $\delta$——随机不确定度、$e$——系统不确定度。存疑，未改。
+- 第 34 页，“而用来度量物体温度数值的标尺叫温标标尺，简称温标”，其中“温标标尺”疑为“温标尺”之误（多一“标”字）。存疑，未改。
+- 第 37 页表3-3 表题，“ITS—90 与 EPT—76 以及 ITS—90 与 IPTV—68 之间的差值”，其中“IPTV—68”疑为“IPTS—68”之误（正文同页即称“国际实用温标（IPTS—68）”）。存疑，未改。
+- 第 35 页表3-1，第 1、3、4、16、17 行 $W_r(T_{90})$ 列原书即为空白（1、3、4 行为蒸汽压/气体温度计点，16、17 行为 Au、Cu 凝固点，$W_r$ 未列出），已按原书保留空白，未补值。非印误，备查。
+
+## QA 裁定（第 3 块，PDF 41–60 页，共 31 条，全部解决）
+
+本块 QA 条目共 31 条（公式不确定 24 条 + 表格未还原 7 条），全部解决。逐条如下（页码为 PDF 页）：
+
+### 公式不确定（24 条）
+
+1. p41｜OCR 原文：`AV=Vi laa')(tz—ty)(3-11)`｜裁定：$\Delta V = V_{t0}(\alpha - \alpha')(t_2 - t_1) \tag{3-11}$｜依据：原图 p41，式 (3-11)；$\Delta$ 误读为 A，$V_{t0}$ 误读为 Vi，$\alpha$ 误读为 a，$t_2-t_1$ 误读为 tz—ty。
+2. p42｜OCR 原文：`q=360 LU to)(3-13)`｜裁定：$\alpha = \frac{360}{\pi}K\frac{L(t-t_0)}{h} \tag{3-13}$｜依据：原图 p42，式 (3-13)。
+3. p42｜OCR 原文：`T h`｜裁定：式 (3-13) 符号说明中 $t$、$h$ 两行的 OCR 残片，正文已按原图重建完整符号说明（$K$——比弯曲 $1/^\circ\mathrm{C}$；$t$——被测温度；$t_0$——仪表起始温度；$h$——片厚 mm；$L$——展开长度 mm）｜依据：原图 p42。
+4. p42｜OCR 原文：`hth=K——Lbesn.1/°C;`｜裁定：式 (3-13) 符号说明首行“$K$——比弯曲 $1/^\circ\mathrm{C}$”的 OCR 误读（$K$ 误读为 h， “比弯曲”误读为 Lbesn），正文已按原图重建｜依据：原图 p42。
+5. p43｜OCR 原文：`es WEA BREATHE.He.Ba`｜裁定：OCR 垃圾行，无对应正文，删除｜依据：原图 p43，该位置正文为“毛细管的另一端和一测量压力的弹簧压力计相连”，无此字母串；该串为图3-6 图区标注的 OCR 乱码。
+6. p47｜OCR 原文：`en=galt)—Pato)(4-1)`｜裁定：$e_A = \psi_A(t) - \psi_A(t_0) \tag{4-1}$｜依据：原图 p47，式 (4-1)。
+7. p48｜OCR 原文：`Ean(tsto)=pan(t)—Patt)+pa Co)—das(to)+oe)—op(to)`｜裁定：$E_{AB}(t,t_0) = \phi_{AB}(t) - \psi_A(t) + \psi_A(t_0) - \phi_{AB}(t_0) + \psi_B(t) - \psi_B(t_0)$（无编号）｜依据：原图 p48，总电动势式。
+8. p48｜OCR 原文：`Equ(toto)=Coan(t)—pa)+op)|—Egan Cto)—ba(to)+bs(to)]`｜裁定：$E_{AB}(t,t_0) = [\phi_{AB}(t) - \psi_A(t) + \psi_B(t)] - [\phi_{AB}(t_0) - \psi_A(t_0) + \psi_B(t_0)]$（无编号）｜依据：原图 p48，整理式。
+9. p48｜OCR 原文：`=fan(t)—fan(to)`｜裁定：$= f_{AB}(t) - f_{AB}(t_0)$（无编号）｜依据：原图 p48。
+10. p49｜OCR 原文：`(by Eape(t9t1 to)=ean(t)+ene C21)+eee(tr)+ena(to)`｜裁定：$E_{ABC}(t,t_1,t_0) = e_{AB}(t) + e_{BC}(t_1) + e_{CB}(t_1) + e_{BA}(t_0)$（无编号）｜依据：原图 p49，图4-5(a) 回路热电动势式。
+11. p49｜OCR 原文：`Engc Ctsty oto)=eap(t)+enc(to)+ca(to)`｜裁定：$E_{ABC}(t,t_1,t_0) = e_{AB}(t) + e_{BC}(t_0) + e_{CA}(t_0)$（无编号）｜依据：原图 p49，图4-5(b) 回路热电动势式。
+12. p49｜OCR 原文：`€an(to)t+enc(tp)4-eca ble)=0>a`｜裁定：$e_{AB}(t_0) + e_{BC}(t_0) + e_{CA}(t_0) = 0$（无编号）｜依据：原图 p49，$t=t_1=t_0$ 时的中间导体定律关系式。
+13. p49｜OCR 原文：`Ease(tot)9t2)=eag(t)-exp(te)=Eng listo)`｜裁定：$E_{ABC}(t,t_1,t_0) = e_{AB}(t) - e_{AB}(t_0) = E_{AB}(t,t_0)$（无编号）｜依据：原图 p49，代入上式所得。
+14. p49｜OCR 原文：`A Si ur SSRN COLI 4-6).GME 4-6(ad.ae`｜裁定：OCR 垃圾行，无对应正文，删除｜依据：原图 p49，该串位于图4-6 图区（右下有红色印章水印），为图内标注（$E_{AC}$、$E_{CB}$、(a)(b)(c)(d)）与印章的 OCR 乱码；图题“图4-6 参考导体热电动势的代数和”已按原图转录并给文字描述。
+15. p49｜OCR 原文：`Eng Cyto)+Eon t sto)=eay(t)+ep,(to)=Eau(toto)a`｜裁定：参考导体代数和结论式 $E_{AC}(t,t_0) + E_{CB}(t,t_0) = e_{AB}(t) + e_{BA}(t_0) = E_{AB}(t,t_0)$（无编号）；同段展开式 $E_{AC}(t,t_0) + E_{CB}(t,t_0) = e_{AC}(t) + e_{CB}(t) + e_{BA}(t_0)$ 及关系式 $e_{AC}(t) + e_{CB}(t) + e_{BA}(t) = 0$、$e_{AC}(t) + e_{CB}(t) = -e_{BA}(t) = e_{AB}(t)$ 一并按原图重建｜依据：原图 p49。
+16. p50｜OCR 原文：`Eng(tt st2)+Epp(te ts)=enn(t))+ena C2)+ea(te)+epa(tg)`｜裁定：$E_{AB}(t_1,t_2) + E_{AB}(t_2,t_3) = e_{AB}(t_1) + e_{BA}(t_2) + e_{AB}(t_2) + e_{BA}(t_3)$（无编号）｜依据：原图 p50，中间温度定律展开式。
+17. p50｜OCR 原文：`=e€ap(t,)+epa Cty)`｜裁定：$= e_{AB}(t_1) + e_{BA}(t_3)$（无编号）｜依据：原图 p50。
+18. p50｜OCR 原文：`=Eng ty ot3)`｜裁定：$= E_{AB}(t_1,t_3)$（无编号）｜依据：原图 p50。
+19. p51｜OCR 原文：`s spe+SNCF o.018`｜裁定：表4-1 中 S 或 R 行 20°C时电阻率格：正极 SPC/RPC <0.018，负极 SNC/RNC <0.12｜依据：原图 p51，表4-1 右列。
+20. p51｜OCR 原文：`KPCA`｜裁定：表4-1 中 KCA 行正极代号 KPCA（成分 100Fe，绝缘层着色红）｜依据：原图 p51。
+21. p51｜OCR 原文：`KPCB`｜裁定：表4-1 中 KCB 行正极代号 KPCB（成分 100Cu，绝缘层着色红）｜依据：原图 p51。
+22. p55｜OCR 原文：`curt soon 1998)T 4278 08 1.0 ooo`｜裁定：表4-2 中 T 行：铜—铜镍（GB/T 2903—1998），100°C电势 4.279mV，热电极直径 0.8, 1.0mm（测温上限长期 250°C）｜依据：原图 p55，表4-2 T 行。
+23. p57｜OCR 原文：`AHERN AT ER er.ER ERKEA SHA EEA 40%,50%,60%=H,EM`｜裁定：铱铑系热电偶段：正极铱铑合金含铑量 40%，50%，60% 三种，中性气氛和真空中可测温度分别为 2100、2050°C 和 2000°C，短时间最高温度分别为 2180、2140°C 和 2090°C，测温准确度 ±1%t｜依据：原图 p57，“2. 铱铑系热电偶”段。
+24. p59｜OCR 原文：`THT Str sid TFT TFT`｜裁定：OCR 垃圾行，无对应正文，删除｜依据：原图 p59，该串位于图4-12 图区（(a)～(h) 各分图及 $l_0$、$l$、$M$、$d$、$D_1$ 标注），为图内标注的 OCR 乱码；图题“图4-12 普通热电偶保护套管外形”及 (a)～(h) 说明已按原图转录并给文字描述。
+
+### 表格未还原（7 条）
+
+25. p44｜OCR 原文：`表3-6液体压力式温产计常用工作液体的主要技术数据`｜裁定：已重建为完整 Markdown 表（4 行：水银、二甲苯、乙醇、甘油；列：工作液体、平均膨胀系数、测温范围、毛细管最大长度、刻度特性）｜依据：原图 p44。
+26. p44｜OCR 原文：`表3-7常用液体及其有关数据`｜裁定：已重建为完整 Markdown 表（10 行：氯甲烷、溴甲烷、丁烷、氯乙烷、乙醚、丙酮、乙醇、水、甲苯、氨；其中氨行照原书保留，见印误清单第 1 条）｜依据：原图 p44。
+27. p51｜OCR 原文：`表4-1补偿导线的`｜裁定：已重建为完整 Markdown 表（10 行：SC、RC、KCA、KCB、KX、EX、JX、TX、NC、NX；列：分度号、型号、合金丝名称、正/负极成分、着色、代号、20°C时电阻率）｜依据：原图 p51。
+28. p55｜OCR 原文：`表4-2常用标准化热电偶简要`｜裁定：已重建为完整 Markdown 表（28 行，按直径分行；列：名称（国标号）、分度号、热电极代号、识别、100°C电势、直径、测温上限长期）｜依据：原图 p55。
+29. p58｜OCR 原文：`表4-3 a缘材料`｜裁定：已重建为完整 Markdown 表（8 行：天然橡胶、聚乙烯、聚四氟乙烯、玻璃和玻璃纤维、石英、陶瓷、氧化铝、氧化镁）｜依据：原图 p58。
+30. p59｜OCR 原文：`表4-4热电偶用保护套管的材料`｜裁定：已重建为完整 Markdown 表（8 行：铜、20号碳钢、1Cr18Ni9Ti不锈钢、镍铬合金、石英、高温陶瓷、高纯氧化铝、氮化硼）｜依据：原图 p59。
+31. p60｜OCR 原文：`表4-5对不同套管推荐的最高工作温度c`｜裁定：已重建为完整 Markdown 表（5 行：T、E、J、K、N × 3 种套管材料 NiCr合金 76Ni-15Cr-Fe、钢 25Cr-20Ni、钢 18Cr-8Ni）｜依据：原图 p60。
+
+---
+
+## 印误保留清单（第 3 块，PDF 41–60 页）
+
+以下均为原书印刷错误或疑似错误，正文照原书保留，正确值仅列于此清单：
+
+1. p44 表3-7 氨行（确切）：原书印“氨 −187.5 −122.0 4.71 —”（沸点 −187.5°C、临界温度 −122.0°C、临界压力 4.71MPa、典型量程 —）。氨的真实值：沸点 −33.4°C、临界温度 132.4°C、临界压力 11.28MPa。原书印值与真实值完全不符，照原书保留。依据：放大原图核实（p44 表3-7 氨行）。
+2. p45 图3-8 图题（确切，疑“双色”为“双根”之误）：原书印“图3-8 具有双色毛细管温度补偿系统”。“双色”于文义不通（该系统为一主一辅两根毛细管），疑“双色”为“双根”之误。照原书保留。依据：放大原图核实。
+3. p46 “蒸气压力表式温度计”（确切，多一“表”字）：原书印“蒸气压力表式温度计充压通常是很低的”，应为“蒸气压力式温度计”。照原书保留。依据：放大原图核实。
+4. p52 表4-1（续）N 型 H 级 −25°C 行精密级热电动势范围（确切，算式印错）：原书印“−603～−690”。验算：−646±43 → −603～−689（−646+43=−603，−646−43=−689）。同表 N 型 G 级同行印“−603～−689”正确。H 级“−690”为原书印误，照原书保留，正确值应为 −689。依据：原图 p52 放大核实 + 验算（本块其余 35 行热电动势范围均已验算，全部吻合）。
+5. p57 “目前已定型并投入生产的的有以下几种产品”（存疑，疑多一“的”字）：应为“目前已定型并投入生产的有以下几种产品”。照原书保留。依据：原图 p57。
+6. p56 表4-2（续）R 行 I、II 级允差印法与 S 行不一致（存疑，排版不一致）：S 行分两行（各对一温度范围：0～1100 → ±1，1100～1600 → ±[1+(t−1100)×0.003]；0～600 → ±1.5，600～1600 → ±0.25%t），R 行用“或”并列（“±1 或 ±[1+(t−1100)×0.003]”“±1.5 或 ±0.25%t”）。疑为排版不一致，非数值错误，各按原书保留。依据：原图 p56。
+
+---
+
+## QA 裁定（第 4 块，PDF 61–80 页，共 14 条，全部解决）
+
+本块 QA 条目 14/14 全部解决，0 遗留。
+
+| # | 页码 | QA 原文 | 裁定 | 依据 |
+| --- | --- | --- | --- | --- |
+| 1 | p65 | `R,=R,[1+At+Be?+C3¢—100)](4-6)`（括号不成对） | 式(4-6)为 $R_t=R_0[1+At+Bt^2+Ct^3(t-100)]$；“Be?”是 $Bt^2$ 的误读，“C3¢—100)”是 $Ct^3(t-100)$ 的误读 | p065.png 原图公式行 |
+| 2 | p65 | `1o-7""C-2,C=—4.18310#C,`（OCR 平均置信度 6 偏低） | 铂电阻常数：$B=-5.7750\times10^{-7}$℃$^{-2}$，$C=-4.183\times10^{-12}$℃$^{-4}$；“1o-7”是 $10^{-7}$ 的误读，“10#C”是 $10^{-12}$ 的误读 | p065.png 原图常数段 |
+| 3 | p65 | `107°C 2,C=2.805X 10°C,`（置信度 1 偏低） | 镍电阻常数：$B=0.665\times10^{-3}$℃$^{-2}$，$C=2.805\times10^{-9}$℃$^{-4}$；“107°C 2”是 $10^{-3}$℃$^{-2}$ 的误读，“10°C”是 $10^{-9}$℃$^{-4}$ 的误读 | p065.png 原图式(4-10)常数段 |
+| 4 | p66 | `RARER)ec)100 Aw to.006 1885|E0001 850 850=+t(0.3`（括号不成对；含疑似 OCR 错读的字母串） | 表4-8铂热电阻行：Pt 10（0～850℃）/Pt 100（−200～850℃），$R_0$允许误差 A级±0.006、B级±0.012，$R_{100}/R_0=1.385\pm0.001$，测温范围−200～850℃，基本误差 $\Delta t=\pm(0.15+2\times10^{-3}t)$ / $\Delta t=\pm(0.3+5\times10^{-3}t)$ | p066.png 原图表4-8 |
+| 5 | p67 | `AREA.Sa`（置信度 25 偏低；疑似 OCR 错读） | 表4-9结构图（a）～（e）区域的线条残片，非正文；表4-9已按原图全文重建为 Markdown 表格（结构类型、结构图、图注、特点四列） | p067.png 原图表4-9 |
+| 6 | p70 | `Ry=Rye!(FD(4-14)`（括号不成对） | 式(4-14)为 $R_T=R_{T_0}\mathrm{e}^{B\left(\frac{1}{T}-\frac{1}{T_0}\right)}$；“Rye!”是 $R_{T_0}\mathrm{e}$ 的误读，“FD”是 $B(1/T-1/T_0)$ 的误读 | p070.png 原图式(4-14) |
+| 7 | p71 | `BR 4-22 ioe LA TE`（置信度 37 偏低） | 图4-22图题与（a）（b）（c）说明区域的残片；图4-22已按原图转录：图题“热敏电阻感温元件的结构”，（a）珠形热敏电阻（0.6～1.2mm），（b）涂敷玻璃的热敏电阻（1.5～2.0mm），（c）带玻璃保护套管的热敏电阻 | p071.png 原图图4-22 |
+| 8 | p71 | `eS eo`（置信度 13 偏低） | 图4-22图注区域的残片；图注为“1—金属氧化物烧结体；2—铂丝；3—玻璃；4—杜美丝（代替铂丝）；5—玻璃管”，已按原图转录 | p071.png 原图图4-22图注 |
+| 9 | p74 | `Af nse Ay`（置信度 39 偏低） | 式(5-1)符号说明区域的残片；已按原图转录：$M=nBAI\cos\varphi$（N·m），$n$——动圈的匝数，$B$——永久磁铁的磁感应强度（T），$A$——动圈的面积（$A=2rL$，m²），$I$——通过动圈的电流（A），$\varphi$——永久磁铁磁力线与动圈平面的夹角 | p074.png 原图式(5-1) |
+| 10 | p77 | `T=Ro Ra+Re+Rw人`（置信度 25 偏低） | 式(5-7)残片；式(5-7)为 $R_{c2}=\frac{E_2}{E_1}(R_{\mathrm{D}}+R_{c1}+R_{\mathrm{K}}+R_{\mathrm{w}})-R_{\mathrm{D}}-R_{\mathrm{K}}-R_{\mathrm{w}}$，已按原图转录 | p077.png 原图式(5-7) |
+| 11 | p80 | `FH K Bey"ORME",EER,以改变WD,HE Ry=A a`（含疑似 OCR 错读的字母串） | p80下部“以改变滑动触点A的位置，直至A、B两点之间的电位差和热电动势相等，电机才停止动作”及图5-11说明区域的残片，已按原图转录 | p080.png 原图下部正文 |
+| 12 | p61 | 表4-6（表后行列对不齐，未能转成 Markdown 表格，保留 OCR 文本行，需人工核对） | 已按原图重建为完整 Markdown 表格：外径 1.0/1.5/2.0/3.0/6.0 mm；露端形 0.01/0.02/0.03/0.05/0.1 s；接壳形 0.1/0.2/0.3/0.5/2.5 s；绝缘形 0.2/0.3/0.5/1.5/8.0 s | p061.png 原图表4-6 |
+| 13 | p69 | 表4-10（同上） | 已按原图重建为完整 Markdown 表格：外径 3/4/5/6/8 mm；时间常数 2/2.5/3/5/10 s；金属套管壁厚 0.45/0.60/0.75/0.90/1.00 mm；引出线直径 0.4/0.4/0.4/0.5/0.5 mm；引出线电阻值 0.75/0.75/0.75/0.50/0.50 Ω/m | p069.png 原图表4-10 |
+| 14 | p78 | 表5-1（同上） | 已按原图重建为完整 Markdown 表格：第一节（X 显示仪表 / C 动圈式（磁电式）/ Z 指示仪、T 指示调节仪），第二节（第一位 1 单标尺，调节仪 1/2/3/5 为设计序列；第二位 0～9 调节功能；第三位 1 配接热电偶、2 配接热电阻、3 配接霍尔变送器、4 配接压力变送器、…）；代号 1 与 0 的双重意义已在表下加注，第三节“…”照原书保留 | p078.png 原图表5-1 |
+
+## 印误保留清单（第 4 块，PDF 61–80 页）
+
+原书印误照原书保留，正确值仅列于本清单（正文不改）。
+
+1. **p65 铜热电阻常数段**：式(4-8)用 $\gamma$，常数段印“C=1.23×10⁻⁹℃⁻³”——同一常数两处符号不一致（γ 与 C）。正文照原书保留；正确写法应为 $\gamma=1.23\times10^{-9}$℃$^{-3}$。
+2. **p65 镍热电阻**：正文印 $R_{100}/R_0=1.617$，式(4-10)常数段印“对于$R_{100}/R_0=1.618$的镍热电阻”——两处数值不一致（1.617 vs 1.618）。正文照原书保留；以表4-8为准，名义值为 1.617。
+3. **p66 表4-8**：镍热电阻基本误差栏未印 ± 号（铜、铂两栏均有 ±），印为 $\Delta t=(0.2+2\times10^{-2}t)$ 与 $\Delta t=(0.2+1\times10^{-2}t)$。照原书保留；按铜、铂栏的体例，疑应为 $\Delta t=\pm(0.2+2\times10^{-2}t)$、$\Delta t=\pm(0.2+1\times10^{-2}t)$。
+4. **p72 校验例算式**：原书印“5.257−0.020=5.247（mV）”——算术上 5.257−0.020=5.237≠5.247。按上下文（读数平均值 5.267mV，证书值 5.257mV，分度表值 5.237mV，$\Delta E=0.020$mV），应为读数平均值 5.267−0.020=5.247。正文照原书保留算式原文；正确算式为 $5.267-0.020=5.247$（mV）。
+5. **p78 正文（疑似）**：印“这时$R_{\mathrm{w}}$的变化，就会影晌输出电压变化”——“影晌”疑为“影响”之误（“晌”为“响”的形近误印）。照原书保留；疑应为“影响”。
+
+## QA 裁定（第 5 块，PDF 81–100 页，共 20 条，全部解决）
+
+本块 QA 共 20 条（公式 19 条 + 表格 1 条），全部解决，0 待定。
+
+### 公式条目
+
+1. p83，原文 `R=BR+R+R RTD ED Ro Re)6-9`。裁定：式（5-9），按原图重建为 $R_t=\frac{R_3}{R_2}R_1+\frac{R_3}{R_2}L_3+\frac{L_2R_{c2}}{R_{c1}+R_{c2}+L_1+L_2}\left(\frac{R_1+L_3}{R_2}-\frac{R_{c1}+L_1}{R_{c2}}\right)$。依据：p083.png 原图公式逐字核对，下标 $R_3/R_2$、$L_1$～$L_3$、$R_{c1}$、$R_{c2}$ 均与原图一致。
+2. p84，原文 `R=RR+R[be SRL Salter(Beh)`。裁定：式（5-12），按原图重建为 $R_t=\frac{R_3}{R_2}R_1+\frac{R_3}{R_2}\left[L_3-\frac{L_2(R_{c1}+R_{c2})}{R_{c1}+R_{c2}+L_1+L_2}\right]+\frac{L_2}{R_{c1}+R_{c2}+L_1+L_2}\left(\frac{R_{c2}}{R_2}L_3-L_1\right)$。依据：p084.png 原图公式逐字核对；同页 $R_2=1000\Omega$、$R_3=10\Omega$、$R_{c2}=990\Omega$（骨架误作 10000/100/9900，已纠正），$R_{c1}=R_1+10$（式 5-11）与原图一致。
+3. p85，原文 `五(R:+R+C+o+le=(Rs+T+R,+0)+he(5-15)`。裁定：式（5-15），按原图重建为 $I_1(R_2+R_1+C+c)+I'_1c=I'_1(R_3+T+R_t+c)+I_1c$。依据：p085.png 原图公式逐字核对；导线符号 $C$、$c$、$T$、$t$ 为大小写区分的四根导线，与图5-18一致。
+4. p85，原文 `L(Re+R)4+T+0)+1ot=1,(R3+C+R,4+0+ht(5-17)`。裁定：式（5-17），按原图重建为 $I_2(R_2+R'_1+T+t)+I'_2t=I'_2(R_3+C+R_t+t)+I_2t$。依据：p085.png 原图公式逐字核对；与式（5-15）对称，$R'_1$、$T$、$t$ 位置与原图一致。
+5. p85，原文 `由于R=R.,BOPEMMMWA b=I2,K-17 WHER:`。裁定：正文句“由于 $R_2=R_3$，电桥平衡时则有 $I_2=I'_2$，式（5-17）可写成：”，后接式（5-18）$R'_1+T=C+R_t$。依据：p085.png 原图正文逐字核对。
+6. p85，原文 `A X 2 S SS`。裁定：图5-18/图5-19 图内标注残片（$R_2$、$R_3$、$R_1$、$R'_1$、$R_t$、$C$、$c$、$T$、$t$、G、$R_{\mathrm{D}}$ 等），非正文公式，删除；两图图题已按原图在正文中描述。依据：骨架行号定位在图区内，p085.png 原图无此公式。
+7. p85，原文 `Po Ro(Ri+Ry)Re FR)+RiR3(Rz+R)RRR+Rs)`。裁定：式（5-20）的分母，按原图重建，全式为 $I_{\mathrm{D}}=U_{ab}\frac{R_1R_t-R_2R_3}{R_{\mathrm{D}}(R_1+R_3)(R_2+R_t)+R_1R_3(R_2+R_t)+R_2R_t(R_1+R_3)}$。依据：p085.png 原图公式逐字核对；分子 $R_1R_t-R_2R_3$、分母三项均与原图一致。
+8. p89，原文 `RCUs`。裁定：两处——（a）“即”步公式按原图照印为 $U_{\mathrm{A}}+\frac{1}{RC}U_{\mathrm{B}}\mathrm{d}t=0$（放大裁图 /tmp/p089_ji.png 核实，确为 $\mathrm{d}t$；此为原书印误，见印误保留清单第 2 条）；（b）式（5-22）按原图重建为 $t_2=\frac{-U_{\mathrm{A}}}{\frac{1}{RC}U_{\mathrm{B}}}$。依据：p089.png 原图及放大裁图逐字核对。
+9. p90，原文 `BL,DED ARAL LS a RHE=[i`。裁定：图5-25 图内标注残片（$S_1$、$S_2$、$S_3$、模拟输入、数字输出），非正文公式，删除；刻度方程 $y=S_1S_2S_3x=Sx$ 已按原图重建，图题已描述。依据：骨架行号定位在图5-25 图区内，p090.png 原图无此公式。
+10. p93，原文 `y=Kix,+Ki(22-1)+Kg(a3—2)++Ky,一Zr)(5-24)`。裁定：式（5-24），按原图重建为 $y=K_1x_1+K_2(x_2-x_1)+K_3(x_3-x_2)+\cdots+K_n(x_n-x_{n-1})$。依据：p093.png 原图公式逐字核对；“式中 $K_1=\tan\theta_1$，$K_2=\tan\theta_2$，$\cdots$，$K_n=\tan\theta_n$”与原图一致。
+11. p93，原文 `Ta=kt`。裁定：图5-31 图内标注残片（$\theta_1$、$\theta_2$、$\theta_3$、$x_1$、$x_2$、$x_3$），非正文公式，删除；相关公式 $K_i=\tan\theta_i$ 已写入“式中”句。依据：骨架行号定位在图5-31 图区内，p093.png 原图无此公式。
+12. p95，原文 `Us=(Ue+BtUs+RU—RUs)`。裁定：$U_{\mathrm{o}1}$ 公式第一行，按原图重建为 $U_{\mathrm{o}1}=-\left(\frac{R_4}{R_3}U_{\mathrm{i}2}+\frac{R_4}{R_{10}}U_{\mathrm{i}3}+\frac{R_4}{R_{15}}U_{\mathrm{i}4}-\frac{R_4}{R_{22}}U_{\mathrm{i}5}\right)$。依据：p095.png 原图公式逐字核对；第二行 $=-\left(K_2U_{\mathrm{i}2}+K_3U_{\mathrm{i}3}+K_4U_{\mathrm{i}4}+K_5U_{\mathrm{i}5}\right)$ 同页重建。
+13. p95，原文 `wy Uis`。裁定：图5-36 图内标注残片（$U_{\mathrm{i}3}$、$U_{\mathrm{i}4}$、$U_{\mathrm{i}5}$、$R_{23}$、$R_{24}$ 等），非正文公式，删除；图题已描述。依据：骨架行号定位在图5-36 图区内，p095.png 原图无此公式。
+14. p95，原文 `=>gL[二`。裁定：图5-36 图内标注残片，非正文公式，删除。依据：同上，骨架行号定位在图5-36 图区内。
+15. p95，原文 `Ro]`。裁定：图5-36 图内标注残片（$R_0$、$R_2$ 等），非正文公式，删除。依据：同上，骨架行号定位在图5-36 图区内。
+16. p95，原文 `UVa一apa=Ua`。裁定：$U_{\mathrm{o}2}$ 公式，按原图重建为 $U_{\mathrm{o}2}=\frac{R_7}{R_7+R_6}U_{\mathrm{o}1}=\lambda U_{\mathrm{o}1}$，式中 $\lambda$——标度变换系数。依据：p095.png 原图公式逐字核对。
+17. p97，原文 `其中，n=/e,b=,[EE`。裁定：正文句“其中，$b_1=\sqrt{\frac{\alpha_1U_1}{\lambda_1F_1}}$，$b_2=\sqrt{\frac{\alpha_2U_2}{\lambda_2F_2}}$。”，后接式（6-1）$t_1-t_{\mathrm{b}}=\frac{t_{\mathrm{b}}-t_3}{\mathrm{ch}(b_1L_1)\left[1+\frac{b_1}{b_2}\mathrm{th}(b_1L_1)\mathrm{cth}(b_2L_2)\right]}$。依据：p097.png 原图逐字核对；式（6-1）左端符号问题见印误保留清单第 3 条。
+18. p98，原文 `SS SS.SS ERS`。裁定：图6-5 图内标注残片（φ60、φ24、φ42、φ40、φ36、φ38、φ9、150、100 等），非正文公式，删除；图例 1—保温层、2—高压焊接固定锥形热电偶、3—充满蒸汽的热套、4—垂直套管、5—电焊接口、6—主蒸汽管道壁、7—卡紧固定已按原图写出。依据：骨架行号定位在图6-5 图区内，p098.png 原图无此公式。
+19. p100，原文 `T,-T,=—T)(6-2)`。裁定：式（6-2），按原图重建为 $T_1-T_{\mathrm{b}}=-\frac{C_1}{\alpha_1}(T_1^4-T_2^4)$。依据：p100.png 原图公式逐字核对；$T_1$ 为测温管温度，$T_{\mathrm{b}}$ 为流体温度，$T_2$ 为管壁温度。
+
+### 表格条目
+
+20. p92，原文 `表5-2系数乘法器SG671真值表`。裁定：已重建为完整 Markdown 表（10 行，见正文 p92 节）。原书 D、C 列重复值留空为“同上”惯例，本稿按隐含值补全（第 3–8 行 D、C 补 0，第 5–8 行 D 补 0）；长数字串已放大核对（/tmp/p092_table.png）：计数状态列依次为 —、4、27、427、1368、41368、271368、4271368、01235678、401235678。依据：p092.png 原图表格逐格核对。
+
+## 印误保留清单（第 5 块，PDF 81–100 页）
+
+正文照原书印出，正确值仅列于本清单，不改动正文。
+
+1. p82（疑似印误）：正文“$I_2R_2$ 的增大和 $E_2$ 的减小相抵消”——原书印 $E_2$。物理上应为 $E$（热电偶电动势；全书无 $E_2$ 的定义，上下文 $E$ 指同一电动势）。照原书保留 $E_2$，正确值应为 $E$。依据：p082.png 放大裁图（/tmp/p082_E2.png、/tmp/p082_E2b.png）确认原书确印 $E_2$。
+2. p89（确切印误）：双积分推导“即”步原书印 $U_{\mathrm{A}}+\frac{1}{RC}U_{\mathrm{B}}\mathrm{d}t=0$。由上式 $U_{\mathrm{o}}=U_{\mathrm{A}}-\frac{1}{RC}\int_{t_1}^{t_1+t_2}(-U_{\mathrm{B}})\mathrm{d}t=0$ 积分得 $U_{\mathrm{A}}+\frac{1}{RC}U_{\mathrm{B}}t_2=0$；原书将 $t_2$ 印成 $\mathrm{d}t$，且下式（5-22）$t_2=\frac{-U_{\mathrm{A}}}{\frac{1}{RC}U_{\mathrm{B}}}$ 的推导亦以 $t_2$ 为前提。照原书保留 $\mathrm{d}t$，正确值应为 $U_{\mathrm{A}}+\frac{1}{RC}U_{\mathrm{B}}t_2=0$。
+3. p97（确切印误）：式（6-1）左端原书印 $t_1-t_{\mathrm{b}}$。右端 $\frac{t_{\mathrm{b}}-t_3}{\mathrm{ch}(b_1L_1)[1+\frac{b_1}{b_2}\mathrm{th}(b_1L_1)\mathrm{cth}(b_2L_2)]}$ 恒为正（$t_{\mathrm{b}}>t_3$，分母各双曲函数恒正），而左端 $t_1-t_{\mathrm{b}}$ 恒为负（正文 p96：感受件温度 $t_1$ 比流体温度 $t_{\mathrm{b}}$ 低），等式不成立；且 p96 正文定义“导热误差 $t_{\mathrm{b}}-t_1$”。照原书保留 $t_1-t_{\mathrm{b}}$，正确值应为 $t_{\mathrm{b}}-t_1$。
+
+## QA 裁定（第 6 块，PDF 101–120 页，共 37 条，全部解决）
+
+本块 QA 共 37 条（QA-uncertain.md 第 137–173 行），全部解决。裁定逐条如下（页码为 PDF 页码；书页号 = PDF 页 − 7）。
+
+### 第 101 页（2 条）
+
+1. `Bik`——裁定：OCR 噪声，无对应正文。依据：p101 原图无此内容；该页图 6-8、图 6-9、图 6-10 的图题与公式（6-3）已按原图完整重建。处理：删除。
+2. `T,-T=Sn—7))(6-3)`——裁定：式（6-3）误读，重建为 $T_g-T=\frac{C_1}{\alpha_1}(T^4-T_3^4)$。依据：p101 原图。处理：已写入草稿 p101。
+
+### 第 103 页（2 条）
+
+3. `aa—T,-1=O7',1,—7'=Gr"`——裁定：$T_g-T'$、$T_g-T''$ 两式及 $\alpha_1=\alpha_2\sqrt{d_2/d_1}$ 误读，重建为 $T_g-T'=\frac{C_1}{\alpha_1}(T'^4-T_1^4)$、$T_g-T''=\frac{C_1}{\alpha_2}(T''^4-T_1^4)$、$\alpha_1=\alpha_2\sqrt{d_2/d_1}$。依据：p103 原图。处理：已写入草稿 p103。
+4. `Bilt,FAL rh FM EAL ROILE.CLR d;=0.5mm,dy=0.2mm,4p 33H TY=`——裁定：图 6-11 图题与例题数据误读，重建：$d_1=0.5\,\mathrm{mm}$、$d_2=0.2\,\mathrm{mm}$、$T'=1973\,\mathrm{K}$、$T''=2053\,\mathrm{K}$，得 $T_g=2282\,\mathrm{K}$。依据：p103 原图；并已代入式（6-5）复算得 $T_g=2282.5\,\mathrm{K}$，与原书 2282K 一致。处理：已写入草稿 p103。
+
+### 第 104 页（3 条）
+
+5. `eae ie ee ee`——裁定：图 6-13、图 6-14 图注 OCR 噪声，无对应正文。依据：p104 原图；两图图题（图 6-13 抽气热电偶结构示意，12 个部件；图 6-14 测量气体温度的气动温度计系统，8 个部件）及式（6-6）已按原图重建。处理：删除。
+6. `=_—_—Y`——裁定：同上，图注噪声。处理：删除。
+7. `a Xi7`——裁定：同上，图注噪声。处理：删除。
+
+### 第 105 页（2 条）
+
+8. `BOSS`——裁定：图 6-17、图 6-18 图注 OCR 噪声，无对应正文。依据：p105 原图；$u_{\mathrm{CD}}=u_{\mathrm{AB}}\frac{CD}{AB}$ 及两图图题已按原图重建。处理：删除。
+9. `at TIITIIIYSSS IIIS gy`——裁定：同上，图注噪声。处理：删除。
+
+### 第 106 页（2 条）
+
+10. `to)a`——裁定：图 6-19 元件标注（2k、$10\,\mu\mathrm{F}$）OCR 噪声，无对应正文。依据：p106 原图；图 6-19 图题与三级 $L$ 形 $RC$ 滤波电路说明已按原图重建。处理：删除。
+11. `Sec aa`——裁定：同上，图注噪声。处理：删除。
+
+### 第 108 页（4 条）
+
+12. `We 7[7 tha 1`——裁定：图 6-24、图 6-25、图 6-26、图 6-27 图注 OCR 噪声，无对应正文。依据：p108 原图（该页全为插图，无正文）；四图图题与部件说明已按原图重建。处理：删除。
+13. `LULL 00A`——裁定：同上，图注噪声。处理：删除。
+14. `YRS SSN mae`——裁定：同上，图注噪声。处理：删除。
+15. `y)NS 2)canine)`——裁定：同上，图注噪声。处理：删除。
+
+### 第 109 页（2 条）
+
+16. `My=cA 3(e172 W/m!(7-1)`——裁定：式（7-1）误读，重建为 $M_{0\lambda}=c_1\lambda^{-5}(\mathrm{e}^{\frac{c_2}{\lambda T}}-1)^{-1}\quad\mathrm{W/m^3}$，$c_1=3.741\,3\times10^{-16}\,\mathrm{W\cdot m^2}$、$c_2=1.438\,8\times10^{-2}\,\mathrm{m\cdot K}$。依据：p109 原图。处理：已写入草稿 p109。
+17. `My=[Mada(7-4)`——裁定：式（7-4）误读，重建为 $M_0=\int_0^{\infty}M_{0\lambda}\,\mathrm{d}\lambda$。依据：p109 原图。处理：已写入草稿 p109。
+
+### 第 110 页（5 条）
+
+18. `ee ATOR NUTT`——裁定：双栏排版所致的图注/栏间 OCR 噪声，无对应正文。依据：p110 原图；图 7-1、图 7-2 图题与描述已按原图重建。处理：删除。
+19. `=oT*W/m 7-5)ATL NNN`——裁定：式（7-5）误读，重建为 $M_0=\int_0^{\infty}c_1\lambda^{-5}(\mathrm{e}^{\frac{c_2}{\lambda T}}-1)^{-1}\,\mathrm{d}\lambda=\sigma T^4\quad\mathrm{W/m^2}$。依据：p110 原图。处理：已写入草稿 p110。
+20. `W/Gn+K).5 ys SN`——裁定：$\sigma$ 说明误读，重建为“$\sigma$——斯忒藩—玻耳兹曼常数，其值为 $5.670\,32\times10^{-8}\,\mathrm{W/(m^2\cdot K^4)}$”。依据：p110 原图。处理：已写入草稿 p110。
+21. `MMR`——裁定：灰体定义 $\frac{M'_\lambda}{M_{0\lambda}}$、$\frac{M'}{M_0}$ 碎片。依据：p110 原图，已重建为“在所有波长下 $\frac{M'_\lambda}{M_{0\lambda}}=\text{常数}$”“$\frac{M'}{M_0}=\text{常数}$”。处理：该碎片本身删除。
+22. `wa i`——裁定：图 7-1、图 7-2 坐标轴标注 OCR 噪声，无对应正文。依据：p110 原图；两图坐标轴与曲线说明已按原图重建。处理：删除。
+
+### 第 111 页（1 条）
+
+23. `op ae(7-13)`——裁定：式（7-13）误读，重建为 $\frac{1}{T_{\mathrm{S}}}-\frac{1}{T}=\frac{\lambda}{c_2}\ln\frac{1}{\varepsilon_\lambda}$。依据：p111 原图；并已由式（7-11）、（7-12）重新推导验证，与原书一致。处理：已写入草稿 p111。
+
+### 第 112 页（3 条）
+
+24. `=o,`——裁定：$L_{0\lambda}$、$L'_{0\lambda}$ 无编号式或图 7-3、图 7-4 图注碎片。依据：p112 原图，两式已重建为 $L_{0\lambda}=cc_1\lambda^{-5}\mathrm{e}^{-\frac{c_2}{\lambda T}}$、$L'_{0\lambda}=cc_1\lambda^{-5}\mathrm{e}^{-\frac{c_2}{\lambda T_1}}\tau_\lambda$；图 7-3、图 7-4 图题与部件表已按原图重建。处理：该碎片本身删除。
+25. `:Lig=cea oak ta`——裁定：同上，两无编号式误读。处理：已重建并写入草稿 p112。
+26. `Pot a And(7-14)`——裁定：式（7-14）误读，重建为 $\frac{1}{T}-\frac{1}{T_1}=\frac{\lambda}{c_2}\ln\frac{1}{\tau_\lambda}$。依据：p112 原图；并已由上两式重新推导验证，与原书一致。处理：已写入草稿 p112。
+
+### 第 113 页（1 条）
+
+27. `ayy LU Uh fe GIN BL.PE GiB Be HE ty fi MY BE IK A=`——裁定：图 7-5、图 7-6 图注与电路标注混杂的长串 OCR 噪声，无对应正文。依据：p113 原图；图 7-5 图题与曲线说明、图 7-6（a）（b）图题与部件表（1—物镜；2—吸收玻璃；3—温度灯泡；4—目镜；5—红色滤光片；6—动圈表；7—滑线电阻）已按原图重建。处理：删除。
+
+### 第 116 页（4 条）
+
+28. `Boe RGM RA AAR 109`——裁定：图 7-9 图注/页眉 OCR 噪声，无对应正文。依据：p116 原图；图 7-9 图题与尺寸（$S=10d$、$L=1\,\mathrm{m}$、管内径 $d$）已按原图重建。处理：删除。
+29. `IMIR.`——裁定：同上，图注噪声。处理：删除。
+30. `M=eoT',My)=oT}`——裁定：$M=\varepsilon\sigma T^4$、$M_0=\sigma T_{\mathrm{p}}^4$ 误读，重建为 $M=\varepsilon\sigma T^4,\quad M_0=\sigma T_{\mathrm{p}}^4$。依据：p116 原图。处理：已写入草稿 p116。
+31. `STE AEE my TE ES PE A ES A RB,=|yf`——裁定：图 7-9 图注 OCR 噪声，无对应正文。依据：p116 原图。处理：删除。
+
+### 第 117 页（3 条）
+
+32. `Luts=cory se`——裁定：$L_{0\lambda_1 T_{\mathrm{S}}}$、$L_{0\lambda_2 T_{\mathrm{S}}}$ 两无编号式误读，重建为 $L_{0\lambda_1 T_{\mathrm{S}}}=cc_1\lambda_1^{-5}\mathrm{e}^{-\frac{c_2}{\lambda_1 T_{\mathrm{S}}}}$、$L_{0\lambda_2 T_{\mathrm{S}}}=cc_1\lambda_2^{-5}\mathrm{e}^{-\frac{c_2}{\lambda_2 T_{\mathrm{S}}}}$。依据：p117 原图。处理：已写入草稿 p117。
+33. `FoR TT hy(7-17)`——裁定：式（7-17）误读，重建为 $\frac{1}{T}-\frac{1}{T_{\mathrm{S}}}=\frac{\ln\frac{\varepsilon_{\lambda_1}}{\varepsilon_{\lambda_2}}}{c_2\left(\frac{1}{\lambda_1}-\frac{1}{\lambda_2}\right)}$。依据：p117 原图；并已由维恩公式重新推导验证，与原书一致。处理：已写入草稿 p117。
+34. `aly 3)`——裁定：图 7-10 部件表碎片（“3—回零通孔硅光电池”一带）。依据：p117 原图，部件表 12 项已按原图完整重建。处理：该碎片本身删除。
+
+### 第 118 页（3 条）
+
+35. `a me`——裁定：图 7-11 部件表/电路标注碎片。依据：p118 原图，部件表（$E_1$、$E_2$—硅光电池；$R_1$、$R_2$—$E_1$ 的负载；$R_3$、$R_5$—测量上、下限调整电阻；$R_4$—并联电阻；$R_6$—滑线电阻；K—放大器；SM—伺服电动机；J—继电器；1—回零；2—测量）已按原图完整重建。处理：删除。
+36. `Ref]1`——裁定：同上，图注碎片（“1—回零”一带）。处理：删除。
+37. `Ri]25 9`——裁定：同上，图注碎片（$R_1$～$R_{11}$ 标注一带）。处理：删除。
+
+37 条全部解决：重建 15 条（式 6-3、6-5 相关、7-1、7-4、7-5、$\sigma$ 说明、7-13、7-14、两无编号式 p112、$M$/$M_0$ 定义、$L_{0\lambda_1}$/$L_{0\lambda_2}$ 两式、7-17，及图题/数据 3 条），其余 22 条为图注/栏间 OCR 噪声，删除。
+
+## 印误保留清单（第 6 块，PDF 101–120 页）
+
+以下为原书印误，草稿正文照原书保留，正确值仅列于此清单。
+
+1. **p111 式（7-12）末尾多印 $T_{\mathrm{S}}$**：原书印为 $L_{0\lambda}=cc_1\lambda^{-5}\mathrm{e}^{-\frac{c_2}{\lambda T_{\mathrm{S}}}}T_{\mathrm{S}}$。正确应为 $L_{0\lambda}=cc_1\lambda^{-5}\mathrm{e}^{-\frac{c_2}{\lambda T_{\mathrm{S}}}}$。依据：p112 同式的 $L_{0\lambda}$ 无多余 $T_{\mathrm{S}}$；p117 的 $L_{0\lambda_1 T_{\mathrm{S}}}$、$L_{0\lambda_2 T_{\mathrm{S}}}$ 两式亦无多余因子；若保留多余 $T_{\mathrm{S}}$，由式（7-11）、（7-12）推导式（7-13）将多出 $\ln T_{\mathrm{S}}$ 一项，与原书式（7-13）不符。已放大原图核实，确为原书印法。
+2. **p107 “铂铑10—铂热电阻”应为“铂铑10—铂热电偶”**：原书印“对于铂铑10—铂热电阻可用铂丝或铂铑丝”。铂铑10—铂为 S 型热电偶，非热电阻；同句后半句即称“镍铬—镍硅热电偶”。已放大原图核实，确为原书印法。
+3. **p114 “调置盘”应为“调制盘”**：原书前句称“调制系统由微型电动机和调制盘组成”，后句印“调置盘为圆形铁片”。“调置”为“调制”之误。已按原图核实。
+4. **p113 图 7-5 纵轴刻度 0.80 与 0.90 位置颠倒**：原图纵轴自上而下为 1.00、0.80、0.90、0.40、0.20、0，应为 1.00、0.90、0.80、0.40、0.20、0。图题与曲线本身无误，照原图保留。
+5. **p107 “平行敷设、则在高压电场的作用下”**：原书用顿号“、”连接“敷设”与“则在高压电场”，正常应为逗号。标点习惯，不影响理解，照原书保留。
+
+## QA 裁定（第 7 块，PDF 121–140 页，共 43 条，全部解决）
+
+本块 QA 共 43 条（公式类 40 条 + 表格类 3 条），全部解决，0 条待定。裁定依据均为原图（textbook/pages/p121.png–p140.png）直接读图。
+
+### 公式类（40 条）
+
+- 第 121 页｜OCR 原文：`CRUE)R`｜裁定：已重建。骨架该处为 $R = U/P$（红外探测器电阻公式）的 OCR 垃圾；原图 p121 中部印作 $R = U/P$（无编号公式），已写入草稿 p121。
+- 第 121 页｜OCR 原文：`Dt=U,VARFom+Hz?«Wo`｜裁定：已重建。探测率公式 $D^* = \frac{U}{NP}\sqrt{A\Delta f}\ \mathrm{cm}\cdot\mathrm{Hz}^{1/2}\cdot\mathrm{W}^{-1}$（无编号），已写入草稿 p121。
+- 第 122 页｜OCR 原文：`=,HRM es`｜裁定：已重建。图7-15 及“二、光电探测器”标题区 OCR 垃圾；原图 p122：骨架漏了“二、光电探测器”小标题，已补；图7-15（气体吸收红外线的典型曲线）图题 + 描述已写。
+- 第 122 页｜OCR 原文：`Seen nse ee EEC`｜裁定：已重建。同上，图7-15 图内/图注区垃圾；图题 + 描述已按原图写（横坐标波长、纵坐标吸收率，$\mathrm{CO_2}$、$\mathrm{H_2O}$ 等吸收带）。
+- 第 122 页｜OCR 原文：`enumerates.Nl`｜裁定：已重建。同上，图7-15 图区垃圾；已按原图描述。
+- 第 122 页｜OCR 原文：`=ol LIA ETT GAT`｜裁定：已重建。同上，图7-15 图区垃圾；已按原图描述。
+- 第 124 页｜OCR 原文：`Ly=ehn(Te)+b(T.)=ela(Ts)+—aL(Ty)(7-18)`｜裁定：已重建。式 (7-18) $L_\lambda = \varepsilon_\lambda L_{b\lambda}(T_o) + \rho_\lambda L_{b\lambda}(T_u) = \varepsilon_\lambda L_{b\lambda}(T_o) + (1-\alpha_\lambda)L_{b\lambda}(T_u)$，带 \tag{7-18}，已写入草稿 p124。
+- 第 124 页｜OCR 原文：`AA Ar AAS`｜裁定：已重建。式 (7-19) 区域垃圾；式 (7-19) $E_\lambda = A_o d^{-2}\tau_{a\lambda}[\varepsilon_\lambda L_{b\lambda}(T_o) + (1-\alpha_\lambda)L_{b\lambda}(T_u) + L_{b\lambda}(T_o)]$ 已重建；第三项下标 $T_o$ 经 4× 放大核对确为圆圈 "o"，照原书印，列入印误保留清单（应为 $T_a$）。
+- 第 124 页｜OCR 原文：`Vz=Avhod*(rile)Ken(Todda+C1 a)|Plu T.IAR]+e.)Plu(T.d4}`｜裁定：已重建。式 (7-20)/(7-21) 区域垃圾；(7-20) $V_g = A_R \int_{\Delta\lambda} E_\lambda \mathfrak{R}_\lambda\,\mathrm{d}\lambda$ 与 (7-21) 已重建（(7-21) 经 4× 放大核对 $\tau_a$ 括号与 $\varepsilon_a$ 大气项）。
+- 第 124 页｜OCR 原文：`T,={4[27:Gone`｜裁定：已重建。页末经验公式 $T_o = \{\frac{1}{\varepsilon}[\frac{1}{\tau_a}T_o'^n - (1-\alpha)T_u^n - \frac{\varepsilon_a}{\tau_a}T_a^n]\}^{1/n}$（无编号），经 4× 放大核对 $T_o'$，已写入草稿 p124。
+- 第 126 页｜OCR 原文：`JRE BAEK aE`｜裁定：已重建。骨架“几种压力传”句中断后垃圾占位；原图 p126 印作“几种压力传/感器或变送器。”，漏句“感器或变送器。”已补全，垃圾删除。
+- 第 127 页｜OCR 原文：`本也h—UNE PERE,b=the);`｜裁定：已重建。式 (8-1) 式中 $h$、$g$ 定义区垃圾；式中已重建（$\rho_1$、$\rho_2$、$h=(h_1+h_2)$、$g$ 重力加速度）。
+- 第 127 页｜OCR 原文：`nf=mA`｜裁定：已重建。单管式压力计 $h_2 f = h_1 A$（无编号公式）的 OCR 垃圾，已重建。
+- 第 127 页｜OCR 原文：`Ap=pi—fp=uth)一pg一旋+L)一pz)g(8-2)`｜裁定：已重建。式 (8-2) $\Delta p = p_1 - p_2 = (h_1+h_2)(\rho_1-\rho_2)g = h_2(1+\frac{f}{A})(\rho_1-\rho_2)g$，带 \tag{8-2}。
+- 第 131 页｜OCR 原文：`Re 7 fl A FT LA BE ON LT`｜裁定：已重建。膜片定义中段垃圾；原图 p131 膜片定义“将两种压力不等的流体隔开而具有挠性的圆形薄板或薄膜”已补全。
+- 第 132 页｜OCR 原文：`hf LE.`｜裁定：已重建。式 (8-6) 式中区垃圾；(8-6) $\frac{pR^4}{Eh^4} = K_1\frac{s}{h} + K_2(\frac{s}{h})^3$ 及式中（$R$ 膜片半径、$s$ 中心位移、$K_1$、$K_2$ 与 $H/h$ 有关、$h$ 膜片厚度）已重建。
+- 第 133 页｜OCR 原文：`BAK.`｜裁定：已重建。页末“多为 $\Omega$ 形。”的 OCR 垃圾（$\Omega$ 形误读为 BAK.）；已重建为“多为 $\Omega$ 形。”。
+- 第 134 页｜OCR 原文：`v ars(Crh`｜裁定：已重建。式 (8-7) $s = F\frac{1-\nu^2}{Eh_0}\frac{n}{A_0 + \alpha A_1 + \alpha^2 A_2 + B_0\left(h_0^2/K_0^2\right)}$ 的 OCR 垃圾，带 \tag{8-7}，已重建。
+- 第 134 页｜OCR 原文：`EAA Ht`｜裁定：已重建。式 (8-7) 式中区垃圾；式中已重建（$n$ 波纹数、$h_0$ 非波纹部分的厚度、$\alpha$ 波形角、$\nu$ 泊松比、$E$ 弹性模量、$R_o$ 波纹管外半径）。
+- 第 134 页｜OCR 原文：`Re)FURR Se EF AES Bl ETRE`｜裁定：已重建。“综上所述，仪表、传感器的测压元件采用焊接波纹管能得到比无缝波纹管更为优越的工作特性。只有在对波纹管的工作性能要求不高的场合，可选用无缝波纹管，因为它造型容易，成本低。”段垃圾；该段已按原图重建。
+- 第 135 页｜OCR 原文：`aN YY eran rte ream mmnrs.`｜裁定：已重建。图8-16 区 / 弹簧管理论段垃圾；“弹簧管自由端在压力 $p$ 作用下发生位移，通常是由于非圆截面在压力作用下要变成圆形截面所致。”已按原图重建，图8-16 图题 + 描述已写。
+- 第 135 页｜OCR 原文：`wy CURT ARNE.IRA HBR IE ERR`｜裁定：已重建。“当内腔通入流体压力时，短轴方向内表面的受压面积比长轴方向大，截面形状有变圆的趋势。如果弹簧管横截面不旋转，那么相邻两横截面之间弹簧管任意弧线 $AB$ 移至 $A'D$ 位置”段垃圾；该段已按原图重建（含弧线 $AB$ 移至 $A'D$、半径 $R+y$ 增至 $R+y+\omega$、伸长量 $CD$、弧线 $AB$ 达 $A'B'$）。
+- 第 135 页｜OCR 原文：`PY ae`｜裁定：已重建。图8-17 图题区垃圾；图题“（a）C形弹簧管几何形状；（b）圆心角为 $\mathrm{d}\theta$ 的单元体；（c）弹簧管横截面的变形”及符号说明（$R$ 曲率半径、$\gamma$ 圆心角、$a$、$b$ 长短半轴、$h$ 壁厚）已按原图重建。
+- 第 137 页｜OCR 原文：`OFEF SS`｜裁定：已重建。图8-18 电路图区垃圾（~220V、整流桥等图内标注）；图8-18 图题 + 电路描述已写，图内标注不转录为正文。
+- 第 137 页｜OCR 原文：`we To 1`｜裁定：已重建。同上，图8-18 电路图区垃圾；图题 + 描述已写。
+- 第 137 页｜OCR 原文：`;=a g A Sb mA—ke,FO`｜裁定：已重建。图8-18/图8-19 图区垃圾；图8-18、图8-19 图题 + 描述均已按原图写。
+- 第 138 页｜OCR 原文：`a 8 FB A so BH=A awe`｜裁定：已重建。图8-20 图区垃圾（高压阀、低压阀、高压室、低压室等标注）；图8-20 图题 + 描述已写。
+- 第 138 页｜OCR 原文：`ce i oe ne`｜裁定：已重建。同上，图8-20 图区垃圾；图题 + 描述已写。
+- 第 138 页｜OCR 原文：`A[nd Peele oe ibe`｜裁定：已重建。图8-21 电路图区垃圾；图8-21 图题 + 电路描述已写（电源变压器、整流稳压、多谐振荡器、差动变压器、相敏整流、显示六部分）。
+- 第 138 页｜OCR 原文：`ey 8 es`｜裁定：已重建。同上，图8-21 电路图区垃圾；图题 + 描述已写。
+- 第 138 页｜OCR 原文：`=,ACE Hea`｜裁定：已重建。图8-21 电路图区 / 相敏整流段垃圾；相敏整流电路段（$D_8$、$D_9$、$R_7$、$R_8$、$R_{W1}$、$R_{W2}$）已按原图重建。
+- 第 138 页｜OCR 原文：`A J JR CA HFEF BA BT`｜裁定：已重建。霍尔效应引入段垃圾；“三、霍尔压力传感器”节及霍尔效应引入段（$B$、$I$、$E_H$、图8-22）已按原图重建。
+- 第 139 页｜OCR 原文：`att p BARE PRES oe BELA`｜裁定：已重建。图8-22 图区 / 霍尔电动势产生机理段垃圾；图8-22 图题 + 描述已写，机理段（电子偏转、动平衡、$E_H$ 与 $I$、$B$ 关系）已按原图重建。
+- 第 139 页｜OCR 原文：`En=UB(8-1D`｜裁定：已重建。式 (8-11) $E_H = \mu\frac{b}{l}UB$ 的 OCR 垃圾（$E_H$ 误读为 En，(8-11) 误读为 (8-1D，括号不成对）；已重建，带 \tag{8-11}。
+- 第 139 页｜OCR 原文：`JR SAS IRAR HBA AOR NBA IEE B ARIE EL`｜裁定：已重建。霍尔压力传感器构成段垃圾（图8-23/8-24/8-25 引用区）；该段已按原图重建（膜盒/弹簧管/波纹管三种弹性元件、复合磁系统与单一磁体、$-1/2\,y_0 \sim 1/2\,y_0$ 均匀梯度磁场）。
+- 第 140 页｜OCR 原文：`alg ARR`｜裁定：已重建。图8-23 图区垃圾（(a)(b)(c) 标注区）；图8-23 图题 + 描述已写。
+- 第 140 页｜OCR 原文：`sea人=SLY 4)Cit`｜裁定：已重建。图8-23 图区垃圾（磁钢、波纹管等标注）；图题 + 描述已写。
+- 第 140 页｜OCR 原文：`H BAT 1aG em F`｜裁定：已重建。图8-23 图区垃圾；图题 + 描述已写。
+- 第 140 页｜OCR 原文：`RAE.`｜裁定：已重建。温度电桥段垃圾；“此电桥的一臂为铜电阻，其余臂为锰铜电阻，利用铜电阻阻值随环境温度变化造成的电桥不平衡输出来补偿环境温度变化对霍尔电动势的影响。”已按原图重建；骨架“铀电阻”“钢电阻”为金属名误读，已按原图改为铜电阻。
+- 第 140 页｜OCR 原文：`B.PRSAXHMRRRRAEE.ANCETCEKERER.CMBR.HM`｜裁定：已重建。霍尔集成电路 / 放大电路段垃圾；该段已按原图重建（霍尔集成电路、图8-26 放大电路、三个放大器提高输入阻抗）。
+
+### 表格类（3 条）
+
+- 第 126 页｜OCR 原文：`表8-1各种压力单位的换算关系`｜裁定：已重建。表8-1 已重建为完整 6×7 Markdown 表（Pa、kgf/cm²、mmH₂O、mmHg、mbar、atm 六行），全部数值按原图逐格核对并交叉验证（行列换算一致）；注（mmH₂O 按水温 4℃、mmHg 按水银 0℃、$9.80665\mathrm{m/s}^2$）已补。
+- 第 127 页｜OCR 原文：`表8-2。`｜裁定：已重建。与下条为同一表的两条 QA 记录，合并解决；表8-2 已重建为完整 Markdown 表（酒精、水、四氯化碳、三溴甲烷、水银 5 种封液 × 10/15/20/25/30/35℃ 六列，单位 $\rho\times10^{-3}$ kg/m³）。
+- 第 127 页｜OCR 原文：`表8-2常用封液在不同温度下的密度`｜裁定：已重建。同上；三溴甲烷分子式印作 $\mathrm{CH_4Br_3}$（应为 $\mathrm{CHBr_3}$）照原书保留，列入印误保留清单。
+
+## 印误保留清单（第 7 块，PDF 121–140 页）
+
+原书印误照原书保留，正确值仅列于本清单，正文不改。
+
+1. p124 式 (7-19)：第三项印作 $L_{b\lambda}(T_o)$，应为 $L_{b\lambda}(T_a)$。依据：按式 (7-21)，大气辐射项应在 $\tau_{a\lambda}$ 括号外、带 $\varepsilon_a$；原图 4× 放大核对，第三项下标确为圆圈 "o"，与第一项的 "o" 字形相同，非 OCR 误读。
+2. p127 表8-2：三溴甲烷分子式印作 $\mathrm{CH_4Br_3}$，应为 $\mathrm{CHBr_3}$（$\mathrm{CH_4Br_3}$ 价键不可能）。依据：原图 3× 放大核对，印文确为 $\mathrm{CH_4Br_3}$。
+3. p133 两处图号疑误：①“波纹管各部分符号如图8-17所示”——图8-17 为 C 形弹簧管尺寸参数，波纹管各部分符号实为图8-14（p134）；②“图8-16中，U形、锯齿形应用较多”——图8-16 为弹簧管（p135），U形、锯齿形等五种截面形状实为图8-13（p134）。依据：核对全块图号，图8-13/8-14/8-16/8-17 位置与内容均已确认。
+4. p135–136 两处图号疑误：“［见图8-20（b）］”（p135）与“［图8-20（c）］”（p136）——图8-20 为电感式压力（差压）传感器示意（p138，无 (b)(c) 分图），弧线 $AB$ 移位与截面变形图实为图8-17（b）、（c）（p135）。依据：图8-17（b）示 $A$、$A'$、$B$、$B'$、$C$、$D$、$\mathrm{d}\theta$、$\mathrm{d}\Theta$，（c）示截面弧线 I、II，与正文描述一一对应。
+5. p138–139 霍尔效应定义句重复印刷：“这种现象称霍尔效应，所产生的电动势 $E_H$ 称霍尔电动势”在 p138 出现一次完整句，紧接又重复一次并跨页断开（p139 开头续“电动势 $E_H$ 称霍尔电动势。”）。依据：原图 p138 末行与 p139 首行对照，重复无疑；两次均已照原书转录。
+
+存疑（未列入印误，仅注，供全书统校时再定）：
+
+- p122 铁电体“铌酸钡、钛酸锂钡”——非常用名，疑为“铌酸锂、钛酸钡”之误植；但原图 2× 放大字形清晰（铌酸钡、钛酸锂钡），照原书转录。
+- p123 “响应时间”定义句中“到达最后读数的 95% 能量所需要时间”——措辞费解（“95% 能量”疑为“95% 读数”之误），原图如此，照原书保留。
+- p136 “常用于测量较高压力表的弹性元件”——措辞别扭（疑为“常作为测量较高压力的压力表的弹性元件”），原图如此，照原书保留。
+
+## QA 裁定（第 8 块，PDF 141–160 页，共 32 条，全部解决）
+
+### 第 141 页（3 条）
+
+- OCR 原文：`BLL FRESE AR BIE RE`｜裁定：已解决。图 8-27 结构示意图注区字母串误读。依据：放大原图 p141.png，图 8-27 的 17 项图注已按原图逐项重建（首项 1. 主杠杆，末项 17. 霍尔传感器放大电路）。
+- OCR 原文：`的力Fs BITS.PAR AL Ma=)`｜裁定：已解决。正文力平衡句及符号 $F_s$、$M_a$ 区误读。依据：放大原图 p141.png，正文已按原图重建（页首续句"馈作用使弹性元件恢复到接近原来位置"及力平衡式差压变送器说明）。
+- OCR 原文：`fabs tang ARLE HE Tig BR UE ORR TST`｜裁定：已解决。图 8-26/图 8-27 图题区字母串误读。依据：放大原图 p141.png，图题已按原图重建（图 8-26 霍尔传感器放大电路；图 8-27 结构示意）。
+
+### 第 143 页（6 条）
+
+- OCR 原文：`LITT 77-TI)Laat Ad,=30 YO)Bop=Kip`｜裁定：已解决。式（8-12）/（8-13）区误读（$\Delta d_0$、$K'_1$、$K_1$ 等）。依据：放大原图 p143.png，式（8-12）$\Delta d_0 = \frac{3(1-\nu^2)}{16}\frac{R^4}{Eh^3}p = K'_1 p$、式（8-13）$\Delta d_0 = \frac{R^2}{4\sigma_0 h}p = K_1 p$ 已按原图重建。
+- OCR 原文：`RRR AEs`｜裁定：已解决。图 8-31/图 8-32 图注区误读。依据：放大原图 p143.png，图题已按原图重建（图 8-31 变换过程；图 8-32 平膜片）。
+- OCR 原文：`ABR EB`｜裁定：已解决。图注区误读。依据：同上，图题已按原图重建。
+- OCR 原文：`bdo=Bop=Kip 13)`｜裁定：已解决。式（8-13）区误读（$b_0$、$K_1$、$p$ 等）。依据：放大原图 p143.png，式（8-13）已按原图重建（见本节第 1 条）。
+- OCR 原文：`Q=Ky(8-14)`｜裁定：已解决。式（8-14）误读：$Q$ 应为 $C_0$，$y$ 应为 $\varepsilon A/d_0$。依据：放大原图 p143.png，式（8-14）$C_0 = K\frac{\varepsilon A}{d_0}$ 已按原图重建。
+- OCR 原文：`oo et Get(Se)+AB)te](8-16)`｜裁定：已解决。式（8-16）级数展开区误读。依据：放大原图 p143.png，式（8-16）$\frac{\Delta C}{C_0} = \frac{\Delta d_0}{d_0}\left[1 + \frac{\Delta d_0}{d_0} + \left(\frac{\Delta d_0}{d_0}\right)^2 + \left(\frac{\Delta d_0}{d_0}\right)^3 + \cdots\right]$ 已按原图重建。
+
+### 第 144 页（4 条）
+
+- OCR 原文：`ey=LiAdslde)|5 100%=|Ady/dy|X 100%(8-20)`｜裁定：已解决。式（8-20）误读。依据：放大原图 p144.png，式（8-20）$e_l = \frac{\left|(\Delta d_0/d_0)^2\right|}{\left|\Delta d_0/d_0\right|} \times 100\% = |\Delta d_0/d_0| \times 100\%$ 已按原图重建；算式验算：$\Delta d_0 = d_0/6$ 时 $|\Delta d_0/d_0| = 1/6 \approx 16.7\%$，与正文"17%"一致。
+- OCR 原文：`c=G49+(ZH)+(GE)+]`｜裁定：已解决。式（8-19）与式（8-21）之间公式区误读，无对应正文。依据：放大原图 p144.png，式（8-19）$\frac{\Delta C}{C_0} = \frac{\Delta d_0}{d_0}\left(1 + \frac{\Delta d_0}{d_0}\right)$ 及式（8-21）已按原图重建；该垃圾串删除。
+- OCR 原文：`AC=C,—Cu=Cf 2 M42+-2(A40)"+.)`｜裁定：已解决。$\Delta C = C_L - C_H$ 相关公式区误读。依据：放大原图 p144.png，式（8-21）$\frac{\Delta C}{C_0} = 2\frac{\Delta d_0}{d_0}\left[1 + \left(\frac{\Delta d_0}{d_0}\right)^2 + \left(\frac{\Delta d_0}{d_0}\right)^4 + \cdots\right]$ 已按原图重建。
+- OCR 原文：`e=2{1+(2)+(Ft)+](8-21)`｜裁定：已解决。式（8-21）误读。依据：放大原图 p144.png，式（8-21）已按原图重建（见上一条）。
+
+### 第 145 页（2 条）
+
+- OCR 原文：`<=ea)|x 100%=(a%)"x 100%(8-23)`｜裁定：已解决。式（8-23）误读。依据：放大原图 p145.png，式（8-23）$e_c = \frac{\left|2\left(\frac{\Delta d_0}{d_0}\right)^3\right|}{\left|2\left(\frac{\Delta d_0}{d_0}\right)\right|} \times 100\% = \left(\frac{\Delta d_0}{d_0}\right)^2 \times 100\%$ 已按原图重建；算式验算：$(1/6)^2 = 1/36 \approx 2.78\%$，与正文"2.8%"一致。
+- OCR 原文：`Gre,(Gah de tau)!(G,ad tae bade)=doe=Ket`｜裁定：已解决。式（8-24）/（8-25）区误读（$C_L$、$C_H$、$K_2$ 等）。依据：放大原图 p145.png，式（8-24）$\frac{C_L-C_H}{C_L+C_H} = \frac{\Delta d_0}{d_0} = K_2\Delta d_0$、式（8-25）$\frac{C_L-C_H}{C_L+C_H} = K_1 K_2 p$ 已按原图重建；$C_L$、$C_H$ 级数符号与图示间隙 $d_0-\Delta d_0$/$d_0+\Delta d_0$ 一致。
+
+### 第 146 页（4 条）
+
+- OCR 原文：`|||Fall]=1||`｜裁定：已解决。图 8-34（E 型电路原理图，整页横向电路图）内元件标注误读。依据：放大原图 p146.png，本页无正文，仅图 8-34 一幅整页图；图题已按原图重建，图中元件标注不逐字转录，以原图为准。
+- OCR 原文：`|1 1é{]"t z a=|`｜裁定：已解决。同上，图 8-34 电路图标注误读。
+- OCR 原文：`perf#iL|“=|`｜裁定：已解决。同上，图 8-34 电路图标注误读。
+- OCR 原文：`I a`｜裁定：已解决。同上，图 8-34 电路图标注误读。
+
+### 第 147 页（2 条）
+
+- OCR 原文：`it Spear`｜裁定：已解决。图 8-35/图 8-36 图注区或正文短语误读。依据：放大原图 p147.png，正文已按原图重建（"图中 $R_0$ 为电容 $C_{11}$ 两端的等效电阻"；"（3）振荡控制放大器"）。
+- OCR 原文：`See a I 6`｜裁定：已解决。图注区误读。依据：放大原图 p147.png，图题已按原图重建（图 8-35 转换电路框图；图 8-36 解调电路原理）。
+
+### 第 148 页（5 条）
+
+- OCR 原文：`Ks E CN ca`｜裁定：已解决。图 8-37 图注/电路图标注误读。依据：放大原图 p148.png，图题已按原图重建（图 8-37 振荡控制放大器线路图）。
+- OCR 原文：`“4D.Ds S58Rt,[ARR T=>R,//}-----上_，`｜裁定：已解决。式（8-28）–（8-34）区或电路图标注误读。依据：放大原图 p148.png，式（8-28）$U_1 = \frac{E_S}{R_6+R_8}(R_8-R_9)$ 及式（8-29）–（8-34）已按原图重建。
+- OCR 原文：`U,=WER Rs)1 ReRs)Tn Ar`｜裁定：已解决。式（8-31）/（8-32）区误读（$U_1$、$R_6$、$R_8$ 等）。依据：放大原图 p148.png，式（8-31）$(I_L+I_H) = \frac{E_S(R_8-R_9)}{R_6 R_8} = K_3$、式（8-32）$V_{PP}f = \frac{K_3}{(C_L+C_H)}$ 已按原图重建。
+- OCR 原文：`=+1)eRe\\`｜裁定：已解决。式（8-33）/（8-34）区误读。依据：放大原图 p148.png，式（8-33）$I_S = I_L - I_H = V_{PP}f(C_L-C_H)$、式（8-34）$I_S = K_3\frac{C_L-C_H}{C_L+C_H}$ 已按原图重建。
+- OCR 原文：`RR,RR)=(hh+hoR ER`｜裁定：已解决。电阻符号区误读（$R_6$、$R_8$、$R_9$ 等）。依据：放大原图 p148.png，式（8-28）–（8-34）已按原图重建。
+
+### 第 150 页（1 条）
+
+- OCR 原文：`Rea C.+Cy Ci.+Ca`｜裁定：已解决。式（8-35）–（8-37）区误读（$R_S$、$R_{F\alpha}$、$C_L$、$C_H$ 等）。依据：放大原图 p150.png，式（8-35）$I_0 = \frac{R_S}{R_{F\alpha}}I_S + \frac{1}{R_{F\alpha}}(V_0 - V_Z)$、式（8-36）$\Delta I_0 = K_3\frac{R_S}{R_{F\alpha}}\frac{C_L-C_H}{C_L+C_H} = K_3 K_4\frac{C_L-C_H}{C_L+C_H}$、式（8-37）$\Delta I_0 = K_1 K_2 K_3 K_4 p$ 已按原图重建。
+
+### 第 151 页（1 条）
+
+- OCR 原文：`|GB Key+y+B=ec+24)+2(8-41)`｜裁定：已解决。式（8-41）误读。依据：放大原图 p151.png，式（8-41）$\frac{\mathrm{d}R}{R} = \frac{\mathrm{d}L}{L}(1+2\nu) + \frac{\mathrm{d}\rho}{\rho} = \varepsilon(1+2\nu) + \frac{\mathrm{d}\rho}{\rho}$ 已按原图重建。
+
+### 第 154 页（1 条）
+
+- OCR 原文：`pod yE iE=`｜裁定：已解决。图 8-45/图 8-46/图 8-47 图注区或 $R_A$–$R_D$ 电阻符号误读。依据：放大原图 p154.png，图题及正文已按原图重建（图 8-45 组合式应变压力传感器；图 8-46 膜片—圆筒式应变压力传感器；图 8-47 固体压力变送器测量线路原理）。
+
+### 第 155 页（3 条）
+
+- OCR 原文：`I RW ERIK.RB`｜裁定：已解决。式（8-46）区误读（$f_0$、$\rho_l$、$\sigma$ 等）。依据：放大原图 p155.png，式（8-46）$f_0 = \frac{1}{2l}\sqrt{\frac{T}{\rho_l}} = \frac{1}{2l}\sqrt{\frac{\sigma}{\rho}}$ 已按原图重建。
+- OCR 原文：`mein Vey N(UB ERS.eFC ER`｜裁定：已解决。图 8-48 图注区（N、S 磁铁，F/V、$F_1$ 等）误读。依据：放大原图 p155.png，图 8-48 图题及图注已按原图重建（F/V—频率电压变换器；$F_1$—频率放大器）。
+- OCR 原文：`Ry kh JB VC EAE SE`｜裁定：已解决。式（8-47）/（8-48）区误读。依据：放大原图 p155.png，式（8-47）$\sigma = \frac{\Delta l}{l}E_C$、式（8-48）$\Delta l \approx 0.17\frac{\Delta p R^4}{E_m h^4}$ 已按原图重建（式（8-48）$h^4$ 与式（8-49）$h^3$ 不一致，见"印误保留清单"第 9 条）。
+
+## 印误保留清单（第 8 块，PDF 141–160 页）
+
+1. 第 144 页，式（8-18）：原书印 $S = \frac{\Delta C/C_0}{d_0} = \frac{1}{d_0}$，分母应为 $\Delta d_0$（由式（8-17）$\frac{\Delta C}{C_0} = \frac{1}{d_0}\Delta d_0$ 得 $S = \frac{\Delta C/C_0}{\Delta d_0} = \frac{1}{d_0}$）。依据：放大原图 /tmp/p144_s18.png，分母确印 $d_0$，缺 $\Delta$。
+2. 第 144 页，正文"显然，式（8-15）为直线关系"：应为式（8-17）。式（8-15）为非线性精确式，式（8-17）$\frac{\Delta C}{C_0} = \frac{1}{d_0}\Delta d_0$ 才是直线关系。依据：放大原图 /tmp/p144_line.png。
+3. 第 150 页，正文"对零点（即式中的常数项 $K_4$）有影响"：存疑，非定论。式（8-35）的恒定项为 $\frac{1}{R_{F\alpha}}(V_0-V_Z)$，$K_4 = R_S/R_{F\alpha}$ 为增益系数，并非恒定项本身；原书表述不严谨。依据：放大原图 /tmp/p150_line2.png。
+4. 第 152 页，正文"如图 8-43 中 $R_1$ 和 $R_2$ 两应变片"：应为图 8-41。$R_1$/$R_2$ 图示在本页图 8-41（受压膜片上的应力分布）中；图 8-43（第 153 页，单晶硅膜片）无 $R_1$/$R_2$。依据：放大原图 /tmp/p152_r12c.png。
+5. 第 153 页，正文"筒外壁沿圆周方向的切向应力 $\varepsilon_t$ 与筒内压力成正比"：应为"切向应变 $\varepsilon_t$"（或"切向应力 $\sigma_t$"）。应力用 $\sigma$，应变用 $\varepsilon$，名词与符号不符。依据：放大原图 /tmp/p153_tang2.png。
+6. 第 154 页，正文"其结构如图 8-48 所示"（薄壁圆筒测内燃机燃烧压力）：应为图 8-46。图 8-48 为第 155 页的振弦原理图。依据：原图 p154.png。
+7. 第 154 页，正文"图 8-49 所示为扩散硅固体压力变送器的测量线路原理"：应为图 8-47。图 8-49 为第 156 页的频率传递方式图。依据：原图 p154.png。
+8. 第 155 页，正文"如图 8-50 所示，将金属丝制成的弦…"：应为图 8-48。图 8-50 为第 157 页的 HART 通信方式示意图。依据：原图 p155.png。
+9. 第 155 页，式（8-48）：原书印 $h^4$，应为 $h^3$。依据：① 式（8-12）圆板挠度公式即 $h^3$（$\Delta d_0 = \frac{3(1-\nu^2)}{16}\frac{R^4}{Eh^3}p$）；② 式（8-49）分母亦印 $h^3$；③ 系数 0.17 即 $3(1-\nu^2)/16$（$\nu \approx 0.3$），与圆板挠度公式一致；④ 由式（8-46）–（8-48）推导式（8-49），两式须同一次幂。放大原图 /tmp/p155_s48b.png 确认式（8-48）印 $h^4$，/tmp/p155_s49.png 确认式（8-49）印 $h^3$。
+10. 第 156 页，正文"美国 Rosement 公司"：公司名应为 Rosemount（HART 协议由 Rosemount 公司推出），原书印作 Rosement。依据：原图 p156.png。
+11. 第 158 页，正文"如图 8-55 所示"（HART 数据帧结构）：应为图 8-53。本章图序为图 8-52 FSK 信号波形图、图 8-53 HART 数据帧的结构、图 8-54 HART 涡街流量变送器的系统结构，无图 8-55。依据：原图 p158.png（正文印"图 8-55"，图题印"图 8-53"）。
+
+## QA 裁定（第 9 块，PDF 161–180 页，共 22 条，全部解决）
+
+- 第 164 页｜OCR 原文：`SAT.(RUF Rb KE Mh Ee eT ET`｜裁定：图8-57 图注区（正视图与俯视图之间）的 OCR 残片，无此文字，删除。图8-57 图题与部件表已按原图写入。依据：p164.png。
+- 第 164 页｜OCR 原文：`pam oo`｜裁定：表8-5 区域的 OCR 残片，删除。表8-5 已按原图重建为完整 Markdown 表（5 行，末行三等 ±0.2%）。依据：p164.png。
+- 第 169 页｜OCR 原文：`LPR`｜裁定：图9-1/图9-2 图注区的 OCR 残片，无此文字，删除。两图图题与说明已写入。依据：p169.png。
+- 第 169 页｜OCR 原文：`AAA Vi AN`｜裁定：图注区的 OCR 残片，无此文字，删除。依据：p169.png。
+- 第 169 页｜OCR 原文：`AT as WW`｜裁定：图注区的 OCR 残片，无此文字，删除。依据：p169.png。
+- 第 169 页｜OCR 原文：`PFA G FF 7 RD.`｜裁定：图注区的 OCR 残片，无此文字，删除。依据：p169.png。
+- 第 170 页｜OCR 原文：`d=ata Pam(9-3)`｜裁定：式 (9-3) 的 OCR 误读。已按原图重建：$$\delta = \delta_1 + \delta_2 - \delta_1\frac{\eta-\eta_1}{\eta_2-\eta_1}\frac{\eta_2}{\eta} \tag{9-3}$$（照原书印，未补括号；括号缺失见印误保留清单第 3 条）。依据：p170.png（放大核对）。
+- 第 171 页｜OCR 原文：`10 05 9(2)0=Um 1(F)](9-6)`｜裁定：式 (9-6) 的 OCR 误读。已按原图重建：$$v = v_{\max}\left[1-\left(\frac{r}{R}\right)^2\right] \tag{9-6}$$依据：p171.png。
+- 第 171 页｜OCR 原文：`KBB RF te ABE Di EE`｜裁定：图9-7 图注区的 OCR 残片，无此文字，删除。图9-7 图题与说明已写入。依据：p171.png。
+- 第 172 页｜OCR 原文：`v=tm(1)(9-7)`｜裁定：式 (9-7) 的 OCR 误读。已按原图重建：$$v = v_{\max}\left(1-\frac{r}{R}\right)^{1/n} \tag{9-7}$$依据：p172.png。
+- 第 172 页｜OCR 原文：`RHP OWE.`｜裁定：式 (9-7) 定义行区的 OCR 残片，删除。定义行已按原图重建（$R$——与管道中心的距离，照原书印；应为小写 $r$，见印误保留清单第 4 条）。依据：p172.png（放大核对）。
+- 第 174 页｜OCR 原文：`f=Sey=fay《9-12)`｜裁定：式 (9-12) 的 OCR 误读。已按原图重建：$$f = \frac{z\tan\beta}{2\pi rA}q_V = \zeta q_V \tag{9-12}$$依据：p174.png。
+- 第 176 页｜OCR 原文：`m=1—2)4 f=(4)+aresin”二(9-17)`｜裁定：式 (9-17) 的 OCR 误读。已按原图重建：$$m = 1-\frac{2}{\pi}\left[\frac{l}{D}\sqrt{1-\left(\frac{l}{D}\right)^2}+\arcsin^{-1}\frac{l}{D}\right] \tag{9-17}$$（照原书印，$\arcsin^{-1}$ 见印误保留清单第 5 条）。依据：p176.png（放大核对）。
+- 第 176 页｜OCR 原文：`gy=Py=a(1-125 5 et(9-21)`｜裁定：式 (9-21) 的 OCR 误读。已按原图重建：$$q_V = \frac{\pi D^2}{4}\bar{v} = \frac{\pi D^2}{4}\left(1-1.25\frac{l}{D}\right)\frac{fl}{St} \tag{9-21}$$依据：p176.png。
+- 第 177 页｜OCR 原文：`ta)`｜裁定：图9-13 图注区的 OCR 残片，无此文字，删除。图9-13 图题与说明已写入。依据：p177.png。
+- 第 178 页｜OCR 原文：`wo BEBE RET AY FABLE`｜裁定：式 (9-25) 定义行“$\omega$——交变磁场的角频率”的 OCR 误读（字母串）。已按原图重建：“式中 $B_m$——磁感应强度的幅值；$\omega$——交变磁场的角频率。”依据：p178.png。
+- 第 180 页｜OCR 原文：`f=Saeco**](9-32)`｜裁定：式 (9-32) 的 OCR 误读。已按原图重建：$$f_2 = \left[\frac{D}{\sin\theta(c+\bar{v}_D\cos\theta)} + \tau\right]^{-1} \tag{9-32}$$依据：p180.png（放大核对）。
+- 第 164 页｜OCR 原文：`表8-5活塞式压力计的准确度等级AR。`｜裁定：表8-5 已按原图重建为完整 Markdown 表（准确度等级/允许基本误差，5 行：国家基准 ±0.002%、工业基准 ±0.005%、一等 ±0.02%、二等 ±0.05%、三等 ±0.2%；骨架末行误作“二等”，已纠为“三等”）。依据：p164.png。
+- 第 166 页｜OCR 原文：`表8-6压力量值传递系统表`｜裁定：表8-6 已按原图重建为完整 Markdown 表（级别/测量范围及基本允差/使用和保存单位，6 行；基准器行两行内容用换行并列）。依据：p166.png。
+- 第 172 页｜OCR 原文：`表9-1光省管道速度分布公式中的二值`｜裁定：表9-1 已按原图重建为完整 Markdown 表（$Re_D$/$n$ 三组并列，18 行；“光滑管道”“$n$ 值”按原图纠正）。依据：p172.png。
+- 第 172 页｜OCR 原文：`表9-2光滑管道中平均流速与最大流速之比及平均流速所在位置`｜裁定：表9-2 已按原图重建为完整 Markdown 表（$n$ 7.0/8.0/9.0/10.0；$\bar{v}/v_{\max}$ 0.816/0.836/0.852/0.865；$r_0/R$ 0.7591/0.7615/0.7637/0.7656，原书末位数字空一格，已合写）。依据：p172.png。
+- 第 172 页｜OCR 原文：`表9-3光滑管道中直径上的平均流速与最大流速之比`｜裁定：表9-3 已按原图重建为完整 Markdown 表（$n$ 7.0/8.0/9.0/10.0；$\bar{v}_D/v_{\max}$ 0.857/0.888/0.900/0.909；$\bar{v}/\bar{v}_D$ 0.932/0.941/0.947/0.951）。依据：p172.png。
+
+## 印误保留清单（第 9 块，PDF 161–180 页）
+
+本块确切印误 7 条，存疑 1 条，均照原书保留，正确值仅列于此清单，正文仍按原书印：
+
+- 第 163 页：正文印“其外形如图8-59所示”，应为图8-57（活塞式压力计图在 p164，图号 8-57；图8-59 是 p165 的浮球式负压计）。正文照原书保留“图8-59”。
+- 第 166 页：正文印工作用仪器级别“1级，1.5级，2.6级和4级”，应为 2.5级（国家标准系列 1/1.5/2.5/4；同页标尺上限系列亦用 2.5）。正文照原书保留“2.6级”。
+- 第 170 页，式 (9-3)：原书印 $\delta = \delta_1 + \delta_2 - \delta_1\frac{\eta-\eta_1}{\eta_2-\eta_1}\frac{\eta_2}{\eta}$，未给 $(\delta_2-\delta_1)$ 加括号。端点验算：$\eta=\eta_1$ 时该式得 $\delta_1+\delta_2$，与定义行“$\delta$、$\delta_1$、$\delta_2$——流体黏度分别为 $\eta$、$\eta_1$、$\eta_2$ 时的仪表误差”矛盾（应得 $\delta_1$）；$\eta=\eta_2$ 时得 $\delta_2$（正确）。正确形式应为 $\delta = \delta_1 + (\delta_2-\delta_1)\frac{\eta-\eta_1}{\eta_2-\eta_1}\frac{\eta_2}{\eta}$，疑为排版漏括号。正文照原书保留。
+- 第 172 页，式 (9-7) 定义行：原书印大写“$R$——与管道中心的距离”，应为小写 $r$（式 (9-7) 中 $r$ 为离管道中心的距离，$R$ 为管道半径）。正文照原书保留“$R$”。
+- 第 176 页，式 (9-17)：原书印 $\arcsin^{-1}\frac{l}{D}$（放大核对，确为上标 $^{-1}$）。若按倒数解，$l/D$ 很小时 $\arcsin(l/D)\approx l/D$，其倒数趋于无穷，$m$ 无意义；按普通 $\arcsin(l/D)$ 解，小 $l/D$ 展开得 $m\approx1-\frac{4}{\pi}\frac{l}{D}\approx1-1.27\frac{l}{D}$，与式 (9-18) 的 $1-1.25\frac{l}{D}$ 一致。故 $^{-1}$ 为多余上标，正确应为 $\arcsin\frac{l}{D}$。正文照原书保留 $\arcsin^{-1}$。
+- 第 171 页，式 (9-6) 定义行：原书印“$r$——离管道中心 $r$ 的距离”，“中心”后多一 $r$（应为“离管道中心的距离”）。正文照原书保留。
+- 第 180 页，式 (9-32)/(9-33) 的 $f_1$、$f_2$ 下标与正文描述相反：正文称 $f_1$ 为顺流（下游）频率、$f_2$ 为逆流（上游）频率，但式 (9-32) 给 $f_2$ 配 $(c+\bar{v}_D\cos\theta)$（顺流、频率高）、式 (9-33) 给 $f_1$ 配 $(c-\bar{v}_D\cos\theta)$（逆流、频率低）。式 (9-32)~(9-34) 内部自洽（由 (9-32)(9-33) 可推出 (9-34) 的正值表达式），故疑为 $f_1$/$f_2$ 下标印错，或正文 $f_1$/$f_2$ 说法颠倒。正文与公式均照原书保留。
+- 存疑，第 179 页：电磁流量计电导率要求“（20～50）×$10^{-8}$S/m以上”（放大核对，指数确为 −8）。该值远低于常规电磁流量计的最低电导率要求（一般为 $10^{-4}$S/m 量级），连去离子水（约 $5\times10^{-6}$S/m）都远高于此下限，疑为指数印误，但无确证，不改。正文照原书保留。
+
+## QA 裁定（第 10 块，PDF 181–200 页，共 45 条，全部解决）
+
+本块 QA 共 45 条（公式 43 条 + 表格 2 条），全部解决，0 待定。逐条如下（页码为 PDF 页）：
+
+- p181-1：`APS ee Se GE A Bs GE ak Hs HS A`——式（9-39）全文误读。按原图重建：$q_V=\frac{\pi}{4}D^2\bar{v}=\frac{\pi}{4k}D^2\bar{v}_D=\left\{\frac{1}{k}\left[\frac{\pi}{4}\frac{D(D+\pi c\sin\theta)^2}{\sin 2\theta}\right]\right\}\Delta f$，放大核实内层确为 $D(D+\pi c\sin\theta)^2/\sin 2\theta$。解决。
+- p181-2：`或wy=[22(£)tom jar(9-40)`——式（9-40）误读。按原图重建：$q_V=\left[\frac{\pi D}{8k}\left(\frac{c}{f_0}\right)^2\tan\theta\right]\Delta f$。解决。
+- p181-3：`ak HERBIER,R=,FMT LH 9-3。`——“式中 $k$——流量修正系数，$k=\bar{v}_D/\bar{v}$，其值可见表 9-3”误读。按原图补全。解决。
+- p182-1：`fete Lier PIM eee HG Getto Ett d)`——图 9-18 图注区字母乱码（原图为图内标注“上游温度计、加热体、下游温度计、$\Delta T$、$L$、边界层、管壁”）。垃圾行删除，图题与图注写入草稿。解决。
+- p182-2：`BLIGE AES eH BARA.AGS SU HE KL eR wae Oa`——同上，图 9-18 图注区乱码。删除。解决。
+- p183-1：`v=(1一e)[oe(9-48)`——式（9-48）误读。按原图重建：$v=(1-\varepsilon)\sqrt{2\Delta p/\rho}$。解决。
+- p184-1：`mee Mh`——图 9-19 图注区乱码（原图为“全压孔、椭圆头、静压孔、$2d$、$8d$、$20d$、直线连接、曲线连接、支杆、对准柄、静压输出、全压输出”）。删除，图题与图注写入草稿。解决。
+- p185-1：`|+=芝`——图 9-20/表 9-5 区乱码。删除；表 9-4、表 9-5 按原图重建。解决。
+- p185-2：`XH ARE`——同上，乱码。删除。解决。
+- p185-3：`a ee ee ee ee wv`——表 9-5 区乱码。删除；表 9-5 按原图重建（9 行×4 列，26 个权值，非空单元格 26 个，与图 9-20 的 26 个测点一致）。解决。
+- p186-1：`ay=Aa,[Zap(9-52)||74a`——式（9-52）误读。按原图重建：$q_V=A\alpha\sqrt{2\Delta p/\rho}$。解决。
+- p186-2：`a=KKK,SS`——$\alpha=\varphi K_{Re}K_\varepsilon K_\varphi$ 误读。按原图重建。解决。
+- p187-1：`In=f(D?—a'up(9-54)`——式（9-54）误读。按原图重建：$q_m=\frac{\pi}{4}(D^2-d^2)v\rho$。解决。
+- p188-1：`NHK.PEPSI AE.RE 2`——图 9-23 图注区乱码（原图为“1—锥形管；2—转子；$R$、$r$、$p_1$、$p_2$、$H$”）。删除，图题与图注写入草稿。解决。
+- p189-1：`被测液体wy=ac,[E[OOP`——“被测液体”$q_V$ 式误读。按原图重建：$q_V=\alpha C\sqrt{2gV_{\text{f}}/A_{\text{f}}}\sqrt{(\rho_{\text{f}}-\rho)/\rho}\,H$。解决。
+- p189-2：`av=din)Oe(9-60)`——式（9-60）误读。按原图重建：$q_V=q_V'\sqrt{(\rho_{\text{f}}-\rho)\rho_0/[(\rho_{\text{f}}-\rho_0)\rho]}$。解决。
+- p189-3：`BETH gh.gy ABE LORE EAI OA BU Za HE ABS A BALE Pa BE`——式（9-61）说明区 + 页末跨页句乱码。按原图补全：“式（9-60）还表示了可用改变浮子材料密度 $\rho_{\text{f}}$ 来改变仪表的量程。当改用较大的 $\rho_{\text{f}}$ 时，仪表量程扩大，即式（9-61）$q_V=q_V'\sqrt{(\rho_{\text{f}}'-\rho)/(\rho_{\text{f}}-\rho)}$；式中 $q_V'$、$q_V$——仪表上原来的体积流量刻度数和改量程后新的体积流量刻度数；$\rho_{\text{f}}$、$\rho_{\text{f}}'$——分度时和改量程后浮子的材料密度；$\rho$——被测介质密度。当流体为气体时，若被测气体不是空气，则 $\rho$ 不同。另外，若 $t\ne20^\circ\text{C}$，$p\ne0.101\text{MPa}$”。解决。
+- p190-1：`Ww=eae|e[Pa y~,/®[2 Fab/`——气体修正式误读。按原图重建：$q_V=\sqrt{(\rho_{\text{f}}-\rho)\rho_0/[(\rho_{\text{f}}-\rho_0)\rho]}\sqrt{p/p_0}\sqrt{T_0/T}\,q_V'\approx\sqrt{\rho_0/\rho}\sqrt{p/p_0}\sqrt{T_0/T}\,q_V'$。解决。
+- p190-2：`SA oo.pS ATER ERAS F EE`——图 9-25 图注区乱码。删除，图题与图注写入草稿。解决。
+- p190-3：`RIA SS Ror`——同上，图 9-35（应为图 9-25）图注区乱码。删除。解决。
+- p191-1：`sth U Fe a OU AE ht HERS`——图 9-26 图注区乱码（原图为“$r$、$F_{\text{c}}$、驱动力、扭转角 $\theta$”）。删除，图题与图注写入草稿。解决。
+- p191-2：`ts=`——图 9-27 图注区乱码。删除，图题与图注写入草稿。解决。
+- p192-1：`=|pce`——图 9-28/图 9-29 图注区乱码。删除，图题与图注写入草稿。解决。
+- p192-2：`PF oa`——同上，乱码。删除。解决。
+- p192-3：`e=ml1t+Alt—2)](9-66)`——式（9-66）误读。按原图重建：$\rho=\rho_0[1+\beta(t_0-t)]$。解决。
+- p192-4：`Gm=PFy一gypo[1十Bi—£9]=aypo+qypoPlto—t)(9-67)`——式（9-67）误读。按原图重建：$q_m=\rho q_V=q_V\rho_0[1+\beta(t_0-t)]=q_V\rho_0+q_V\rho_0\beta(t_0-t)$。解决。
+- p193-1：`|am=ly=eK 4)"=K J Bp=K 4]Atpo 5=C[ap F(9-71)`——式（9-71）误读。按原图重建：$q_m=\rho q_V=\rho K\sqrt{\Delta p/\rho}=K\sqrt{\Delta p\rho}=K\sqrt{\Delta p\rho_0\frac{p}{p_0}\frac{T_0}{T}}=C_2\sqrt{\Delta p\frac{p}{T}}$。解决。
+- p193-2：`A C.—BR,C.=K,/0 Do'`——$C_2=K\sqrt{\rho_0T_0/p_0}$ 误读。按原图重建。解决。
+- p193-3：`oot`——图 9-30 图注区乱码。删除，图题与图注写入草稿。解决。
+- p193-4：`SCH mn IRI LTE As`——同上，乱码。删除。解决。
+- p194-1：`rrwimecnonisnee coma|=|`——图 9-31 图注区乱码。删除，图题与图注写入草稿。解决。
+- p194-2：`e=f(6 APs pisk)`——$\varepsilon=f(\beta^4,\Delta p,p_1,\kappa)$ 误读。按原图重建（放大核实 $\beta$ 上标为 4）。解决。
+- p194-3：`d,=dm[1+AG一20)](9-75)`——式（9-75）误读。按原图重建：$d_t=d_{20}[1+\lambda(t-20)]$。解决。
+- p195-1：`p=NAGA ph(9-78)`——式（9-78）误读。按原图重建：$\rho=\sum_{i=0}^{3}\sum_{j=0}^{3}A(i,j)\bar{p}^i\bar{T}^j$，$\bar{p}=p/64$，$\bar{T}=T/256$。解决。
+- p195-2：`i a`——图 9-32/图 9-33 图注区乱码。删除，图题与图注写入草稿。解决。
+- p197-1：`a a`——图 9-35 图注区乱码（原图为 17 项图注）。删除，图题与图注写入草稿。解决。
+- p199-1：`if FLERE E和圆简形厚度e AHERLA,E=(0.02~0.05)`——“$E=(0.02\sim0.05)D$，$e=(0.005\sim0.02)D$”误读。按原图补全。解决。
+- p199-2：`ZN C1)AER ADR(ELS Tah A EECA HE`——标准孔板要求（1）条区乱码。按原图补全：“在各处测得的 $E$ 值之间的最大差值和各处测得的 $e$ 值之间的最大差值均不得超过 $0.001D$”。解决。
+- p199-3：`B=(©.02~0.05)Ds 0,RATA ee OA,(PERF`——图 10-2/表 10-1 区乱码。删除；表 10-1 按原图重建。解决。
+- p199-4：`ae eee SSE MEE Ye MeO OF D=50`——表 10-1/“2. 标准喷嘴”区乱码。按原图补全（表 10-1 + 角接取压标准喷嘴适用范围）。解决。
+- p200-1：`aL=[o.2—(22828 0.5225)"la(0-1)`——式（10-1）误读。按原图重建：$\Delta L=\left[0.2-\left(\frac{0.75}{\beta}-\frac{0.25}{\beta^2}-0.522\,5\right)^{1/2}\right]d$。解决。
+- p200-2：`SRARTOEARL,WUE E Nee 0.1D。当8B<0.5 HY,r1=0.2d-£0.02d,`——“喷嘴厚度 $E$ 不得超过 $0.1D$。当 $\beta<0.5$ 时，$r_1=0.2d\pm0.02d$”误读。按原图补全。解决。
+- p200-3：`re=4£0.08d 4 920.5 if,ry=0.2d+£0.006d,r=F+0.01d.`——“$r_2=\frac{d}{3}\pm0.03d$；当 $\beta\geqslant0.5$ 时，$r_1=0.2d\pm0.006d$，$r_2=\frac{d}{3}\pm0.01d$”误读。按原图补全。解决。
+- p185-表1：`表9-S各测点的权值`——表 9-5 未还原。按原图重建完整 Markdown 表（9 行×4 列，26 个权值，与图 9-20 的 26 个测点一致；“—”表示该位置无测点）。解决。
+- p186-表1：`表9-5中互和L为矩形管道的高和宽。y和<z为测点在高和宽的方向上与管壁之间的`——表 9-5 说明文字误读。按原图补全：“表 9-5 中 $H$ 和 $L$ 为矩形管道的高和宽。$y$ 和 $x$ 为测点在高和宽的方向上与管壁之间的距离。”解决。
+
+## 印误保留清单（第 10 块，PDF 181–200 页）
+
+原书印误照原书保留，正确值仅列于本清单：
+
+1. p184：两处“毕托管”——“两毕托管直径 $d$ 不超过 $15\text{mm}$”“静压孔应在距离毕托管头部 $8d$ 处”，放大原图核实字形确为“毕”（其余各处均为“皮托管”）。应为“皮托管”，照原书保留。
+2. p185 表 9-4：第二列栏头印作“$r/D$”，依数值应为“$y/D$”（$y/D=(1-r/R)/2$，如 $r/R=0.3586$ 对应 $0.3207$，$r/R=0.9358$ 对应 $0.0321$，与 ISO 3966 对数—线性测点位置一致）。照原书保留栏头。
+3. p194 式（9-73）：印作 $\alpha=\alpha_0-C_1Re_D$（放大核实，无除号）。疑似印误：$\alpha_0$ 定义为“最大雷诺数下的流量系数”，$Re_D$ 增大时 $\alpha$ 应趋近 $\alpha_0$，合理形式应为 $\alpha=\alpha_0-C_1/Re_D$。照原书保留。
+4. p181 式（9-39）：第三等式内层印作 $\frac{D(D+\pi c\sin\theta)^2}{\sin 2\theta}$（放大核实）。$\pi c\sin\theta$ 与 $D$ 量纲不相容，疑似印误，但无法由原图确定正确形式，不妄改，照原书保留。
+
+## QA 裁定（第 11 块，PDF 201–220 页，共 60 条，全部解决）
+
+本块 QA 共 60 条（低置信度 57 条：QA 行 306–362；表格 3 条：QA 行 563–565），全部解决，0 待定。逐条如下（页码为 PDF 页；“原文”为 QA 文件所载骨架原文）。
+
+### p201（QA 306–308）
+
+- **306** 原文：`$$S EVES Ii ASE.HEFL TEI AE$$`。裁定：OCR 乱码，无此式。依据：原图 p201 该位置为法兰取压段正文“单独钻孔取压可以钻在法兰上，也可以在法兰之间用一个单独的夹紧环来取压。夹紧环的宽度（即环室宽度）不得大于 0.5D，环室内径与管道内径相等，即绝不允许环室或垫片突入管道内。”；乱码行已删除，正文按原图重写。
+- **307** 原文：`YY ARSED HE a PE`。裁定：OCR 乱码，无此句。依据：同上，该位置为正文“环室取压时，环室或垫片不得突入管道内。”一带；乱码行已删除，正文按原图重写。
+- **308** 原文：`F203 g=4~10mm RSP LETHE Z)=25.4mm,下游`。裁定：两处内容混读。依据：原图 p201 图 10-4 图注为“$f > 2a$；$\varphi = 4\sim 10\mathrm{mm}$”，法兰取压正文为“上游取压口中心线与节流件上游端面距离 $l_1 = 25.4\mathrm{mm}$，下游取压口中心线与节流件下游端面距离 $l_2 = 25.4\mathrm{mm}$”；已分开写回原处。
+
+### p203（QA 309–310）
+
+- **309** 原文：`$$SDSS ce$$`。裁定：OCR 乱码，无此式。依据：原图 p203 该位置为表 10-4（锥形入口孔板用直管段长度）；乱码已删，表 10-4 已按原图重建为完整 Markdown 表（见 p203 正文）。
+- **310** 原文：`jw[=[neo ale fe feof`。裁定：OCR 乱码。依据：原图 p203 该位置为表 10-4 表后正文“所用管道材料的线膨胀系数已知，则可由表 10-3、表 10-4 查出所需的直管段长度。”；乱码已删，正文按原图重写。
+
+### p204（QA 311）
+
+- **311** 原文：`P+FB tag re(10-2)`。裁定：式（10-2）OCR 乱码。依据：原图 p204 式（10-2）为 $p_1 + \dfrac{\rho_1}{2}u_1^2 = p_2 + \dfrac{\rho_2}{2}u_2^2$（伯努利方程）；已按原图重建，带 \tag{10-2}。
+
+### p205（QA 312–315）
+
+- **312** 原文：`q=ad?[zap=Ed’[=a do-1)`。裁定：式（10-10）OCR 乱码。依据：原图 p205 式（10-10）为 $q_m = \alpha\varepsilon\dfrac{\pi}{4}d^2\sqrt{2\rho_1\Delta p}$；已按原图重建，带 \tag{10-10}。
+- **313** 原文：`dn=-7 XE v瑟太一a 2 gD/2m Mp(10-12)`。裁定：式（10-12）OCR 乱码。依据：原图 p205 式（10-12）为 $\alpha = \dfrac{C}{\sqrt{1-\beta^4}}$；已按原图重建，带 \tag{10-12}。
+- **314** 原文：`=Cap[2,,-Co/2_`。裁定：式（10-14）OCR 乱码。依据：原图 p205 式（10-14）为 $q_{m,ch} = C_{ch}\varepsilon_{ch}\dfrac{\pi}{4}d_t^2\sqrt{2\rho_1\Delta p_{ch}}$；已按原图重建，带 \tag{10-14}。
+- **315** 原文：`qv一ae Ed?[ap=ac p°D?[ap(10-15)`。裁定：式（10-15）OCR 乱码。依据：原图 p205 式（10-15）为 $q_{V,ch} = C_{ch}\varepsilon_{ch}\dfrac{\pi}{4}d_t^2\sqrt{\dfrac{2\Delta p_{ch}}{\rho_1}}$；已按原图重建，带 \tag{10-15}。
+
+### p206（QA 316–317）
+
+- **316** 原文：`*tF DAID/2 RR,L’1=1,L’,=0.47,HF L120.433 3，因此pt 1g")`。裁定：D 和 D/2 取压段正文 OCR 乱码。依据：原图 p206 该段为“$L'_1 = 1$，$L'_2 = 0.47$，故 $L_1 \geqslant 0.4333$，因此取 0.0390”；已按原图重写。
+- **317** 原文：`e=1—(0.41+0.3581(10-18)`。裁定：式（10-18）OCR 误读，“0.3581”为 $0.35\beta^4$ 误读。依据：原图 p206 式（10-18）为 $\varepsilon = 1 - (0.41 + 0.35\beta^4)\dfrac{\Delta p}{\kappa p_1}$；已按原图重建，带 \tag{10-18}。
+
+### p207（QA 318–329）
+
+- **318–329** 原文：`HERE TANTEI` / `HR HI` / `EH LER JUTE NTN` / `Tit 21M arommnensnitomms 058 ns 07` / `oer Ou Pri ou Lo IERIE` / `oss LL PERSE Eto 05 ost nels` / `sf 2 SH` / `CTT ea ny` / `oos UI CHR He 02` / `OSH NERDY sma-ac[TTTTTT` / `eos Pee Tn 2 vo te PT` / `ott HE of tL`。裁定：全部为图 10-7 六幅子图的坐标轴名、刻度与曲线标注 OCR 乱码，页内无正文。依据：原图 p207 整页为图 10-7，6 幅子图分别为 (a) 角接取压孔板 $\alpha_0$–$Re_D$（$\beta^2 = 0.05$、0.1、0.2、0.3、0.4、0.5、0.6、0.7、0.75）；(b) $D$ 和 $D/2$ 取压孔板 $\alpha_0$–$Re_D$（$\beta^2 = 0.1$、0.2、0.3、0.4、0.5、0.6、0.7）；(c) 法兰取压孔板 $\alpha_0$–$Re_D$（$\beta^2 = 0.05$、0.1、0.2、0.3、0.4、0.5、0.6）；(d) 角接取压喷嘴 $C$–$Re_D$（$\beta = 0.3$、0.4、0.5、0.6、0.7、0.8）；(e) 角接取压文丘里喷嘴 $C$–$Re_D$（$\beta = 0.4$、0.5、0.6、0.7、0.8）；(f) 角接取压文丘里管 $C$–$Re_D$（$\beta = 0.3$、0.4、0.5、0.6、0.7、0.8）；乱码行全部删除，图题与六幅子图描述已按原图写入正文。
+
+### p208（QA 330）
+
+- **330** 原文：`Aw=(1—Bap(10-21)`。裁定：式（10-21）OCR 乱码。依据：原图 p208 式（10-21）为 $\Delta\omega = (1-\beta^{1.9})\Delta p$；已按原图重建，带 \tag{10-21}。
+
+### p210（QA 331–332）
+
+- **331** 原文：`Aa ede Sto Bp`。裁定：不变量 $A$ 定义式 OCR 乱码。依据：原图 p210 $A = \dfrac{\varepsilon d_t^2\sqrt{2\rho_1\Delta p}}{\eta D_t\sqrt{1-\beta^4}}$；已按原图重建。验算：$A = 7.5165 \times 10^6$，与原书一致。
+- **332** 原文：`PEE AMA Co=C.o,Bl 8一0.637 83,BiRRHRAKM MRAM C...`。裁定：Stolz 方程段正文 OCR 乱码。依据：原图 p210 该段为“$C_0 = C_\infty$，$\beta_1 = 0.63783$，在 $Re_D$ 很大时可用式（10-16）求 $C_1$ 的近似值”；已按原图重写，式（10-16）已重建。
+
+### p211（QA 333–335）
+
+- **333** 原文：`A C,‘|=[esse 0.60329|=6.5X10°<5xX 10>`。裁定：迭代结束判别式 OCR 乱码。依据：原图 p211 判别式为 $\left|\dfrac{A-(Re_D)_2/C_2}{A}\right| = 6.5 \times 10^{-6} < 5 \times 10^{-5}$；已按原图重建。验算：$(Re_D)_2 = 4.5346 \times 10^6$，$C_2 = 0.60329$，判别值 $6.5 \times 10^{-6}$，与原书一致。
+- **334** 原文：`cit L`。裁定：OCR 乱码。依据：原图 p211 该位置为表 10-6 管路简图区（两台水泵、两台给水泵、除氧器、锅炉、省煤器、过热器、汽轮机、凝汽器、凝结水泵、低压加热器、高压加热器及取压点）；乱码已删，简图内容已按原图写成文字描述。
+- **335** 原文：`RK c=1.3,`。裁定：内容正确，低置信度误报。依据：原图 p211 表 10-6 介质栏印“过热蒸汽 $\kappa = 1.3$”；已按原图写回。
+
+### p212（QA 336）
+
+- **336** 原文：`Ap=APnne(Gmuch/Gnumax)?=210 X 103 X(2ee=134.4 x 103(Pa)`。裁定：$\Delta p_{ch}$ 计算式 OCR 乱码。依据：原图 p212 $\Delta p_{ch} = \Delta p_{\max}\left(\dfrac{q_{m,ch}}{q_{m,\max}}\right)^2 = 210 \times 10^3 \times \left(\dfrac{2 \times 10^5}{2.5 \times 10^5}\right)^2 = 134.4 \times 10^3\mathrm{Pa}$；已按原图重建。验算：$210 \times 10^3 \times 0.64 = 134.4 \times 10^3$，与原书一致。
+
+### p213（QA 337–341）
+
+- **337** 原文：`8=(1+37)`。裁定：$\beta$ 迭代式 OCR 乱码。依据：原图 p213 $\beta = \left(1 + \dfrac{1}{X^2}\right)^{-0.25}$；已按原图重建。
+- **338** 原文：`a.=D.(TF x)`。裁定：$d_t$ 计算式 OCR 乱码。依据：原图 p213 $d_t = D_t\left(\dfrac{X^2}{1+X^2}\right)^{0.25}$；已按原图重建。验算：$d_{20} = 144.85\mathrm{mm}$，与原书一致。
+- **339** 原文：`(1)第一步:WORE Co=0.95,eo=0.99,AULA`。裁定：第一步初值行 OCR 乱码。依据：原图 p213 第一步取 $C_0 = 0.95$，$\varepsilon_0 = 0.99$；已按原图重写。验算：$A = 0.45086$，$X_1 = 0.47938$，$\beta_1 = 0.65748$，$C_1 = 0.94945$，$\varepsilon_1 = 0.99221$，与原书一致。
+- **340** 原文：`则A=(l+x2)一[+=0.65748`。裁定：$\beta_1$ 计算式 OCR 乱码。依据：原图 p213 $\beta_1 = \left(1 + \dfrac{1}{X_1^2}\right)^{-0.25} = 0.65748$；已按原图重建。验算：$X_1 = 0.47938$，$\beta_1 = 0.65748$，与原书一致。
+- **341** 原文：`ve.{i=(1-228).1]`。裁定：$\varepsilon_1$ 计算式（式 10-19 代入）OCR 乱码。依据：原图 p213–214 $\varepsilon_1 = 1 - (0.41 + 0.35 \times 0.65748^4)\dfrac{134.4 \times 10^3}{1.3 \times 13 \times 10^6} \times \left[1 + \dfrac{0.988076 \times 134.4 \times 10^3}{1.3 \times 13 \times 10^6}\right]^{0.23077}$（代入式跨页，p213 起、p214 续）；已按原图重建（p213 正文写通式与代入式起，p214 正文续完）。验算：$\varepsilon_1 = 0.99221$，与原书一致。
+
+### p214（QA 342–349）
+
+- **342** 原文：`a=(1+34)°°=[+=0.657 04`。裁定：$\beta_2$ 计算式 OCR 乱码。依据：原图 p214 $\beta_2 = \left(1 + \dfrac{1}{X_2^2}\right)^{-0.25} = 0.65704$；已按原图重建。验算：$X_2 = 0.47859$，$\beta_2 = 0.65704$，与原书一致。
+- **343** 原文：`Cz=0.990 0—0.226 2B41一(0.00175甩2一0.003 3 my(go ye`。裁定：$C_2$ 计算式（式 10-17 代入）OCR 乱码。依据：原图 p214 $C_2 = 0.9900 - 0.2262\beta_2^{4.1} - (0.00175\beta_2^2 - 0.0033\beta_2^{4.15})\left(\dfrac{10^6}{(Re_D)_2}\right)^{1.15}$；已按原图重建。验算：$C_2 = 0.94957$，与原书一致。
+- **344** 原文：`2=O.»226 Beh"(0.001 TSBe!—0-008 3B)Rena`。裁定：$C_2$ 数值代入式 OCR 乱码。依据：原图 p214 $C_2 = 0.9900 - 0.2262 \times 0.65704^{4.1} - (0.00175 \times 0.65704^2 - 0.0033 \times 0.65704^{4.15}) \times \left(\dfrac{10^6}{10.183 \times 10^6}\right)^{1.15}$；已按原图重建。
+- **345** 原文：`e=9(1 pi)(-*a)Apa 1—p'(1—92s)`。裁定：$\varepsilon_2$ 计算式 OCR 乱码。依据：原图 p214 $\varepsilon_2 = 1 - (0.41 + 0.35 \times 0.65748^4)\dfrac{\Delta p_{ch}}{1.3p_1} \times \left[1 + \dfrac{0.9880736 \times \Delta p_{ch}}{1.3p_1}\right]^{0.23077} = 0.99222$（放大裁图 /tmp/p214_eps2.png 核定：第三分母印 $\frac{\Delta p_{ch}}{p}$，无下标 1；(1−β⁴) 项印 β₁=0.65748）；已按原图重建。印误见“印误保留清单”第 1、2 条。
+- **346** 原文：`h&=(1+x3)=(1+qq7eaR)一0.65700`。裁定：$\beta_3$ 计算式 OCR 乱码。依据：原图 p214 $\beta_3 = \left(1 + \dfrac{1}{X_3^2}\right)^{-0.25} = 0.65700$；已按原图重建。验算：$X_3 = 0.47853$，$\beta_3 = 0.65700$，与原书一致。
+- **347** 原文：`C=0.990 0—0.226 22,¢!—(0.001 754%—0.003 3 r(guy"`。裁定：$C_3$ 计算式（式 10-17 代入）OCR 乱码。依据：原图 p214 $C_3 = 0.9900 - 0.2262\beta_3^{4.1} - (0.00175\beta_3^2 - 0.0033\beta_3^{4.15})\left(\dfrac{10^6}{(Re_D)_3}\right)^{1.15}$；已按原图重建。验算：$C_3 = 0.94958$，与原书一致。
+- **348** 原文：`x(Xi`。裁定：$C_3$ 代入式尾部残片。依据：原图 p214 $C_3$ 代入式尾部为 $\times \left(\dfrac{10^6}{10.183 \times 10^6}\right)^{1.15} = 0.94958$；已按原图重建完整。
+- **349** 原文：`mat)`。裁定：$\varepsilon_3$ 代入式尾部残片。依据：原图 p214 $\varepsilon_3 = 0.99222$；已按原图重建完整。
+
+### p215（QA 350–351）
+
+- **350** 原文：`HE B=0.65,EWRUSS—BH IE 90°85,RUSS—BEE ae A Pe BL`。裁定：直管段校核段正文 OCR 乱码。依据：原图 p215 该段为“在 $\beta = 0.65$，上游第一阻力件为 90° 弯头，第二阻力件为全开闸阀，下游阻力件为两个 90° 弯头时，表 10-2 要求 $L_1 = 22D \approx 4.9\mathrm{m}$，$L_2 = 7D \approx 1.6\mathrm{m}$，下游直管段 $L_0 = \dfrac{1}{2} \times 20D \approx 2.3\mathrm{m}$”；已按原图重写。验算：$22 \times 222.6 = 4897\mathrm{mm} \approx 4.9\mathrm{m}$；$7 \times 222.6 = 1558\mathrm{mm} \approx 1.6\mathrm{m}$；$\dfrac{1}{2} \times 20 \times 222.6 = 2226\mathrm{mm} \approx 2.3\mathrm{m}$，与原书一致。
+- **351** 原文：`a=[(E)+(2)+(72a)(B)+(六)(学)+4(@)+48)]`。裁定：式（10-26）OCR 乱码。依据：原图 p215 式（10-26）为 $\dfrac{\delta_{q_m}}{q_m} = \left[\left(\dfrac{\delta_C}{C}\right)^2 + \left(\dfrac{\delta_\varepsilon}{\varepsilon}\right)^2 + \left(\dfrac{2\beta^4}{1-\beta^4}\right)^2\left(\dfrac{\delta_D}{D}\right)^2 + \left(\dfrac{2}{1-\beta^4}\right)^2\left(\dfrac{\delta_d}{d}\right)^2 + \dfrac{1}{4}\left(\dfrac{\delta_{\Delta p}}{\Delta p}\right)^2 + \dfrac{1}{4}\left(\dfrac{\delta_{\rho_1}}{\rho_1}\right)^2\right]^{1/2}$；已按原图重建，带 \tag{10-26}。
+
+### p216（QA 352–354）
+
+- **352** 原文：`EATERY 95 YN Ais EMOTE`。裁定：“置信概率为 95% 的不确定度绝对值”行 OCR 乱码。依据：原图 p216 “置信概率为 95% 的不确定度绝对值 $\delta_{\Delta p} = 2\sigma_{\Delta p} = \pm 666\mathrm{Pa}$”；已按原图重写。
+- **353** 原文：`'se=ZS66 5 100%=0.67%`。裁定：$\dfrac{\delta_{\Delta p}}{\Delta p} = \dfrac{\pm 666}{100000} \times 100\% = \pm 0.67\%$ 行 OCR 乱码。依据：原图 p216；已按原图重建。验算：$666/100000 = 0.666\% \approx 0.67\%$，与原书一致。
+- **354** 原文：`coc AE LHC RL 5`。裁定：$\dfrac{1}{4} \times 100000 = 25000\mathrm{Pa}$，$\dfrac{\delta_{\Delta p}}{\Delta p} = \dfrac{\pm 666}{25000} \times 100\% = \pm 2.7\%$ 行 OCR 乱码。依据：原图 p216；已按原图重建。验算：$666/25000 = 2.664\% \approx 2.7\%$，与原书一致。
+
+### p217（QA 355–358）
+
+- **355** 原文：`==séWF MEOH,4 B>0.6 HT,AF`。裁定：“对于标准喷嘴，当 $\beta > 0.6$ 时，有”行 OCR 乱码。依据：原图 p217 $\dfrac{\delta_C}{C} = (2\beta - 0.4)\% = (2 \times 0.6570 - 0.4)\% = 0.9\%$；已按原图重建。
+- **356** 原文：`%40.1%,%—+0.2%,2a=+1.0%`。裁定：$\dfrac{\delta_d}{d} = \pm 0.1\%$，$\dfrac{\delta_D}{D} = \pm 0.2\%$，$\dfrac{\delta_{\rho_1}}{\rho_1} = \pm 1.0\%$ 行 OCR 乱码。依据：原图 p217；已按原图重建。
+- **357** 原文：`be=[(E)+(2)+(ge)(B)+(aa)(8)+3(8)+4 2]`。裁定：$\dfrac{\delta_{q_m}}{q_m}$ 合成式（式 10-26 代入）OCR 乱码。依据：原图 p217 $\dfrac{\delta_{q_m}}{q_m} = \left[\left(\dfrac{\delta_C}{C}\right)^2 + \left(\dfrac{\delta_\varepsilon}{\varepsilon}\right)^2 + \left(\dfrac{2\beta^4}{1-\beta^4}\right)^2\left(\dfrac{\delta_D}{D}\right)^2 + \left(\dfrac{2}{1-\beta^4}\right)^2\left(\dfrac{\delta_d}{d}\right)^2 + \dfrac{1}{4}\left(\dfrac{\delta_{\Delta p}}{\Delta p}\right)^2 + \dfrac{1}{4}\left(\dfrac{\delta_{\rho_1}}{\rho_1}\right)^2\right]^{1/2}$；已按原图重建。
+- **358** 原文：`=[0.9+0.02+(79 ge7 oF)0.28+(9-570)`。裁定：$\dfrac{\delta_{q_m}}{q_m}$ 数值代入式 OCR 乱码。依据：原图 p217 代入式 $= \left[0.9^2 + 0.02^2 + \left(\dfrac{2 \times 0.6570^4}{1-0.6570^4}\right)^2 \times 0.2^2 + \left(\dfrac{2}{1-0.6570^4}\right)^2 \times 0.1^2 + \dfrac{1}{4} \times 0.58^2 + \dfrac{1}{4} \times 1.0^2\right]^{1/2}\% \approx \pm 1.1\%$；已按原图重建。验算：根号内 $= 0.81 + 0.0004 + 0.0084 + 0.0604 + 0.0841 + 0.25 = 1.2133$，开方 $1.10\% \approx \pm 1.1\%$，与原书一致。
+
+### p218（QA 359）
+
+- **359** 原文：`©=1—(0.484+1.548 eb(&=+2.5 92%)(10-28)`。裁定：式（10-28）OCR 乱码，“1.548”为 $1.54\beta^4$ 误读。依据：原图 p218 式（10-28）为 $\varepsilon = 1 - (0.484 + 1.54\beta^4)\dfrac{\Delta p}{\kappa p_1} \quad \left(\dfrac{\sigma_\varepsilon}{\varepsilon} = \pm 2.5\dfrac{\Delta p}{p_1}\%\right)$；已按原图重建，带 \tag{10-28}。
+
+### p219（QA 360–362）
+
+- **360** 原文：`$$Ie isms$$`。裁定：OCR 乱码，无此式。依据：原图 p219 该位置为图 10-9（5 幅信号管路图）图区；乱码已删，图题与 5 幅子图描述已按原图写入正文。
+- **361** 原文：`A Le 5`。裁定：图 10-9 图注残片 OCR 乱码。依据：原图 p219 图注为“1—差压计；2—信号管；3—节流件；4—冲洗阀；5—气体收集器”；已按原图重写。
+- **362** 原文：`Ry ae`。裁定：OCR 乱码。依据：原图 p219 该位置为图 10-9 图区标注；乱码已删。
+
+### 表格 QA（QA 563–565）
+
+- **563（表 10-2，p202）** 原文：“表后行列对不齐，未能转成 Markdown 表格”。裁定：已解决。依据：原图 p202 表 10-2 已按原图重建为完整 Markdown 表（13 行 $\beta = 0.2$–0.80 × 9 列），逐行逐列核对数字；骨架缺失的 0.80 行（46(23)、50(25)、80(40)、30(15)、54(27)、44(22)、30(15)、8(4)）已按原图补全。
+- **564（表 10-3、表 10-4，p203）** 原文：“表后行列对不齐，未能转成 Markdown 表格”。裁定：已解决。依据：原图 p203 表 10-3（标准孔板用直管段，$\beta \leqslant 0.3$–0.75，10 行）与表 10-4（锥形入口孔板用直管段，$\beta \leqslant 0.35$–0.80，13 行）均已按原图重建为完整 Markdown 表；其中表 10-4 在骨架中整表缺失（仅余两行乱码），已按原图补全。
+- **565（表 10-7，p217）** 原文：“表后行列对不齐，未能转成 Markdown 表格”。裁定：已解决。依据：原图 p217 表 10-7（测量水蒸气时的 $\dfrac{\delta_{\rho_1}}{\rho_1}$ 值，5 行 × 3 列）已按原图重建为完整 Markdown 表，逐格核对（$\pm 0.02$、$\pm 0.5$、$\pm 3.0$、$\pm 1.5$、$\pm 2.5$）。
+
+## 印误保留清单（第 11 块，PDF 201–220 页）
+
+以下为原书印刷疑似错误或存疑之处，正文照原书保留，正确值仅列于本清单（不改正文）。
+
+1. **p213–214，ε₁、ε₂、ε₃ 的数值代入式**：(1−β⁴) 一项三处均印 β₁=0.65748（ε₂ 应为 β₂=0.65704，ε₃ 应为 β₃=0.65700）；另 ε₂ 的第一因子印 0.9880736（ε₁、ε₃ 印 0.988076）。因 β₂、β₃ 与 β₁ 仅差 4×10⁻⁴、5×10⁻⁴，ε 值在 5 位有效数字内不变（均为 0.99222），正文照原书保留。
+2. **p214，ε₂ 通式**：第三分母印 $\dfrac{\Delta p_{ch}}{p}$（无下标 1），与式（10-19）及 ε₁ 的 $\dfrac{\Delta p_{ch}}{p_1}$ 不一致，疑为排版脱落下标 $p_1$。因数值上为同一量，不影响结果，正文照原书保留（已用放大裁图 /tmp/p214_eps2.png 核定，原图确无下标 1）。
+3. **p217，1/4 圆弧孔板最大雷诺数**：印“$Re_{D,\max} = 5 \times 10^5$（β—0.1）”，横线含义不明，疑为“β=0.1 时”之意（最大雷诺数随 β 而变）。正文照原书保留（已用放大裁图 /tmp/p217_re.png 核定，原图确为横线）。
+4. **p218，图 10-8（a）孔板厚度**：印“$2.5 \leqslant s \leqslant 0.01D$”。按此式当 D=150mm 时上限 0.01D=1.5mm < 下限 2.5mm，上下限矛盾，疑为印误（上限或为 0.1D）。正文照原图保留（已用放大裁图 /tmp/p218_a_bot2.png 核定，原图确印 2.5 与 0.01D）。
+5. **p212，$\dfrac{\Delta p_{m,\max}}{p}$ 写法**：验算式印“$\dfrac{\Delta p_{m,\max}}{p} = \dfrac{210 \times 10^3}{13 \times 10^6}$”，下标“m,max”写法与前文 $\Delta p_{\max}$ 不一致，疑为排版问题；数值无误，正文照原书保留。
+
+## QA 裁定（第 12 块，PDF 221–240 页，共 42 条，全部解决）
+
+- 第 223 页｜OCR 原文：`sat H=/\a==ne`｜裁定：式（11-1）$H = \frac{\rho_\mathrm{a}-\rho_\mathrm{s}}{\rho_\mathrm{w}-\rho_\mathrm{s}}H'$ 的 OCR 误读。已按原图重建。依据：p223.png。
+- 第 224 页｜OCR 原文：`go)PLZ`｜裁定：图11-3 图内电接点高度标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理（图题 + 括号内文字描述）。依据：p224.png。
+- 第 225 页｜OCR 原文：`OZ Doken_L.ag DAM RA CEE A LOE A`｜裁定：图11-4 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p225.png。
+- 第 226 页｜OCR 原文：`i SURE SMR kK 8 6S OQ EP`｜裁定：图11-7 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p226.png。
+- 第 226 页｜OCR 原文：`Apo=Leig—Hoeg—(L—Hose多了1 7 BEEBE a`｜裁定：式（11-2）$\Delta p_0 = L\rho_1 g - H_0\rho_2 g - (L-H_0)\rho_\mathrm{s} g$ 的 OCR 误读。已按原图重建。依据：p226.png。
+- 第 227 页｜OCR 原文：`=COPS.2 Pease rence cae`｜裁定：图11-8 图内坐标与曲线标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p227.png。
+- 第 227 页｜OCR 原文：`=((L—Dp,+bale—CHop,;`｜裁定：式（11-5）第二行 $[(L-l)\rho_\mathrm{w} + l\rho_\mathrm{a}]g - [H_0\rho_\mathrm{w} + (L-H_0)\rho_\mathrm{s}]g$ 的 OCR 误读。已按原图重建。依据：p227.png。
+- 第 227 页｜OCR 原文：`=L(p,—pg—lp,—pg#`｜裁定：式（11-5）第三行 $L(\rho_\mathrm{w}-\rho_\mathrm{s})g - l(\rho_\mathrm{w}-\rho_\mathrm{a})g - H_0(\rho_\mathrm{w}-\rho_\mathrm{s})g$ 的 OCR 误读。已按原图重建。依据：p227.png。
+- 第 228 页｜OCR 原文：`Abu=(L—Dre+oat—Hopes—(L—Hoe(11-8)`｜裁定：式（11-8）$\Delta p_{0\mathrm{e}} = (L-l)\rho_{\mathrm{we}}g + l\rho_\mathrm{a}g - H_0\rho_{\mathrm{we}}g - (L-H_0)\rho_{\mathrm{se}}g$ 的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`CL—Deve 8—Howe—CL—Ho peg=CL—L005 8—Hopwsg—(L—Ho psg`｜裁定：式（11-9）$(L-l)\rho_{\mathrm{we}}g - H_0\rho_{\mathrm{we}}g - (L-H_0)\rho_{\mathrm{se}}g = (L-l)\rho_{\mathrm{w}5}g - H_0\rho_{\mathrm{w}5}g - (L-H_0)\rho_{\mathrm{s}5}g$ 的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`Ap=(L—D pws+hag—Lose(11-10)`｜裁定：式（11-10）$\Delta p_{\max} = (L-l)\rho_{\mathrm{w}5}g + l\rho_\mathrm{a}g - L\rho_{\mathrm{s}5}g$ 的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`L=Sy FO(11-117`｜裁定：式（11-11）$L = \frac{\Delta p_{\max} + H_0\left(1-\frac{\Delta\rho_\mathrm{s}}{\Delta\rho_\mathrm{w}}\right)(\rho_\mathrm{a}-\rho_{\mathrm{w}5})g}{\left(\frac{\Delta\rho_\mathrm{s}}{\Delta\rho_\mathrm{w}}-1\right)(\rho_{\mathrm{w}5}-\rho_\mathrm{a})g + (\rho_{\mathrm{w}5}-\rho_{\mathrm{s}5})g}$ 的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`EPIRA,Aps=pse—035 3 Apv一ore一ou。`｜裁定：式（11-11）（11-12）后的说明行“上两式中，$\Delta\rho_\mathrm{s} = \rho_{\mathrm{se}}-\rho_{\mathrm{s}5}$；$\Delta\rho_\mathrm{w} = \rho_{\mathrm{we}}-\rho_{\mathrm{w}5}$。”的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`Ap=Abs—AH(ou—pf=Le—pe—ow—pad&—Hp—pe`｜裁定：式（11-13）前的未编号式 $\Delta p = \Delta p_0 - \Delta H(\rho_\mathrm{w}-\rho_\mathrm{s})g = L(\rho_\mathrm{w}-\rho_\mathrm{s})g - l(\rho_\mathrm{w}-\rho_\mathrm{a})g - H(\rho_\mathrm{w}-\rho_\mathrm{s})g$ 的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`1—Mena pede+Loy=pag—Ap(1-13)`｜裁定：式（11-13）$H = \frac{l(\rho_\mathrm{a}-\rho_\mathrm{w})g + L(\rho_\mathrm{w}-\rho_\mathrm{s})g - \Delta p}{(\rho_\mathrm{w}-\rho_\mathrm{s})g}$ 的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`KA pep.Pe LAPD F AK 5 REE`｜裁定：式（11-13）式中说明（$\rho_\mathrm{w}-\rho_\mathrm{s}$、$\rho_\mathrm{a}-\rho_\mathrm{w}$、$L$、$l$ 定义）碎片的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 228 页｜OCR 原文：`(pw—pg=Ki—Kip`｜裁定：线性关系 $(\rho_\mathrm{w}-\rho_\mathrm{s})g = K_1 - K_2 p$（及 $(\rho_\mathrm{a}-\rho_\mathrm{w})g = K_3 - K_4 p$）的 OCR 误读。已按原图重建。依据：p228.png。
+- 第 229 页｜OCR 原文：`五一开关2=“Ki—Kip C1-14)`｜裁定：式（11-14）$H = \frac{l(K_3-K_4 p) + L(K_1-K_2 p) - \Delta p}{K_1-K_2 p} = \frac{K_5-K_6 p-\Delta p}{K_1-K_2 p}$ 的 OCR 误读。已按原图重建。依据：p229.png。
+- 第 229 页｜OCR 原文：`a p`｜裁定：图11-10/图11-11 图内标注碎片（$p$、$\Delta p$、$p_+$ 等）的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p229.png。
+- 第 229 页｜OCR 原文：`=77 tf`｜裁定：图11-10/图11-11 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p229.png。
+- 第 229 页｜OCR 原文：`Ap=pi—p-=Low~[CH+AD vg+(L—Hy—AMD pg|`｜裁定：双差压 $\Delta p$ 式第一行 $\Delta p = p_+ - p_- = L\rho_\mathrm{w} - [(H_0+\Delta H)\rho_\mathrm{w}g + (L-H_0-\Delta H)\rho_\mathrm{s}g]$ 的 OCR 误读。已按原图重建（原书第一行 $L\rho_\mathrm{w}$ 漏印 $g$，见印误保留清单第 1 条）。依据：p229.png。
+- 第 229 页｜OCR 原文：`=(L—Hy—AA)(pw—eB`｜裁定：双差压 $\Delta p$ 式第二行 $= (L-H_0-\Delta H)(\rho_\mathrm{w}-\rho_\mathrm{s})g$ 的 OCR 误读。已按原图重建。依据：p229.png。
+- 第 229 页｜OCR 原文：`Ap'一办一办=Lipsg—Lipsg=Li(oe—ps8`｜裁定：$\Delta p' = p_+ - p'_+ = L_1\rho_\mathrm{w}g - L_1\rho_\mathrm{s}g = L_1(\rho_\mathrm{w}-\rho_\mathrm{s})g$ 的 OCR 误读。已按原图重建。依据：p229.png。
+- 第 230 页｜OCR 原文：`ST We PUL IE Hr EAL BOP GEE ST`｜裁定：图11-12 图内标注碎片（凝汽器、温度/压力/差压变送器等）的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p230.png。
+- 第 230 页｜OCR 原文：`Tay ST AA A AAAS.Loe`｜裁定：图11-12 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p230.png。
+- 第 230 页｜OCR 原文：`Eg Doe ae pee woe fn XS`｜裁定：图11-12 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p230.png。
+- 第 230 页｜OCR 原文：`HES BETA LAH if ERE Tt Ii`｜裁定：图11-12 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p230.png。
+- 第 230 页｜OCR 原文：`Ap=pi p-=(L-—mMag+mows—Howg—(L—Dosg(11-16)`｜裁定：式（11-16）$\Delta p = p_+ - p_- = (L-m)\rho_\mathrm{a}g + m\rho_{\mathrm{av}}g - H\rho_\mathrm{w}g - (L-H)\rho_\mathrm{s}g$ 的 OCR 误读。已按原图重建。依据：p230.png。
+- 第 230 页｜OCR 原文：`SO og FALE`｜裁定：图11-12 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p230.png。
+- 第 231 页｜OCR 原文：`名IGG Co RF]C=FE`｜裁定：图11-13 图内标注碎片（时钟、LED 显示接口、D/A 等）的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p231.png。
+- 第 231 页｜OCR 原文：`NEXT`｜裁定：非误读。图11-14 流程图内即印 NEXT（循环回 NEXT）。图内文字不转录，图按无裁图处理（描述中已说明循环回 NEXT）。依据：p231.png。
+- 第 231 页｜OCR 原文：`BU Re`｜裁定：图11-14 流程图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p231.png。
+- 第 232 页｜OCR 原文：`dd i`｜裁定：图11-15 图内标注碎片（标尺刻度、引线号）的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p232.png。
+- 第 232 页｜OCR 原文：`ty 2a`｜裁定：图11-15 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p232.png。
+- 第 234 页｜OCR 原文：`a=[ke(11-18)`｜裁定：式（11-18）$a = \sqrt{\frac{\kappa RT}{M}}$ 的 OCR 误读。已按原图重建。依据：p234.png。
+- 第 234 页｜OCR 原文：`Ho SBR`｜裁定：式（11-18）式中说明（$\kappa$、$R$、$T$、$M$ 定义）碎片的 OCR 误读。已按原图重建。依据：p234.png。
+- 第 234 页｜OCR 原文：`a=2 Ate`｜裁定：无编号式 $a = 2\frac{H_0}{\Delta t_0}$ 的 OCR 误读。已按原图重建。依据：p234.png。
+- 第 234 页｜OCR 原文：`Il=Ihe“`｜裁定：无编号式 $I = I_0\mathrm{e}^{-\mu H}$ 的 OCR 误读。已按原图重建。依据：p234.png。
+- 第 236 页｜OCR 原文：`POS SHe“r=”Pee eae可`｜裁定：图12-1 图内标注碎片（颗粒物 CEMS、数据采集与处理系统等）的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p236.png。
+- 第 236 页｜OCR 原文：`a I`｜裁定：图12-1 图内标注碎片的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p236.png。
+- 第 238 页｜OCR 原文：`SATU.BeOS LOR Ce AE HH TT`｜裁定：图12-3 图内标注碎片（通大气、气体、去发送器、进水等）的 OCR 误读。图内文字不转录，图按无裁图处理。依据：p238.png。
+- 第 239 页｜OCR 原文：`sh R-—SK HR.R=8.315]Xmol«K);`｜裁定：式（12-1）式中 $R$ 定义（$R$——气体常数，$R = 8.315\,\mathrm{J/(mol\cdot K)}$）的 OCR 误读。已按原图重建。依据：p239.png。
+
+## 印误保留清单（第 12 块，PDF 221–240 页）
+
+本块发现确切印误 3 条、存疑点 5 项，正文一律照原书印，正确值仅列于此清单：
+
+确切印误（3 条）：
+
+- 第 229 页，双差压 $\Delta p$ 式第一行 $L\rho_\mathrm{w}$ 漏印 $g$，应为 $L\rho_\mathrm{w}g$。证：由第二行 $(L-H_0-\Delta H)(\rho_\mathrm{w}-\rho_\mathrm{s})g$ 的展开及量纲可证，$L\rho_\mathrm{w}g - (H_0+\Delta H)\rho_\mathrm{w}g - (L-H_0-\Delta H)\rho_\mathrm{s}g = (L-H_0-\Delta H)(\rho_\mathrm{w}-\rho_\mathrm{s})g$。正文照原书印 $L\rho_\mathrm{w}$。
+- 第 234 页，“根据此速度以及前一探头测得的 $\Delta t_0$”应为 $\Delta t$。证：前一探头测得的是 $\Delta t$，$\Delta t_0$ 是另一探头对固定距离 $H_0$ 测得的；式（11-19）$H = \frac{H_0}{\Delta t_0}\Delta t$ 亦证。正文照原书印 $\Delta t_0$。
+- 第 235 页，透射式“可根据射线衰减后的辐射弧度测量物位”应为“辐射强度”。证：测量依据是透射后的辐射强度 $I$，见式（11-20）（11-21）；“弧度”无物理意义。正文照原书印“辐射弧度”。
+
+存疑点（5 项，照原书保留，列此备查）：
+
+- 第 225 页，图11-5 说明文字称限流电阻为 $R$，而图中标为 $R_1=100\Omega$（$R_2=100\mathrm{k}\Omega$ 为并联分流电阻，文字与图一致）。文字与图注不一致，存疑，未改。
+- 第 227 页，“泄水管与下降管相接处高度应保证平衡容器内无水而下降管又不抽空”——“平衡容器内无水”与上下文（平衡容器内始终有水）不易贯通，疑为“有水”之误或所指为泄水管上段。存疑，未改。
+- 第 232 页，“由此可见。它的准确度远大于同类情况下云母水位计的准确度。”——“由此可见”后原书印句号（非常见的逗号用法），照原书保留。存疑，未改。
+- 第 235 页，微波开关透波窗材料印“融熔玄武岩”，疑为“熔融玄武岩”之误。存疑，未改。
+- 第 229 页，图11-10 中 $f_1(x)$ 至 Σ 的箭头标注为 $K_5'-K_6p$（$K_5$ 右上角带一撇，放大裁图 /tmp/chk_p229_k5b.png 已核实；下方 Σ 至 ÷ 的箭头标注为 $K_5-K_6p-\Delta p$，无撇），按式（11-14）$f_1(x)$ 应输出 $K_5-K_6p$，疑为印误。存疑，未改。
+
+## QA 裁定（第 13 块，PDF 241–260 页，共 42 条，全部解决）
+
+本块 QA 全部属于“公式不确定”节，均为 tesseract 把插图图注、电路元件值、公式符号读成字母乱码所致。逐条裁定如下（页码为 PDF 页）：
+
+- p241（4 条）：`SS RSS`、`SSS SSS`、`SUH suet ST ES`、`meee ie`——均为图 12-6（直插定温抽气式氧化锆氧量计）图内标注的 OCR 乱码（烟道、过滤器、定温电炉、铂铑—铂热电偶、铂电极、氧化锆管、温控、温度记录、毫伏变送器、氧量计、节流阀、电磁泵、电源 220V）。正文已按原图重建，图注写入图 12-6 描述；图本身无裁图，记入待补裁图。解决。
+- p243（1 条）：`rie an`——图 12-9 图注/图内标注的 OCR 乱码。正文与图注已按原图重建（1—红外光源；2—电动机；3—切光器；4—光源；5—光敏二极管；6—放大器；7—样品室；8—红外检出器；9—信号放大器；10—分离器；11～13—显示器）。解决。
+- p244（1 条）：`Fe ENS FS ae ATR EAR Be 4 4 4 7`——图 12-11（斩波轮示意）附近图注的 OCR 乱码；正文“滤光片 2 对应的中心波长为 2.6μm、滤光片 3 的 3.9μm”已按原图重建，图注写入图 12-11 描述。解决。
+- p245（1 条）：`R=BINT:2X pee SR=Hie aie—a)(2-4)`——分辨率公式（12-4）的 OCR 乱码。已按原图重建：$R=\dfrac{2\times\text{保留时间差}}{\text{峰宽之和}}=\dfrac{2(t_{R2}-t_{R1})}{AB+CD}$（12-4）。解决。
+- p246（1 条）：`Pew.SENSE`——图 12-15（气动进样阀）图内标注的 OCR 乱码；图注已按原图写入图 12-15 描述（1—固定块；2—定量管；3—滑动块；4—活塞）。解决。
+- p248（2 条）：`加=U 2 Beat i`、`UU U OD sire=|`——图 12-17/图 12-18 电路图标注的 OCR 乱码；两图图注已按原图写入描述（图 12-17：1—点火丝；2—喷气口；3—收集电极；4—极化电极）。解决。
+- p249（2 条）：`nee 2 Bee AAR eR OE)`、`SEN RPO RS ATEN SS SOA ROR LE`——图 13-1（电涡流效应示意）图内标注与正文行间公式的 OCR 乱码；正文已按原图重建，图注写入图 13-1 描述；另本页章首横幅裁图 p249_img_1.png 已按试点约定置于页首。解决。
+- p250（3 条）：`wo MP Tow`——式（13-2）附近的 OCR 乱码；`Z=Rit eta pike tel Le pe Fr|(13-4)`——等效阻抗式（13-4）的 OCR 乱码，已按原图重建；`式中Qo EARLE FR HE IE,Qo=`——品质因数说明“式中 $Q_{0}$——无涡流影响下线圈的品质因数，$Q_{0}=\dfrac{\omega L_{1}}{R_{1}}$；$Z_{2}$——金属导体中产生电涡流部分的阻抗，$Z_{2}^{2}=R_{2}^{2}+\omega^{2}L_{2}^{2}$”的 OCR 乱码，已按原图重建。解决。
+- p252（6 条）：`中入pi=ood7uF`、`Ska abn cael`、`[ie=`、`O.1p1F O.1pF O`——图 13-4 电路元件值（0.047μF、0.1μF、150pF 等）与走线的 OCR 乱码；元件值已写入图 13-4 描述。`(1)A=AURA.ER tae EB]op----------`、`WAAL.RARER A.LE`——“（1）电容三点式振荡器把 Q 值变化转换成高频载波信号的幅值变化”与“（2）检波器由检波二极管 D₂ 和 Π 形滤波器组成”两段正文的 OCR 乱码，已按原图重建。解决。
+- p253（5 条）：`PARE RE`、`lf]rab`、`|=INN`、`eT[EE`、`at ean em Eoin om)`——图 13-6/图 13-7 图内标注（轴向位置探头、径向振动安装、安装面、侧面间隙/中心孔、0.20in（5mm）、0.60in（15.2mm）、0.05in（1.2mm）、0.30in（7.6mm））与正文行间文字的 OCR 乱码，已按原图重建。解决。
+- p254（1 条）：`tos on`——图 13-9 图内标注的 OCR 乱码；图注已按原图写入图 13-9 描述。解决。
+- p255（3 条）：`ob TOE`、`f COMO Pte]aston`、`en eG ANVA`——图 13-10（屏蔽线接地方式示意）图内标注（探头、绝缘接头、前置放大器 OUT/COM/VCC、监控表端子板、电源/公共端/输入、屏蔽线在该端不接地/在该端接地）的 OCR 乱码，已按原图重建。解决。
+- p256（3 条）：`ome=f$[(2)+(£2)++(£4)]=[Estat+Stab e+Shad)`、`=JF(ait OF 4-4 0%)`——频谱法速度有效值三行等式（无编号）的 OCR 乱码，已按原图重建为 $v_{\mathrm{rms}}=\sqrt{\frac{1}{2}\left[\left(\frac{\hat{a}_{1}}{\omega_{1}}\right)^{2}+\cdots\right]}=\sqrt{\frac{1}{2}\left(\hat{s}_{1}^{2}\omega_{1}^{2}+\cdots\right)}=\sqrt{\frac{1}{2}\left(\hat{v}_{1}^{2}+\cdots\right)}$；`um=[Rees+Rin)(13-10)`——式（13-10）$v_{\mathrm{rms}}=\sqrt{\frac{1}{2}\left(R_{\max}^{2}+R_{\min}^{2}\right)}$ 的 OCR 乱码，已按原图重建。解决。
+- p257（3 条）：`2=_=H AA RS(ETEK,TRALEE`、`ie a STRESSORS HE REE AY TELE`、`tak=27]aa.fe)3 wi`——图 13-11（磁电式传感器结构示意）图内标注（1、5—限位器；2—阻尼筒；3—附加阻尼线圈；4—测量线圈；6—弹簧片；7—外壳；8—校正线圈；9—永久磁铁；10—弹簧片）的 OCR 乱码，已按原图重建。解决。
+- p258（3 条）：`E=—W mH`——$E=-W\dfrac{\mathrm{d}\Phi}{\mathrm{d}t}$ 的 OCR 乱码，已按原图重建；`v=ds_A$sinwt)=w$F coswt`——$v=\dfrac{\mathrm{d}s}{\mathrm{d}t}=\omega\hat{s}\cos\omega t$ 的 OCR 乱码，已按原图重建；`Ene,dt=WBIS(13-13)`——式（13-13）$\int_{0}^{t}E_{\max}\mathrm{d}t=WBl\hat{s}$ 的 OCR 乱码，已按原图重建。解决。
+- p259（1 条）：`—m©Re=CA(X,—Xs)+KG—Xo)(13-19)`——式（13-19）$-m\dfrac{\mathrm{d}^{2}X_{m}}{\mathrm{d}t^{2}}=C\dfrac{\mathrm{d}}{\mathrm{d}t}(X_{m}-X_{0})+K(X_{m}-X_{0})$ 的 OCR 乱码，已按原图重建。解决。
+- p260（2 条）：`RG=0.7,ao=15,WAPERBIAHA T一1/50s，经计算得`——“取 $\xi_{0}=0.7$，$\omega_{0}=15$，双线性变换周期 $T=1/50\mathrm{s}$，经计算得”的 OCR 乱码，已按原图重建；`HG)="11.586 22"+0.659 22?(13-25)`——式（13-25）$H(z)=\dfrac{-0.8114+1.6227z^{-1}-0.8114z^{-2}}{1-1.5862z^{-1}+0.6592z^{-2}}$ 的 OCR 乱码，已按原图重建；系数已手算验算（分母 $4+4\omega_{0}\xi_{0}T+\omega_{0}^{2}T^{2}=4.93$，$b_{0}=-4/4.93=-0.8114$、$b_{1}=8/4.93=1.6227$、$a_{1}=(2\omega_{0}^{2}T^{2}-8)/4.93=-1.5862$、$a_{2}=0.6592$，与书一致）。解决。
+
+另：本块正文重建时顺带纠正的骨架误读（不在 QA 42 条内）：p241“1~25 mm”→$1\sim25\ \mu\mathrm{m}$、“基一个”→“某一个”、“监别”→“鉴别”、“人射”→“入射”；p242“电雁微音”→“电容微音”、“磅锅汞”→“碲镉汞”；p244“$1\times10^{-*}$ 甚至于 $0.1\times10^{-2}$”→$1\times10^{-6}$ 甚至于 $0.1\times10^{-12}$；p245“硅否土”→“硅藻土”；p246“六甲基础酰胺 CHMPA”→“六甲基磷酰胺（HMPA）”、“载气氨”→“载气氦”；p247 转化反应式按原图重建为 $\mathrm{CO}+3\mathrm{H}_{2}\xrightarrow{\mathrm{Ni}(380^{\circ}\mathrm{C}\pm10^{\circ}\mathrm{C})}\mathrm{H}_{2}\mathrm{O}+\mathrm{CH}_{4}\uparrow$；p251 $f=1/(2\pi\sqrt{LC})$、$Z_{0}=L/(R'C)$（13-7）；p253“键相梢”→“键相槽”、“深度为 1,5mm”→“1.5mm”；p255“三世屏蔽电缆”→“三芯屏蔽电缆”、“聚四氛乙烯”→“聚四氟乙烯”、“监控表喘子板”→“监控表端子板”；p257 实例验算 $0.225\times(2.8/25)=0.025$ mm（25μm）与书一致。
+
+## 印误保留清单（第 13 块，PDF 241–260 页）
+
+1. 图 13-5 图题印“弦振曲线”，疑为“谐振曲线”之误（p252）。
+2. p247 转化炉镍触媒化学式印作 $\mathrm{NiNO}_{3}$（硝酸镍为触媒前驱体而非触媒本身）；正确写法本页无法确定，照原书保留。
+3. 阻尼比符号前后不一致：p259 定义为 $\xi$（$\xi=\dfrac{C}{2\sqrt{mK}}$），p260 系数式（$a_{1}$、$a_{2}$、$b_{0}$、$b_{1}$、$b_{2}$）与取值均写作 $\xi_{0}$；数值验算表明两者为同一量（$\xi_{0}=0.7$ 代入与书上系数一致），照原书各页保留。
+4. 图 13-14 相频纵轴印“腹冲，deg”，疑为“相移，deg”之误（p260）。
+5. p257 附加阻尼线圈作用第②条“垂直安装时，补偿传感器动圈的静态下垂（励磁时）”——括号内“励磁时”语义不明，疑为印误；正确写法本页无法确定，照原书保留。
+
+## QA 裁定（第 14 块，PDF 261–280 页，共 74 条，全部解决）
+
+本块共 74 项，全部已解决，0 待定。页码为 PDF 页码。
+
+### p262（1 项）
+
+- 原文：`HOF nH L|=` —— 裁定：删除。依据：式 (13-27) $n = 60f/z$ 所在行的 OCR 垃圾；公式已按 p262 顶部放大图重建，见正文。
+
+### p263（2 项）
+
+- 原文：`(=)BEN SSR FARRAR` —— 裁定：删除。依据：图13-19 图区垃圾；图已给图题 + 文字描述，见正文。
+- 原文：`LP)` —— 裁定：删除。依据：同上，图13-19 图区垃圾。
+
+### p264（6 项）
+
+- 原文：`K=Fx/LB` —— 裁定：重建为 $K = f_K/L_n^m$。依据：按 p264 原图核实，$f_K$ 为基准信号频率，$L_n$ 为变换器的容量，$m$ 为有效位数。
+- 原文：`AH fx Seni Ss` —— 裁定：删除。依据：“式中 $f_K$——基准信号频率”行的 OCR 垃圾；该行已按原图重建，见正文。
+- 原文：`fe)=KN()` —— 裁定：重建为 $f_C(t) = KN(t)$。依据：式 (13-30) 第二式，按原图核实。
+- 原文：`Na)=Fons(O*)GQ-e\"%)(3-32)` —— 裁定：重建为式 (13-32) $N(t) = \frac{K_0}{K} n_i(0^+) (1 - \mathrm{e}^{-t/T_s})$。依据：按原图核实；已验算 (13-30) 微分得 (13-31)，与 (13-32) 的解一致。
+- 原文：`Wis)=Oy Lbs 7 TET(13-33)` —— 裁定：重建为式 (13-33) $W_I(s) = \frac{N(s)}{n_i(s)} = \frac{K_0/K}{1 + T_s s} = \frac{B}{1 + T_s s}$。依据：按原图核实。
+- 原文：`At,B=K./K,Bit—TbH Wis),HB REN` —— 裁定：重建为“式中，$B = K_0/K$。”依据：按原图核实；其余为 OCR 垃圾，删除。
+
+### p265（1 项）
+
+- 原文：`即Wo)=—B(13-35)` —— 裁定：重建为式 (13-35) $W(s) = \frac{B}{1 + \frac{T_s s}{K_1}}$。依据：按 p265 顶部放大图核实；已验算 $W_I(s) \cdot W_{II}(s)$ 乘积一致。
+
+### p266（2 项）
+
+- 原文：`ant 7 Te` —— 裁定：删除。依据：图13-23 图区垃圾；图已给图题 + 文字描述，见正文。
+- 原文：`went TRS)aa` —— 裁定：删除。依据：同上，图13-23 图区垃圾。
+
+### p271（1 项）
+
+- 原文：`wol>[»[=|»[*[*[#|[»]@]™` —— 裁定：删除。依据：表Ⅰ-6、表Ⅰ-7 表题区垃圾；两表已完整重建，见正文。
+
+### p272（3 项）
+
+- 原文：`of TwoToTeTaTeTw TwoTa` —— 裁定：删除。依据：表Ⅰ-8 表题区垃圾；表已完整重建，见正文。
+- 原文：`melee[=[*[«[*[*[le]` —— 裁定：删除。依据：表Ⅰ-9 表题区垃圾；表已完整重建，见正文。
+- 原文：`mole[etel*lel=[e[*=[#[=` —— 裁定：删除。依据：表Ⅰ-10 表题区垃圾；表已完整重建，见正文。
+
+### p275（2 项）
+
+- 原文：`Pd ed ea edie eed ak` —— 裁定：删除。依据：表Ⅱ-1 表头区垃圾；全表已重建，见正文。
+- 原文：`YE 0.1 5.0 15.0 20.0 25.0 30.0 CO)` —— 裁定：重建为压力列头 0.1、5.0、10.0、15.0、20.0、25.0、30.0 MPa。依据：OCR 漏了 10.0 列并多出“CO)”；按原图核实，7 个压力列齐全。
+
+### p276（15 项）
+
+以下 15 项均为横排表Ⅱ-2 的数字区 OCR 垃圾（表是横排的，OCR 无法识别）。裁定：全部删除；表Ⅱ-2 已将原图旋转 90°（`im.rotate(-90, expand=True)`）后逐格重建，数值与标准水蒸气表一致，见正文。
+
+- 原文：`soso 4 4 vos 6 oS OF S04 8 8`
+- 原文：`se SSO 7.NS 4a aoe SS a`
+- 原文：`38 8=B&B gs S/s N@7 ee ee`
+- 原文：`=+2 8 mH®81g 8 8¢es 5s 8`
+- 原文：`人ao+a Cla=m+«©==@oOo一`
+- 原文：`KEloloa@of[e=nun WwW-OG©ne 2`
+- 原文：`=~/|B S§SIs«os 6 6S KY mh x ec 6 6S&`
+- 原文：`BlSsl|rt}eis==F x+ys+节+y+y+x¥`
+- 原文：`a a«s a@on=oOo x 8 oc©&`
+- 原文：`o/%72 2*CO DP==OM Ww~~O09 NHN HK中`
+- 原文：`a fF OD GD oo DOD DUD UMD a DPD DPD DBD DH`
+- 原文：`fee(2 7 8 7 8 7 S S A x cs a Sb Ss`
+- 原文：`BMS)s-A a a Bo oe a a a AS A NN`
+- 原文：`Bre`
+- 原文：`al@r]e7 Ss 8 2 8=S&S a SAN&a 2@&&`
+
+### p277（15 项）
+
+以下 15 项均为横排表Ⅱ-2（续）的数字区 OCR 垃圾。裁定：全部删除；表Ⅱ-2（续）已将原图旋转 90° 后逐格重建，数值与标准水蒸气表一致，见正文。
+
+- 原文：`==]+2 2 q a©=o&©`
+- 原文：`>io oO+2=8 Oo=©qe— -`
+- 原文：`Elo ry rad tied=i a N a Ny Cel oo oe)i)+`
+- 原文：`&a 9 00 a Sr加Q ry Q fre)°=~`
+- 原文：`its)Lol Y cp Oo©Oo n wo,CN a so n i=}`
+- 原文：`i nN Land wD oO ss a《0 Se Nn=)中tt`
+- 原文：`a oo&wo w st i)N bond i=)Q oo o Sy`
+- 原文：`N Nn a vet inl=i=}CD oO o i=]i=}+co`
+- 原文：`Ss&S 8 BS Ss=“&8&&BBS%28`
+- 原文：`i=][J Q Co o Q i=4 Oo oS[=己=][<3 oS`
+- 原文：`So=is o is}isi Oo Co is}is Co=i=)i=`
+- 原文：`S Q i=4 i=]oe i=]Q i=o So i}c=人加Q`
+- 原文：`o Oo o oO心o i=is)Co o So=Cc i=)`
+- 原文：`Pred`
+- 原文：`=7 ee eS 7 2 2 Ss os as&s`
+
+### p278（14 项）
+
+以下 14 项均为横排表Ⅱ-2（续）的数字区 OCR 垃圾。裁定：全部删除；表Ⅱ-2（续）已将原图旋转 90° 后逐格重建，数值与标准水蒸气表一致，见正文。
+
+- 原文：`a DO 6[CR CE`
+- 原文：`a oO oe ee`
+- 原文：`CE>=mo mp Fs中&`
+- 原文：`rT)CC SS Se`
+- 原文：`B+Oo So&©©o ow Ss o@A 0 c=oo~`
+- 原文：`x§—>3=3 j++>`
+- 原文：`=A PD OC CGC oo on fF NOOSE UMM Co Of@DH CO`
+- 原文：`后a oe Se aS a=8`
+- 原文：`no oOo se CB NN mo 7m©OS=nN—s*DB©BD`
+- 原文：`=z a©A NAN oo ae HOO ce 6s¥SCS Ss`
+- 原文：`Nn 9M CD CO rt[CR ES Nm HM lO`
+- 原文：`co 00S a gs eae`
+- 原文：`in oclUCmUmUNUUCUCNCLUWNN`
+- 原文：`wo a NN=Oo fF`
+
+### p279（7 项）
+
+以下 7 项均为横排表Ⅱ-2（续）的数字区 OCR 垃圾。裁定：全部删除；表Ⅱ-2（续）已将原图旋转 90° 后逐格重建，数值与标准水蒸气表一致，见正文。
+
+- 原文：`中oD&O©只=mem Oo DOD OUD~o©Db WwW`
+- 原文：`SS MSN 7M OF Se st mp 6 6`
+- 原文：`Q~29 8S FH oO Oo H=©o MP WwW 5`
+- 原文：`fe NN NH MM OO SH ey oF Fm 8 lO>=CO`
+- 原文：`eo a+o ve=©eo-e 0`
+- 原文：`Si/e=+B&B&aA 4 B@HK.::.|站`
+- 原文：`a=FS F 8 So FE 8i[s&8 8 S e/&`
+
+### p280（5 项）
+
+- 原文：`D=Dzo[1十Mptt一25)];d一dzo[1十Mu人一25)]` —— 裁定：重建为 $D = D_{20}[1+\lambda_D(t-25)]$；$d = d_{20}[1+\lambda_d(t-25)]$。依据：表Ⅱ-3 注，按 p280 放大图核实。
+- 原文：`D=Dzo[1十Mp(一20)]id=dol 1+au(t—20)]` —— 裁定：重建为 $D = D_{20}[1+\lambda_D(t-20)]$；$d = d_{20}[1+\lambda_d(t-20)]$。依据：同上。
+- 原文：`EEC LAT wo)` —— 裁定：删除。依据：表Ⅱ-3 表区垃圾；三表已完整重建，见正文。
+- 原文：`a a` —— 裁定：删除。依据：表Ⅱ-4/Ⅱ-5 表区垃圾。
+- 原文：`Lows` —— 裁定：删除。依据：同上，表区垃圾。
+
+---
+
+## 印误保留清单（第 14 块，PDF 261–280 页）
+
+正文一律照原书印，正确值仅列于本清单。
+
+1. p268 化学纯铁熔点印 **1528**（铁应为 1538℃）——放大核实确为 1528，疑为印误。
+2. p268 铂铱合金（90%Pt+10%Ir）熔点印 **2454**（2454 是铱单质熔点，合金熔点应约 1780℃）——存疑。
+3. p270 K 型分度表 1350℃ 印 **53.138**（应为 54.138）——放大核实确为 53.138，破坏单调性，确为印误。
+4. p267 镍铝热电势 −1.02～1.38、钴 −1.68～1.76——范围跨 − 到 +，是原书所印（非 OCR 错），照原书保留，备查。
+5. p267 表Ⅰ-1 中 90.5%Ni+9.5%Cr 一行材料名栏原书为空白（镍铬合金续行）——草稿留空并加注，非印误。
+6. p273 注中印 **TPTS—68**（应为 IPTS—68）——放大核实原书确印 TPTS，印误，照原书保留。
+7. p274 氧化铜发射率印 **0.66～0.54**（区间倒置，应为 0.54～0.66）——照原书保留，存疑。
+8. p275 表Ⅱ-1 100℃/10.0MPa 印 **234.9**（应为 284.9）——放大核实确为 234.9，邻值 283.6、286.2，确为印误。
+9. p279 表末注临界参数印 $p = 22.115\,\mathrm{MPa}$、$t = 374.12\,^{\circ}\mathrm{C}$、$\rho = 317.763\,\mathrm{kg/m^3}$——与现行标准值（22.064MPa、373.95℃、约 322kg/m³）略有出入，照原书保留，备查。
+10. p280 表Ⅱ-3 注印“采用**该列**数据时”“采用其余**各列**数据时”——①②标记在材料行上，疑为“行”之误，照原书保留。
+
+---
+
+## QA 裁定（第 15 块，PDF 281–293 页，共 11 条，全部解决）
+
+本块 11 条 QA 全部解决，0 条待定。
+
+| 页 | QA 原文 | 裁定 | 依据 |
+|---|---|---|---|
+| p281 | FABLE B | 非数据值，系表Ⅱ-6 斜线表头处的 OCR 垃圾：左下 $C$、右上 $Re_D$ 被误读为 "FABLE B"。正文按原图写作斜线表头注。 | p281 斜线表头放大图（$C$ / $Re_D$ 清晰可辨） |
+| p282 | =1.20 | 确认：κ=1.20。OCR 将 κ 误读为 "="。 | p282 表Ⅱ-7 第一组 κ 标头原图 |
+| p282 | «=1.30 | 确认：κ=1.30。OCR 将 κ 误读为 "«"。 | p282 表Ⅱ-7 第二组 κ 标头原图 |
+| p282 | K=1.40 | 确认：κ=1.40。OCR 将 κ 误读为 "K"。 | p282 表Ⅱ-7 第三组 κ 标头原图 |
+| p282 | n=l.66 | 确认：κ=1.66。OCR 将 κ 误读为 "n"，1 误读为 "l"。 | p282 表Ⅱ-7 第四组 κ 标头原图 |
+| p284 | «=1.20 | 确认：κ=1.20。OCR 将 κ 误读为 "«"。 | p284 表Ⅱ-9 第一组 κ 标头原图 |
+| p284 | «=1.66 | 确认：κ=1.66。OCR 将 κ 误读为 "«"。 | p284 表Ⅱ-9 第四组 κ 标头原图 |
+| p285 | Rep=20 003g=80 Hy,—3%° | 确认：表Ⅱ-11“孔板上游端面不光洁”行，误差为“表面粗糙度越大，误差越正。对水：$Re_D=20000$ 及 $\frac{d}{K_s}=80$ 时，−3%③；$Re_D=20000$ 及 $\frac{d}{K_s}=620$ 时，−2%”。OCR 将 $Re_D$、$d/K_s$ 读成乱码。 | p285 表Ⅱ-11 该行原图 |
+| p286 | (对其他取东法\|0.7\|4 D=75mmit,+4% | 确认：表Ⅱ-11“下游侧管段绝对粗糙度 $K_s$ 为 6mm”行，节流件名称为“角接取压孔板（对其他取压法误差可能略小）”，β=0.7、D=75mm 时误差 +4%。 | p286 表Ⅱ-11 该行原图 |
+| p287 | CEB-64B wisest | 确认：型号 CEB-64B 存在（膜盒式压差计，配差动仪，压差 100×9.81、160×9.81、250×9.81、400×9.81，误差 ±1.5，被测介质压力 160×9.81×10⁴）；"wisest" 为 OCR 垃圾。 | p287 表Ⅱ-13 CEB-64B 行原图 |
+| p292 | LAH pe as,=2汪军 | 确认：封底书目“工程燃烧学 汪军”。OCR 将“工程燃烧学”读成乱码 "LAH pe as,=2"。 | p292 封底书目原图 |
+
+## 印误保留清单（第 15 块，PDF 281–293 页）
+
+正文一律照原书印法保留，以下为核对出的印误（正确值仅列于此，不改正文）：
+
+1. p281 表Ⅱ-6，β=0.10，$Re_D=7\times10^4$：印 0.5979。行内 0.5972→0.5979→0.5969、列内 0.5979→0.5973 均破单调；应约为 0.5969。
+2. p281 表Ⅱ-6，β=0.32，$Re_D=1\times10^4$：印 0.6053。列内 0.6054→0.6053→0.6073 破单调；应约为 0.6063。
+3. p281 表Ⅱ-6，β=0.50，$Re_D=1\times10^5$：印 0.6059。列内 0.6061→0.6059→0.6073 破单调；应约为 0.6069。
+4. p283 表Ⅱ-8，β=0.30，$Re_D=3\times10^5$：印 9978。行内 9865→9978→9882、列内 9978 对下行 9873 均异常；应约为 9878。
+5. p284 表Ⅱ-9，κ=1.66，β=0.41，$p_2/p_1=0.96$：印 0.9517。列内 0.9664→0.9517 跌 0.0147（正常约 0.004），行内 0.9827→0.9517 过陡；应约为 0.9657。
+6. p289 参考文献 [13]：年份印作 "008"（"2008" 的 "2" 未印出）；应为 2008。
 
