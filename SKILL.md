@@ -11,9 +11,9 @@
 
 | 书 | 仓库里的文件 | 行数 | 大小 | 图 | 页数 | .md 直接下载 | 完整包 .zip 直接下载 |
 |---|---|---|---|---|---|---|---|
-| 热工测量及仪表 第 3 版（朱小良、方可人，中国电力出版社） | `热工测量及仪表-第3版.md` | 12,166 | 897,925 字节 | 301 | 293 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd-full.zip`（72,170,780 字节） |
-| 流体力学 第三版 上册（丁祖荣） | `fluid-upper/流体力学第三版上册-丁祖荣.md` | 8,096 | 528,446 字节 | 130 | 266 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper-full-with-pages.zip`（245,726,894 字节） |
-| 流体力学 第三版 下册（丁祖荣） | `fluid-lower/流体力学第三版下册-丁祖荣.md` | 11,917 | 622,733 字节 | 230 | 299 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower-full-with-pages.zip`（255,432,233 字节） |
+| 热工测量及仪表 第 3 版（朱小良、方可人，中国电力出版社） | `热工测量及仪表-第3版.md` | 12,166 | 898,279 字节 | 301 | 293 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd-full.zip`（67,466,831 字节） |
+| 流体力学 第三版 上册（丁祖荣） | `fluid-upper/流体力学第三版上册-丁祖荣.md` | 8,143 | 534,462 字节 | 177 | 266 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper-full-with-pages.zip`（235,210,734 字节） |
+| 流体力学 第三版 下册（丁祖荣） | `fluid-lower/流体力学第三版下册-丁祖荣.md` | 11,924 | 623,598 字节 | 230 | 299 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower-full-with-pages.zip`（253,620,818 字节） |
 
 完整包 `.zip` 里有：`.md` + 全部裁图（`images/`）+ 全部整页原图（`pages/`）。只看文字，下 `.md` 就够。想要图，下完整包，或者按下面“拿图”的办法单张下。
 
@@ -192,9 +192,9 @@
 
 | 书 | 骨架 | 行数 / 字节 | 图 | 标记 | QA | 提交 | Release |
 |---|---|---|---|---|---|---|---|
-| 流体上册 | `fluid-upper/流体力学第三版上册-丁祖荣.md` | 8,096 / 528,446 | 130 | 266 | 0 条未解决 | 1fe4310 | v1.2 |
-| 流体下册 | `fluid-lower/流体力学第三版下册-丁祖荣.md` | 11,917 / 622,733 | 230 | 299 | 78 条（全为印误/核对记录） | b217d62 | v1.2 |
-| 热工测量 | `热工测量及仪表-第3版.md`（仓库根目录） | 12,166 / 897,925 | 301 | 293 | 553 条全解，未解决 0 条 | 11879dd | v1.0 |
+| 流体上册 | `fluid-upper/流体力学第三版上册-丁祖荣.md` | 8,143 / 534,462 | 177 | 266 | 0 条未解决 | 0ef8395 | v1.2 |
+| 流体下册 | `fluid-lower/流体力学第三版下册-丁祖荣.md` | 11,924 / 623,598 | 230 | 299 | 84 条（全为印误/核对记录） | 0ef8395 | v1.2 |
+| 热工测量 | `热工测量及仪表-第3版.md`（仓库根目录） | 12,166 / 898,279 | 301 | 293 | 553 条全解 + 6 条增补核验，未解决 0 条 | 0ef8395 | v1.0 |
 
 - 上册两处旧结论已被原图推翻：p80 例 B2.4.1，书印的是 `$tyt$`（即 `$t^2y$`），书是对的；p158 BP3.8.2，积分号里是 `$p$`（压强），书是对的。不要信转述，只信原图。
 - 下册第 9 块（PDF 161–180）已重核：134 条 QA 删得全对，0 条恢复；p123“管长为”不缺；(C4.5.17) 系数是 0.037。

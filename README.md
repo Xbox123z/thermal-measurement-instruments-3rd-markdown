@@ -8,9 +8,9 @@
 
 | 书 | 仓库里的文件 | 行数 | 大小 | 图 | 页数 | .md 直接下载 | 完整包 .zip 直接下载 |
 |---|---|---|---|---|---|---|---|
-| 热工测量及仪表 第 3 版（朱小良、方可人，中国电力出版社） | `热工测量及仪表-第3版.md` | 12,166 | 897,925 字节 | 301 | 293 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd-full.zip`（72,170,780 字节） |
-| 流体力学 第三版 上册（丁祖荣） | `fluid-upper/流体力学第三版上册-丁祖荣.md` | 8,096 | 528,446 字节 | 130 | 266 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper-full-with-pages.zip`（245,726,894 字节） |
-| 流体力学 第三版 下册（丁祖荣） | `fluid-lower/流体力学第三版下册-丁祖荣.md` | 11,917 | 622,733 字节 | 230 | 299 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower-full-with-pages.zip`（255,432,233 字节） |
+| 热工测量及仪表 第 3 版（朱小良、方可人，中国电力出版社） | `热工测量及仪表-第3版.md` | 12,166 | 898,279 字节 | 301 | 293 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.0/thermal-measurement-instruments-3rd-full.zip`（67,466,831 字节） |
+| 流体力学 第三版 上册（丁祖荣） | `fluid-upper/流体力学第三版上册-丁祖荣.md` | 8,143 | 534,462 字节 | 177 | 266 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol1-upper-full-with-pages.zip`（235,210,734 字节） |
+| 流体力学 第三版 下册（丁祖荣） | `fluid-lower/流体力学第三版下册-丁祖荣.md` | 11,924 | 623,598 字节 | 230 | 299 | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower.md` | `https://github.com/Xbox123z/thermal-measurement-instruments-3rd-markdown/releases/download/v1.2/fluid-mechanics-vol2-lower-full-with-pages.zip`（253,620,818 字节） |
 
 完整包 `.zip` 里有：`.md` + 全部裁图（`images/`）+ 全部整页原图（`pages/`）。只看文字，下 `.md` 就够。想要图，下完整包，或者按下面“拿图”的办法单张下。
 
