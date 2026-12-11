@@ -1,8 +1,8 @@
 # 流体力学（第3版）上下册习题标准解答
 
-丁祖荣《流体力学》第 3 版上册（B 篇 113 题）与下册（C 篇 107 题）全部章后习题，共 220 题，按章、按原题号顺序编排。每题先列原题，紧跟标准流程解答；数值结果与教科书书后部分答案逐题校准。
+丁祖荣《流体力学》第 3 版上册（B 篇 112 题）与下册（C 篇 107 题）全部章后习题，共 219 题，按章、按原题号顺序编排。每题先列原题，紧跟标准流程解答；数值结果与教科书书后部分答案逐题校准。
 
-**目录**：上册 B1 流体及其物理性质（12 题）· B2 流动分析基础（27 题）· B3 微分形式的基本方程（30 题）· B4 积分形式的基本方程（23 题）· B5 量纲分析与相似原理（21 题）；下册 C1 流体的平衡（15 题）· C2 不可压缩无黏性流体平面势流（26 题）· C3 不可压缩黏性流体内流（26 题）· C4 不可压缩黏性流体外流（17 题）· C5 可压缩流体流动基础（23 题）。
+**目录**：上册 B1 流体及其物理性质（12 题）· B2 流动分析基础（27 题）· B3 微分形式的基本方程（30 题）· B4 积分形式的基本方程（23 题）· B5 量纲分析与相似原理（20 题）；下册 C1 流体的平衡（15 题）· C2 不可压缩无黏性流体平面势流（26 题）· C3 不可压缩黏性流体内流（26 题）· C4 不可压缩黏性流体外流（17 题）· C5 可压缩流体流动基础（23 题）。
 
 ## 上册 B1 流体及其物理性质
 
@@ -38,7 +38,7 @@ $$\tau_1 = \mu \left.\frac{\mathrm{d}u}{\mathrm{d}y}\right|_{y=0.15} = 0.863\ \m
 
 因 $\tau_1 > 0$，上层流体对下层流体施加的切应力方向沿流动正方向（$+x$ 方向）。
 
-**答**：（1）壁面切应力 $\tau_w \approx 0.575\ \mathrm{Pa}$（保留两位小数为 $0.58\ \mathrm{Pa}$），方向沿流动正方向（注：书后答案 $0.57\ \mathrm{Pa}$ 系截断取舍，未舍入值 $0.5753\ \mathrm{Pa}$ 两位小数为 $0.58\ \mathrm{Pa}$）；（2）$y = 0.15\ \mathrm{m}$ 处切应力 $\tau_1 \approx 0.32\ \mathrm{Pa}$（精确值 $0.316\ \mathrm{Pa}$），方向沿流动正方向。
+**答**：（1）壁面切应力 $\tau_w \approx 0.575\ \mathrm{Pa}$（保留两位小数为 $0.58\ \mathrm{Pa}$），方向沿流动正方向（注：与书后答案 $0.57\ \mathrm{Pa}$ 不符，按推导未舍入值为 $0.5753\ \mathrm{Pa}$，保留两位小数为 $0.58\ \mathrm{Pa}$）；（2）$y = 0.15\ \mathrm{m}$ 处切应力 $\tau_1 \approx 0.32\ \mathrm{Pa}$（精确值 $0.316\ \mathrm{Pa}$），方向沿流动正方向。
 
 ### BP1.3.2
 
@@ -170,7 +170,7 @@ $$M = F_\tau \cdot \frac{d}{2} = \frac{\pi^2 \mu b d^3 n}{120\,\delta} \approx 1
 
 $$P = M\omega = F_\tau u = \frac{\pi^3 \mu b d^3 n^2}{3600\,\delta} \approx 36.004\ \mathrm{N\cdot m} \times 19.897\ \mathrm{rad/s} \approx 716.4\ \mathrm{W}$$
 
-**答**：机轴匀速转动所需的功率 $P \approx 716.4\ \mathrm{W}$（注：书后答案 $716.6\ \mathrm{W}$，差异约 $0.03\%$，系中间量舍入；按未舍入值计算为 $716.37\ \mathrm{W}$）。
+**答**：机轴匀速转动所需的功率 $P \approx 716.4\ \mathrm{W}$（注：与书后答案 $716.6\ \mathrm{W}$ 不符，差异约 $0.03\%$；按推导未舍入值计算应为 $716.37\ \mathrm{W}$）。
 
 ### BP1.3.7
 
@@ -178,7 +178,7 @@ $$P = M\omega = F_\tau u = \frac{\pi^3 \mu b d^3 n^2}{3600\,\delta} \approx 36.0
 
 **解**：统一换算为 SI 单位：$d = 3\ \mathrm{cm} = 0.03\ \mathrm{m}$，$l = 40\ \mathrm{cm} = 0.40\ \mathrm{m}$，$\delta = 0.1\ \mathrm{mm} = 1.0 \times 10^{-4}\ \mathrm{m}$。
 
-查教材附录 A 表 FA3，标准大气压下 $20\ ^\circ\mathrm{C}$ 甘油的动力黏度 $\mu = 1.5\ \mathrm{Pa\cdot s}$；取钢的密度 $\rho_{\text{钢}} = 7800\ \mathrm{kg/m^3}$，重力加速度按附录 B 表 FB9 取 $g = 9.81\ \mathrm{m/s^2}$。
+查教材附录 A 表 FA3，标准大气压下 $20\ ^\circ\mathrm{C}$ 甘油的动力黏度 $\mu = 1.5\ \mathrm{Pa\cdot s}$；钢的密度题面未给，按常用值取 $\rho_{\text{钢}} = 7800\ \mathrm{kg/m^3}$（假设值，结果对该取值敏感：若取 $7850\ \mathrm{kg/m^3}$ 则 $V \approx 0.0385\ \mathrm{m/s}$），重力加速度按附录 B 表 FB9 取 $g = 9.81\ \mathrm{m/s^2}$。
 
 因环形间隙远小于圆柱体半径（$\frac{\delta}{d/2} = \frac{0.1}{15} \approx 0.0067 \ll 1$），且忽略浮力与间隙压差流等其他因素，环隙内甘油轴向速度沿径向近似呈线性分布。由无滑移边界条件（静止圆筒内壁 $u = 0$，下沉圆柱体侧壁 $u = V$），速度梯度为 $\frac{\mathrm{d}u}{\mathrm{d}y} = \frac{V}{\delta}$。
 
@@ -306,7 +306,7 @@ $$\mathrm{d}m = \rho\,\mathrm{d}\tau + \tau\,\mathrm{d}\rho = 0 \implies \frac{\
 
 $$K = \frac{\mathrm{d}p}{\mathrm{d}\rho / \rho} = \rho\frac{\mathrm{d}p}{\mathrm{d}\rho}$$
 
-取海面压强为基准，8 km 深处压强 $p = 81.8\ \mathrm{MPa} = 8.18 \times 10^7\ \mathrm{Pa}$ 按计示压强计（即便按绝对压强计，海面标准大气压 $p_0 \approx 0.101\ \mathrm{MPa} \ll p$，扣除 $p_0$ 后最终结果保留两位有效数字相同（$35.8\ \mathrm{kg/m^3}$、$3.5\%$）），故从海面到 8 km 深处的压强增量 $\Delta p = 8.18 \times 10^7\ \mathrm{Pa}$。利用平均体积弹性模量 $K = 2.34 \times 10^9\ \mathrm{Pa}$，在小压缩量近似下采用有限增量形式：
+取海面压强为基准，8 km 深处压强 $p = 81.8\ \mathrm{MPa} = 8.18 \times 10^7\ \mathrm{Pa}$ 按计示压强计（即便按绝对压强计，海面标准大气压 $p_0 \approx 0.101\ \mathrm{MPa} \ll p$，扣除 $p_0$ 后 $\Delta\rho \approx 35.75\ \mathrm{kg/m^3}$、百分比 $\approx 3.491\%$，按答行精度（$\Delta\rho$ 三位有效数字、百分比两位有效数字）结果相同（$35.8\ \mathrm{kg/m^3}$、$3.5\%$）），故从海面到 8 km 深处的压强增量 $\Delta p = 8.18 \times 10^7\ \mathrm{Pa}$。利用平均体积弹性模量 $K = 2.34 \times 10^9\ \mathrm{Pa}$，在小压缩量近似下采用有限增量形式：
 
 $$K \approx \frac{\Delta p}{\Delta\rho / \rho_0}$$
 
@@ -1215,6 +1215,8 @@ $$a_z = 2$$
 
 **答**：（1）该流场属于**三维**流动（三维不定常流动）；（2）$t = 1$ 时点 $(2, 1, 3)$ 处的加速度为 $(a_x, a_y, a_z) = (1536, 320, 2)$。
 
+注：维数口径须注意——上答「三维」与原书习题答案一致（以三个速度分量均不为零、质点作空间运动判定）；但教材 B2.2.2 以「速度场依赖的空间坐标个数」定义维数，本题速度场空间上仅依赖 $x, y$，按该定义应属二维。考试若按 B2.2.2 定义判分，(1) 应答二维，加速度结果不变。
+
 ### BP2.4.2
 
 **题**：已知流场的速度分布为 $u = x^2 y, v = y^2 z$，试问：(1) 该流场属几维流动？(2) 求点 $(2, 1, 3)$ 处的加速度。
@@ -1292,6 +1294,8 @@ $$a_z = -20 \times 1 - 2 \times 3 \times 10 = -20 - 60 = -80$$
 该点加速度矢量为 $\boldsymbol{a} = 80\boldsymbol{j} - 80\boldsymbol{k}$，大小为 $|\boldsymbol{a}| = \sqrt{80^2 + (-80)^2} = 80\sqrt{2} \approx 113.1$。
 
 **答**：（1）该流场属于**三维**流动（三维定常流动）；（2）点 $(3, 1, 0)$ 处的加速度为 $(a_x, a_y, a_z) = (0, 80, -80)$（即 $\boldsymbol{a} = 80\boldsymbol{j} - 80\boldsymbol{k}$，大小约为 $113.1$）。
+
+注：维数口径同 BP2.4.1——上答「三维」与原书习题答案一致（三分量均不为零）；但按教材 B2.2.2「依赖的空间坐标个数」定义，本题仅依赖 $x, y$，应属二维。考试若按该定义判分，(1) 应答二维，加速度结果不变。
 
 ### BP2.4.4
 
@@ -1490,9 +1494,11 @@ $$\omega_x=\frac12\left(\frac{\partial w}{\partial y}-\frac{\partial v}{\partial
 
 (4) $v_r=\cos\theta/r^2,\ v_\theta=\sin\theta/r^2$：流线 $\mathrm{d}r/(r\,\mathrm{d}\theta)=v_r/v_\theta=\cot\theta$，积分得 $r=C_1\sin\theta$，为与 $x$ 轴相切于原点的圆族（上下两族，原点为奇点）；极坐标涡量 $\Omega_z=\frac1r\frac{\partial(rv_\theta)}{\partial r}-\frac1r\frac{\partial v_r}{\partial\theta}=\frac1r\left(-\frac{\sin\theta}{r^2}\right)-\frac1r\left(-\frac{\sin\theta}{r^2}\right)=0$，无旋；$\Gamma=\int_0^{2\pi}v_\theta R\,\mathrm{d}\theta=\frac1R\int_0^{2\pi}\sin\theta\,\mathrm{d}\theta=0$。
 
-<svg width="420" height="215" viewBox="0 0 420 215" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="215" fill="white"/><defs><marker id="ah261" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="black"/></marker></defs><g stroke="black" fill="none" stroke-width="1.2"><line x1="10" y1="95" x2="100" y2="95" marker-end="url(#ah261)"/><line x1="55" y1="180" x2="55" y2="12" marker-end="url(#ah261)"/><path d="M15 35 H92" marker-end="url(#ah261)"/><path d="M15 62 H92" marker-end="url(#ah261)"/><path d="M15 128 H92" marker-end="url(#ah261)"/><path d="M15 158 H92" marker-end="url(#ah261)"/></g><text x="94" y="90" font-size="12">x</text><text x="60" y="20" font-size="12">y</text><text x="36" y="202" font-size="13">(1) y=常数</text><g stroke="black" fill="none" stroke-width="1.2"><line x1="115" y1="95" x2="205" y2="95" marker-end="url(#ah261)"/><line x1="160" y1="180" x2="160" y2="12" marker-end="url(#ah261)"/><path d="M122 57 L198 133 M122 133 L198 57" stroke-dasharray="4 3" stroke-width="0.8"/><path d="M126 28 Q160 78 194 28" marker-end="url(#ah261)"/><path d="M194 162 Q160 112 126 162" marker-end="url(#ah261)"/><path d="M122 148 Q148 95 122 42" marker-end="url(#ah261)"/><path d="M198 42 Q172 95 198 148" marker-end="url(#ah261)"/></g><text x="126" y="202" font-size="13">(2) y²−x²=常数</text><g stroke="black" fill="none" stroke-width="1.2"><line x1="220" y1="95" x2="310" y2="95" marker-end="url(#ah261)"/><line x1="265" y1="180" x2="265" y2="12" marker-end="url(#ah261)"/><path d="M265 95 L298 34" marker-end="url(#ah261)"/><path d="M265 95 L306 68" marker-end="url(#ah261)"/><path d="M265 95 L306 124" marker-end="url(#ah261)"/><path d="M265 95 L296 158" marker-end="url(#ah261)"/><path d="M265 95 L234 158" marker-end="url(#ah261)"/><path d="M265 95 L226 124" marker-end="url(#ah261)"/><path d="M265 95 L226 66" marker-end="url(#ah261)"/><path d="M265 95 L234 34" marker-end="url(#ah261)"/></g><circle cx="265" cy="95" r="2.5" fill="black"/><text x="240" y="202" font-size="13">(3) θ=常数</text><g stroke="black" fill="none" stroke-width="1.2"><line x1="325" y1="95" x2="415" y2="95" marker-end="url(#ah261)"/><line x1="370" y1="180" x2="370" y2="12" marker-end="url(#ah261)"/><circle cx="370" cy="60" r="35"/><circle cx="370" cy="77" r="18"/><circle cx="370" cy="130" r="35"/><circle cx="370" cy="113" r="18"/><path d="M405 66 L405 52" marker-end="url(#ah261)"/><path d="M405 124 L405 138" marker-end="url(#ah261)"/></g><circle cx="370" cy="95" r="2.5" fill="black"/><text x="338" y="202" font-size="13">(4) r=C₁sinθ</text></svg>
+<svg width="420" height="215" viewBox="0 0 420 215" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="215" fill="white"/><defs><marker id="ah261" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="black"/></marker></defs><g stroke="black" fill="none" stroke-width="1.2"><line x1="10" y1="95" x2="100" y2="95" marker-end="url(#ah261)"/><line x1="55" y1="180" x2="55" y2="12" marker-end="url(#ah261)"/><path d="M15 35 H92" marker-end="url(#ah261)"/><path d="M15 62 H92" marker-end="url(#ah261)"/><path d="M15 128 H92" marker-end="url(#ah261)"/><path d="M15 158 H92" marker-end="url(#ah261)"/></g><text x="94" y="90" font-size="12">x</text><text x="60" y="20" font-size="12">y</text><text x="36" y="202" font-size="13">(1) y=常数</text><g stroke="black" fill="none" stroke-width="1.2"><line x1="115" y1="95" x2="205" y2="95" marker-end="url(#ah261)"/><line x1="160" y1="180" x2="160" y2="12" marker-end="url(#ah261)"/><path d="M122 57 L198 133 M122 133 L198 57" stroke-dasharray="4 3" stroke-width="0.8"/><path d="M126 28 Q160 78 194 28" marker-end="url(#ah261)"/><path d="M194 162 Q160 112 126 162" marker-end="url(#ah261)"/><path d="M122 42 Q148 95 122 148" marker-end="url(#ah261)"/><path d="M198 42 Q172 95 198 148" marker-end="url(#ah261)"/></g><text x="126" y="202" font-size="13">(2) y²−x²=常数</text><g stroke="black" fill="none" stroke-width="1.2"><line x1="220" y1="95" x2="310" y2="95" marker-end="url(#ah261)"/><line x1="265" y1="180" x2="265" y2="12" marker-end="url(#ah261)"/><path d="M265 95 L298 34" marker-end="url(#ah261)"/><path d="M265 95 L306 68" marker-end="url(#ah261)"/><path d="M265 95 L306 124" marker-end="url(#ah261)"/><path d="M265 95 L296 158" marker-end="url(#ah261)"/><path d="M265 95 L234 158" marker-end="url(#ah261)"/><path d="M265 95 L226 124" marker-end="url(#ah261)"/><path d="M265 95 L226 66" marker-end="url(#ah261)"/><path d="M265 95 L234 34" marker-end="url(#ah261)"/></g><circle cx="265" cy="95" r="2.5" fill="black"/><text x="240" y="202" font-size="13">(3) θ=常数</text><g stroke="black" fill="none" stroke-width="1.2"><line x1="325" y1="95" x2="415" y2="95" marker-end="url(#ah261)"/><line x1="370" y1="180" x2="370" y2="12" marker-end="url(#ah261)"/><circle cx="370" cy="60" r="35"/><circle cx="370" cy="77" r="18"/><circle cx="370" cy="130" r="35"/><circle cx="370" cy="113" r="18"/><path d="M405 66 L405 52" marker-end="url(#ah261)"/><path d="M405 124 L405 138" marker-end="url(#ah261)"/></g><circle cx="370" cy="95" r="2.5" fill="black"/><text x="338" y="202" font-size="13">(4) r=C₁sinθ</text></svg>
 
 图 BP2.6.1 四种流场的流线：(1) 水平平行线；(2) 双曲线（虚线为渐近线 $y=\pm x$）；(3) 过原点射线；(4) 与 $x$ 轴相切于原点的上下圆族。各图箭头为流向（$C>0$；(4) 上圆逆时针、下圆顺时针）。
+
+注：原书书后答案 BP2.6.1 列有 $\Gamma=2\pi C$，但四个流场沿原点圆周直接积分（上）均为零，且 $\Omega_z$ 均为零（奇点除外），该值在本组流场中不成立，应以 $\Gamma=0$ 为准。
 
 **答**：(1) 流线依次为 $y=\text{常数}$、$y^2-x^2=\text{常数}$、$\theta=\text{常数}$、$r=C_1\sin\theta$；(2) 四者均无旋；(3) 沿以原点为圆心的圆周，$\Gamma_1=\Gamma_2=\Gamma_3=\Gamma_4=0$。
 
@@ -1519,7 +1525,7 @@ $$\Omega_z=\frac{\partial v}{\partial x}-\frac{\partial u}{\partial y}=C\frac{y^
 (2) $L_2$ 包围原点（逆时针绕行一次）。取半径为 $R$ 的圆周计算（环量与曲线形状无关）：
 $$\Gamma_2=\oint_{L_2}v_\theta R\,\mathrm{d}\theta=\int_0^{2\pi}\frac{C}{R}R\,\mathrm{d}\theta=2\pi C.$$
 
-<svg width="420" height="190" viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="190" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><line x1="20" y1="90" x2="400" y2="90"/><line x1="210" y1="10" x2="210" y2="170"/><circle cx="210" cy="90" r="62"/><circle cx="210" cy="90" r="34"/><circle cx="322" cy="90" r="30" stroke-dasharray="5 3"/></g><circle cx="210" cy="90" r="3" fill="black"/><text x="218" y="84" font-size="13">原点(奇点)</text><text x="238" y="38" font-size="13">L₂ 包围原点</text><text x="300" y="45" font-size="13">L₁ 不包围</text><path d="M272 58 l-12 -6 2 11" stroke="black" fill="none" stroke-width="1.3"/><path d="M244 90 l0 -14" stroke="black" fill="none" stroke-width="1.3"/><path d="M238 82 l6 -8 6 8" stroke="black" fill="none" stroke-width="1.3"/><text x="150" y="185" font-size="13">流线为同心圆，vθ=C/r（C&gt;0 逆时针）</text></svg>
+<svg width="420" height="190" viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="190" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><line x1="20" y1="90" x2="400" y2="90"/><line x1="210" y1="10" x2="210" y2="170"/><circle cx="210" cy="90" r="62"/><circle cx="210" cy="90" r="34"/><circle cx="322" cy="90" r="30" stroke-dasharray="5 3"/></g><circle cx="210" cy="90" r="3" fill="black"/><text x="218" y="84" font-size="13">原点(奇点)</text><text x="238" y="38" font-size="13">L₂ 包围原点</text><text x="300" y="45" font-size="13">L₁ 不包围</text><defs><marker id="ah263" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="black"/></marker></defs><path d="M263 55 L247 39" stroke="black" fill="none" stroke-width="1.3" marker-end="url(#ah263)"/><path d="M352 99 L352 81" stroke="black" fill="none" stroke-width="1.3" marker-end="url(#ah263)"/><path d="M244 90 l0 -14" stroke="black" fill="none" stroke-width="1.3"/><path d="M238 82 l6 -8 6 8" stroke="black" fill="none" stroke-width="1.3"/><text x="150" y="185" font-size="13">流线为同心圆，vθ=C/r（C&gt;0 逆时针）</text></svg>
 
 图 BP2.6.3 点涡流线与两条封闭曲线的位置关系。
 
@@ -1543,6 +1549,8 @@ $$\frac{\mathrm{d}x}{x(z^2-y^2)}=\frac{\mathrm{d}y}{y(x^2-z^2)}=\frac{\mathrm{d}
 
 (3) 刚体旋转 $\boldsymbol{v}=\boldsymbol{\omega}\times\boldsymbol{r}$，$\boldsymbol{\Omega}=\nabla\times\boldsymbol{v}=2\boldsymbol{\omega}$，为常矢量。取转轴为 $z$ 轴时 $\boldsymbol{\Omega}=(0,0,2\omega)$，涡线方程 $\mathrm{d}x=0,\ \mathrm{d}y=0$，即 $x=C_1,\ y=C_2$，为平行于转轴的直线。
 
+注：原书书后答案 BP2.6.4(1) 首项误印为 $(Cz/\sqrt{y^2+z^2})\boldsymbol{i}$，由 $\Omega_x=\partial w/\partial y-\partial v/\partial z=0$ 知应为 $(Cz/\sqrt{y^2+z^2})\boldsymbol{j}$。
+
 **答**：(1) $\boldsymbol{\Omega}=(0,\ Cz/\sqrt{y^2+z^2},\ -Cy/\sqrt{y^2+z^2})$，涡线 $x=C_1,\ y^2+z^2=C_2$；(2) $\boldsymbol{\Omega}=(x(z^2-y^2),\ y(x^2-z^2),\ z(y^2-x^2))$，涡线为 $x^2+y^2+z^2=C_1$ 与 $xyz=C_2$ 的交线；(3) $\boldsymbol{\Omega}=2\boldsymbol{\omega}$，涡线为平行于转轴的直线。
 
 ### BP2.6.5
@@ -1561,6 +1569,8 @@ $$x-y=C_1,\qquad y-z=C_2,$$
 $$I=\boldsymbol{\Omega}\cdot\boldsymbol{n}\,A=\frac{1+1+1}{\sqrt3}\times10^{-3}=\sqrt3\times10^{-3}\ \mathrm{m^2/s}.$$
 涡量方向与截面法向同向（夹角为零），通量取最大值。
 
+注：原书书后答案 BP2.6.5(1) 作 $\boldsymbol{\Omega}=x\boldsymbol{i}+y\boldsymbol{j}+z\boldsymbol{k}$，与逐分量求导结果 $(1,1,1)$ 不符（其 $I=\sqrt3\times10^{-3}\ \mathrm{m^2/s}$ 恰与 $(1,1,1)$ 一致），应以 $(1,1,1)$ 为准。
+
 **答**：(1) $\boldsymbol{\Omega}=(1,1,1)\ \mathrm{s^{-1}}$，涡线 $x-y=C_1,\ y-z=C_2$；(2) 涡管强度 $I=\sqrt3\times10^{-3}\ \mathrm{m^2/s}$。
 
 ### BP2.6.6
@@ -1575,32 +1585,34 @@ $$\Omega_x=\frac{\partial w}{\partial y}-\frac{\partial v}{\partial z}=-\frac{2k
 $$\boldsymbol{\Omega}=\left(-\frac{2k^2y}{w},\ \frac{2k^2x}{w},\ 2k\right)=\frac{2k}{w}(-ky,\ kx,\ w)=\frac{2k}{w}\boldsymbol{v}.$$
 (1) $\boldsymbol{\Omega}$ 与 $\boldsymbol{v}$ 成比例；取通常情形 $k>0$（此时 $w>0$，比例系数 $2k/w>0$），两者同向，方向一致，此类流动称为 Beltrami 流。(2) 数量关系为 $\boldsymbol{\Omega}=(2k/w)\boldsymbol{v}$，即 $|\boldsymbol{\Omega}|/|\boldsymbol{v}|=|2k/w|$（$k>0$ 时为 $2k/w$），比例系数随 $w$（即随 $r=\sqrt{x^2+y^2}$）变化，并非常数。
 
+注：原书书后答案 BP2.6.6 所列 $a+d=0$ 等与本题无关（属他题答案串入），本题以 $\boldsymbol{\Omega}=(2k/w)\boldsymbol{v}$ 为准。
+
 **答**：(1) $\boldsymbol{\Omega}\parallel\boldsymbol{v}$（$k>0$ 时同向），方向一致；(2) $\boldsymbol{\Omega}=\dfrac{2k}{w}\boldsymbol{v}$，$|\boldsymbol{\Omega}|=\left|\dfrac{2k}{w}\right||\boldsymbol{v}|$。
 
 ### BP2.6.7
 
 **题**：已知旋转流场
 
-$$\begin{cases} v_r = 0, \quad v_\theta = \omega r, \quad v_z = 0 \quad (0 \le r \le a) \\ v_r = 0, \quad v_\theta = \frac{\omega a^2}{r}, \quad v_z = 0 \quad (r \ge a) \end{cases}$$
+$$\begin{cases} v_r = 0, \quad v_\theta = \frac{1}{2}\omega r, \quad v_z = 0 \quad (0 \le r \le a) \\ v_r = 0, \quad v_\theta = \frac{1}{2}\frac{\omega a^2}{r}, \quad v_z = 0 \quad (r \ge a) \end{cases}$$
 
 $\omega$ 为常数。试求：(1) 涡量；(2) 何处有旋，何处无旋。
 
-**解**：轴对称旋转流 $v_r=v_z=0$，$v_\theta=v_\theta(r)$。柱坐标中涡量只有轴向分量
+**解**：轴对称旋转流 $v_\theta=v_\theta(r)$，柱坐标中涡量只有轴向分量
 $$\Omega_z=\frac1r\frac{\mathrm{d}(rv_\theta)}{\mathrm{d}r},\qquad \Omega_r=\Omega_\theta=0.$$
 
-(1) 内区 $0\le r\le a$：$v_\theta=\omega r$（刚体式旋转），$rv_\theta=\omega r^2$，
-$$\Omega_z=\frac1r\cdot2\omega r=2\omega=\text{常数}.$$
-外区 $r\ge a$：$v_\theta=\omega a^2/r$（自由涡），$rv_\theta=\omega a^2=\text{常数}$，
-$$\Omega_z=\frac1r\frac{\mathrm{d}(\omega a^2)}{\mathrm{d}r}=0.$$
-$r=a$ 处 $v_\theta$ 连续（均为 $\omega a$），但 $\Omega_z$ 由 $2\omega$ 跳变为 $0$，界面为涡量间断面（涡层）。
+(1) 内区 $0\le r\le a$：$v_\theta=\frac12\omega r$（角速度为 $\omega/2$ 的刚体式旋转），$rv_\theta=\frac12\omega r^2$，
+$$\Omega_z=\frac1r\cdot\omega r=\omega=\text{常数}.$$
+外区 $r\ge a$：$v_\theta=\frac{\omega a^2}{2r}$（自由涡），$rv_\theta=\frac12\omega a^2=\text{常数}$，
+$$\Omega_z=\frac1r\frac{\mathrm{d}}{\mathrm{d}r}\left(\frac12\omega a^2\right)=0.$$
+$r=a$ 处 $v_\theta$ 连续（均为 $\omega a/2$），但 $\Omega_z$ 由 $\omega$ 跳变为 $0$，界面为涡量间断面（涡层）。
 
-(2) 内区 $r<a$ 有旋（涡量均匀，等于刚体旋转角速度的两倍）；外区 $r>a$ 无旋，尽管流体质点沿圆周运动，但自身不旋转。环量校核：沿 $r\ge a$ 圆周 $\Gamma=2\pi r v_\theta=2\pi\omega a^2$，等于内区涡量通量 $2\omega\cdot\pi a^2$，一致。
+(2) 内区 $r<a$ 有旋（涡量均匀，等于刚体旋转角速度 $\omega/2$ 的两倍）；外区 $r>a$ 无旋，尽管流体质点沿圆周运动，但自身不旋转。环量校核：沿 $r\ge a$ 圆周 $\Gamma=2\pi r v_\theta=\pi\omega a^2$，等于内区涡量通量 $\omega\cdot\pi a^2$，一致。
 
-<svg width="420" height="200" viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="200" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><line x1="50" y1="165" x2="400" y2="165"/><line x1="50" y1="165" x2="50" y2="15"/><path d="M392 159 l9 6 -9 6 M44 24 l6 -9 6 9"/><path d="M50 165 L200 45 Q290 70 390 118"/><line x1="200" y1="45" x2="200" y2="165" stroke-dasharray="4 3"/></g><text x="18" y="30" font-size="13">vθ</text><text x="392" y="185" font-size="13">r</text><text x="194" y="185" font-size="13">a</text><text x="205" y="40" font-size="13">ωa</text><text x="90" y="90" font-size="13">vθ=ωr</text><text x="275" y="70" font-size="13">vθ=ωa²/r</text><text x="80" y="150" font-size="13">有旋 Ωz=2ω</text><text x="255" y="150" font-size="13">无旋 Ωz=0</text></svg>
+<svg width="420" height="200" viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="200" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><line x1="50" y1="165" x2="400" y2="165"/><line x1="50" y1="165" x2="50" y2="15"/><path d="M392 159 l9 6 -9 6 M44 24 l6 -9 6 9"/><path d="M50 165 L200 45 Q290 70 390 118"/><line x1="200" y1="45" x2="200" y2="165" stroke-dasharray="4 3"/></g><text x="18" y="30" font-size="13">vθ</text><text x="392" y="185" font-size="13">r</text><text x="194" y="185" font-size="13">a</text><text x="205" y="40" font-size="13">ωa/2</text><text x="82" y="90" font-size="13">vθ=½ωr</text><text x="268" y="70" font-size="13">vθ=½ωa²/r</text><text x="80" y="150" font-size="13">有旋 Ωz=ω</text><text x="255" y="150" font-size="13">无旋 Ωz=0</text></svg>
 
-图 BP2.6.7 切向速度剖面：内区线性增长（刚体旋转），外区按 $1/r$ 衰减（自由涡），峰值在 $r=a$。
+图 BP2.6.7 切向速度剖面：内区线性增长（刚体旋转），外区按 $1/r$ 衰减（自由涡），峰值 $\omega a/2$ 在 $r=a$。
 
-**答**：(1) $r<a$ 时 $\boldsymbol{\Omega}=(0,0,2\omega)$，$r>a$ 时 $\boldsymbol{\Omega}=0$；(2) 内区有旋，外区无旋，$r=a$ 为涡量间断面。
+**答**：(1) $r<a$ 时 $\boldsymbol{\Omega}=(0,0,\omega)$，$r>a$ 时 $\boldsymbol{\Omega}=0$；(2) 内区有旋，外区无旋，$r=a$ 为涡量间断面。
 
 ## 上册 B3 微分形式的基本方程
 
@@ -1630,27 +1642,28 @@ $r=a$ 处 $v_\theta$ 连续（均为 $\omega a$），但 $\Omega_z$ 由 $2\omega
 
 ### BP3.1.2
 
-**题**：试判断下列各三维流场的速度分布是否满足不可压缩流体连续性条件:
+**题**：试判断下列各三维流场的速度分布是否满足不可压缩流体连续性条件：
 
-(1) $u = 2x^2y,\ v = 2y^2 + z,\ w = -4(x + y)z + xy$
+(1) $u = 2x^2+y,\ v = 2y^2 + z,\ w = -4(x + y)z + xy$
 
 (2) $u = -\dfrac{2xyz}{(x^2 + y^2)^2},\ v = \dfrac{(x^2 - y^2)z}{(x^2 + y^2)^2},\ w = \dfrac{y}{x^2 + y^2}$
 
 (3) $u = 2xz + y^2,\ v = -2yz + x^2yz,\ w = 2xy + z^2x$
 
-(4) $u = xyt,\ v = -2yzt,\ w = zt - zyt$
+(4) $u = xyt,\ v = -2yzt^2,\ w = z^2t^2 - zyt$
 
-**解**：三维不可压缩连续性条件为 $\partial u/\partial x+\partial v/\partial y+\partial w/\partial z=0$。
+**解**：三维不可压缩连续性条件为 $\partial u/\partial x+\partial v/\partial y+\partial w/\partial z=0$。以下按原书习题页（p.133）题面验算。
 
-(1) $\partial u/\partial x=4xy$，$\partial v/\partial y=4y$，$\partial w/\partial z=-4(x+y)$，和为 $4xy+4y-4(x+y)=4x(y-1)\not\equiv0$，不满足。
+(1) $u=2x^2+y,\ v=2y^2+z,\ w=-4(x+y)z+xy$：$\partial u/\partial x=4x$，$\partial v/\partial y=4y$，$\partial w/\partial z=-4(x+y)$，和为 $0$，满足。
 
 (2) 记 $D=x^2+y^2$。由商的求导法则，$\partial u/\partial x=-2yz\,(D-4x^2)/D^3=2yz(3x^2-y^2)/D^3$；$\partial v/\partial y=z\,[-2yD-4y(x^2-y^2)]/D^3=-2yz(3x^2-y^2)/D^3$；$w=y/D$ 与 $z$ 无关，$\partial w/\partial z=0$。三项和为 $0$，满足（$x=y=0$ 奇点除外）。
 
 (3) $\partial u/\partial x=2z$，$\partial v/\partial y=-2z+x^2z$，$\partial w/\partial z=2zx$，和为 $x^2z+2zx\not\equiv0$，不满足。
 
-(4) $\partial u/\partial x=yt$，$\partial v/\partial y=-2zt$，$\partial w/\partial z=t-yt$，和为 $t-2zt=t(1-2z)\not\equiv0$，不满足。
+(4) $u=xyt,\ v=-2yzt^2,\ w=z^2t^2-zyt$：$\partial u/\partial x=yt$，$\partial v/\partial y=-2zt^2$，$\partial w/\partial z=2zt^2-yt$，和为 $0$，满足。
 
-**答**：(1) 不满足（散度 $4x(y-1)$）；(2) 满足；(3) 不满足；(4) 不满足（散度 $t(1-2z)$）。
+
+**答**：(1) 满足；(2) 满足；(3) 不满足；(4) 满足。
 
 ### BP3.1.3
 
@@ -1662,19 +1675,23 @@ $$\frac{\partial w}{\partial z}=-(2x+1)-(2y+2z)=-(2x+2y+1)-2z.$$
 $$w=-(2x+2y+1)z-z^2+f(x,y),$$
 其中 $f(x,y)$ 为任意函数，由边界条件确定；若再给定某平面（如 $z=0$）上的 $w$ 分布，即可定出 $f$。
 
+注：原书附录此题答案作 $v=y^2-3x^2y+f(x,z)$，与本题所给分量及所求 $w$ 不对应（系异版题答案），不采。
+
 **答**：$w=-z^2-(2x+2y+1)z+f(x,y)$，$f(x,y)$ 为由边界条件确定的任意函数。
 
 ### BP3.1.4
 
-**题**：在不可压缩流体平面流场中,已知 $u = ax^2 + by$ ($a,b$ 为常数),试推导 $y$ 方向速度分量的表达式,设 $x = 0$ 时,$v = 0$。
+**题**：在不可压缩流体平面流场中,已知 $u = ax^2 + by$ ($a,b$ 为常数),试推导 $y$ 方向速度分量的表达式,设 $y = 0$ 时，$v = 0$。
 
 **解**：平面不可压缩连续性方程 $\partial u/\partial x+\partial v/\partial y=0$。$u=ax^2+by$ 给出 $\partial u/\partial x=2ax$，故
 $$\frac{\partial v}{\partial y}=-2ax.$$
-对 $y$ 积分得 $v=-2axy+f(x)$，$f(x)$ 为任意函数。条件 $x=0$ 时 $v=0$（对一切 $y$）给出 $f(0)=0$；若取最简形式（$f\equiv0$），则
+对 $y$ 积分得 $v=-2axy+f(x)$，$f(x)$ 为任意函数。原书题面（p.133）条件为 $y=0$ 时 $v=0$（对一切 $x$），代入得 $f(x)\equiv0$，于是
 $$v=-2axy.$$
-验算：$\partial u/\partial x+\partial v/\partial y=2ax-2ax=0$，且 $x=0$ 时 $v=0$，满足要求。
+验算：$\partial u/\partial x+\partial v/\partial y=2ax-2ax=0$，且 $y=0$ 时 $v=0$，满足要求。
 
-**答**：$v=-2axy+f(x)$（$f(0)=0$）；最简形式 $v=-2axy$。
+注：原书附录此题答案 $v=U\left(\frac{y^2}{ax^2}-\frac{2y^3}{3a^2x^3}\right)$ 与本题不对应（系异版题答案），均不采。
+
+**答**：$v=-2axy$。
 
 ### BP3.1.5
 
@@ -1707,7 +1724,9 @@ $$\frac{v}{U}=\frac{\delta}{x}\left[\frac38\left(\frac{y}{\delta}\right)^2-\frac
 $$\varepsilon_x=\frac{\partial u}{\partial x}=k,\qquad \varepsilon_y=\frac{\partial v}{\partial y}=-k,\qquad \varepsilon_{xy}=\frac12\left(\frac{\partial u}{\partial y}+\frac{\partial v}{\partial x}\right)=0,$$
 且 $\nabla\cdot\boldsymbol{v}=k-k=0$（不可压缩），$\omega_z=\frac12(\partial v/\partial x-\partial u/\partial y)=0$（无旋）。牛顿流体本构方程 $p_{xx}=-p+2\mu\varepsilon_x$，$p_{yy}=-p+2\mu\varepsilon_y$，$\tau_{xy}=2\mu\varepsilon_{xy}$，得
 $$p_{xx}=-p+2\mu k,\qquad p_{yy}=-p-2\mu k,\qquad p_{zz}=-p,\qquad \tau_{xy}=\tau_{xz}=\tau_{yz}=0.$$
-即 $x,y$ 方向为主方向，无切应力；$x$ 向拉伸、$y$ 向压缩，法向应力差 $p_{xx}-p_{yy}=4\mu k$。这是纯拉伸（平面应变）型应力状态，驻点附近角域流的典型特征。
+即 $x,y$ 方向为主方向，无切应力；当 $k>0$ 时 $x$ 向拉伸、$y$ 向压缩（$k<0$ 时反之），法向应力差 $p_{xx}-p_{yy}=4\mu k$。这是纯拉伸（平面应变）型应力状态，驻点附近角域流的典型特征。
+
+注：原书附录此题答案符号与上式相反（$p_{xx}=-p-2\mu k$，$p_{yy}=-p+2\mu k$），与正文式 (B3.4.14) 及 $\varepsilon_x=k$、$\varepsilon_y=-k$ 不符，按推导应为上式。
 
 **答**：$p_{xx}=-p+2\mu k$，$p_{yy}=-p-2\mu k$，$p_{zz}=-p$，$\tau_{xy}=0$；主轴为 $x,y$ 轴，纯拉伸—压缩应力状态，无旋。
 
@@ -1719,7 +1738,9 @@ $$p_{xx}=-p+2\mu k,\qquad p_{yy}=-p-2\mu k,\qquad p_{zz}=-p,\qquad \tau_{xy}=\ta
 $$\varepsilon_x=\frac{\partial u}{\partial x}=0,\qquad \varepsilon_y=\frac{\partial v}{\partial y}=0,\qquad \varepsilon_{xy}=\frac12\left(\frac{\partial u}{\partial y}+\frac{\partial v}{\partial x}\right)=\frac12(k+k)=k,$$
 $\nabla\cdot\boldsymbol{v}=0$，$\omega_z=\frac12(k-k)=0$（无旋，但有角变形）。本构方程给出
 $$p_{xx}=-p+2\mu\varepsilon_x=-p,\qquad p_{yy}=-p,\qquad \tau_{xy}=2\mu\varepsilon_{xy}=2\mu k.$$
-应力张量为 $\begin{pmatrix}-p&2\mu k\\2\mu k&-p\end{pmatrix}$，主应力为 $-p\pm2\mu k$，主方向与 $x$ 轴成 $\pm45^\circ$：一方向受拉伸、一方向受压缩，与角域流的应力状态只差坐标旋转 $45^\circ$。
+应力张量为 $\begin{pmatrix}-p&2\mu k\\2\mu k&-p\end{pmatrix}$，主应力为 $-p+2\mu k$（主方向与 $x$ 轴成 $+45^\circ$，当 $k>0$ 时为拉伸方向）与 $-p-2\mu k$（主方向 $-45^\circ$，压缩方向），与角域流的应力状态只差坐标旋转 $45^\circ$。
+
+注：原书附录此题答案作 $p_{xx}=p_{yy}=0$、$\tau_{xy}=0$，与正文式 (B3.4.14) 不符（$\tau_{xy}=\mu(\partial u/\partial y+\partial v/\partial x)=2\mu k$），不采。
 
 **答**：$p_{xx}=p_{yy}=-p$，$\tau_{xy}=2\mu k$；主应力 $-p\pm2\mu k$，主方向为 $\pm45^\circ$，纯剪切应力状态。
 
@@ -1778,20 +1799,22 @@ $$\rho\frac{\mathrm{D}\boldsymbol{v}}{\mathrm{D}t}=\rho\boldsymbol{f}-\nabla p+\
 **解**：按图示坐标：$x$ 沿斜面向下，$y$ 垂直斜面向上，原点在下板；下板 $y=0$ 固定，上板 $y=b$ 以速度 $U$ 向斜上方（$-x$ 方向）运动。定常、充分发展层流设 $u=u(y)$，$v=0$，重力分量 $f_x=g\sin\theta$，$f_y=-g\cos\theta$。不可压缩 N-S 方程化为
 $$0=-\frac{\partial p}{\partial x}+\rho g\sin\theta+\mu\frac{\mathrm{d}^2u}{\mathrm{d}y^2},\qquad 0=-\frac{\partial p}{\partial y}-\rho g\cos\theta.$$
 
-(1) 由 $y$ 向方程得 $\partial p/\partial y=-\rho g\cos\theta$，即 $p=-\rho gy\cos\theta+C(x)$；代回 $x$ 向方程知 $\partial p/\partial x=C'(x)$ 必须为常数，其值由两端压强条件决定，题面未给出时不能由方程本身定出。图示层内流向斜下方，对应无外加沿程压强梯度、压强只随 $y$ 变化的情形 $\partial p/\partial x=0$，以下按此求解（另一常见端部条件见注）。
+(1) 由 $y$ 向方程得 $\partial p/\partial y=-\rho g\cos\theta$，即 $p=-\rho gy\cos\theta+C(x)$；代回 $x$ 向方程知 $\partial p/\partial x=C'(x)$ 必须为常数，记为 $C$。$C$ 由两端压强条件决定，题面未给出，故压强梯度的一般规律是
+$$\frac{\partial p}{\partial y}=-\rho g\cos\theta,\qquad \frac{\partial p}{\partial x}=C\ (\text{常数}).$$
 
-(2) 此时 $\mu\,\mathrm{d}^2u/\mathrm{d}y^2=-\rho g\sin\theta$，积分两次并用无滑移条件 $u(0)=0$、$u(b)=-U$，得重力抛物线流与库埃特流的叠加
-$$u(y)=\frac{\rho g\sin\theta}{2\mu}(by-y^2)-\frac{U}{b}y.$$
+(2) 此时 $\mu\,\mathrm{d}^2u/\mathrm{d}y^2=C-\rho g\sin\theta$，积分两次并用无滑移条件 $u(0)=0$、$u(b)=-U$，得通式
+$$u(y)=-\frac{U}{b}y+\frac{C-\rho g\sin\theta}{2\mu}(y^2-by).$$
+两类标准端部条件：无外加沿程压强梯度 $C=0$ 时，$u=\dfrac{\rho g\sin\theta}{2\mu}(by-y^2)-\dfrac{U}{b}y$，为重力抛物线流与库埃特流的叠加，图示层内斜下方流向箭头对应此情形（重力项占优时）；两端与静水连通 $C=\rho g\sin\theta$ 时，重力沿斜面分量恰被压强梯度平衡，$u=-Uy/b$ 为纯库埃特线性分布。
 
-(3) 速度剖面如图所示。讨论：第一项恒 $\ge0$（重力驱动斜下流，$\theta=0$ 时消失，退化为简单库埃特流 $u=-Uy/b$），第二项恒 $\le0$（上板拖动斜上流），两者竞争。极值点 $y^*=b/2-\mu U/(\rho gb\sin\theta)$：当 $U<\rho gb^2\sin\theta/(2\mu)$ 时 $y^*>0$，下层出现斜下方流动、上层斜上方流动，层内有 $u=0$ 的分界位置；$U$ 更大时 $u$ 单调减小、全层斜上方。单宽流量 $q=\rho g\sin\theta\,b^3/(12\mu)-Ub/2$，其符号决定净流量方向。
+(3) 速度剖面如图所示（取 $C=0$ 且参数比 $\rho gb^2\sin\theta/(2\mu)=2U$ 作例）。讨论（$C=0$）：第一项恒 $\ge0$（重力驱动斜下流，$\theta=0$ 时消失，退化为简单库埃特流 $u=-Uy/b$），第二项恒 $\le0$（上板拖动斜上流），两者竞争。极值点 $y^*=b/2-\mu U/(\rho gb\sin\theta)$：当 $U<\rho gb^2\sin\theta/(2\mu)$ 时 $y^*>0$，下层出现斜下方流动、上层斜上方流动，层内 $u=0$ 的分界位置为 $y=b-2\mu U/(\rho gb\sin\theta)$；$U$ 更大时 $u$ 单调减小、全层斜上方。单宽流量 $q=\rho g\sin\theta\,b^3/(12\mu)-Ub/2$，其符号决定净流量方向。$C$ 增大（沿程压强沿 $x$ 增大）使剖面整体向斜上方偏移，$C=\rho g\sin\theta$ 时抛物线项消失。
 
-<svg width="420" height="215" viewBox="0 0 420 215" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="215" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><line x1="90" y1="20" x2="300" y2="20"/><line x1="90" y1="175" x2="300" y2="175"/><line x1="210" y1="15" x2="210" y2="185" stroke-dasharray="4 3"/><polyline points="210,175 215,167 220,160 223,152 224,144 225,136 224,128 223,121 220,113 215,105 210,98 203,90 196,82 187,74 176,66 165,59 152,51 139,43 124,36 107,28 90,20"/></g><text x="305" y="25" font-size="13">上板 y=b, u=−U</text><text x="305" y="180" font-size="13">下板 y=0, u=0</text><text x="215" y="200" font-size="13">u=0</text><text x="245" y="145" font-size="13">u&gt;0 斜下方</text><text x="105" y="70" font-size="13">u&lt;0 斜上方</text><text x="90" y="212" font-size="12">例: ρgb²sinθ/(2μ)=2U 时的剖面 u/U=y/b−2(y/b)²</text></svg>
+<svg width="420" height="215" viewBox="0 0 420 215" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="215" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><line x1="90" y1="20" x2="300" y2="20"/><line x1="90" y1="175" x2="300" y2="175"/><line x1="210" y1="15" x2="210" y2="185" stroke-dasharray="4 3"/><polyline points="210,175 215,167 220,160 223,152 224,144 225,136 224,128 223,121 220,113 215,105 210,98 203,90 196,82 187,74 176,66 165,59 152,51 139,43 124,36 107,28 90,20"/></g><text x="305" y="25" font-size="13">上板 y=b, u=−U</text><text x="305" y="180" font-size="13">下板 y=0, u=0</text><text x="215" y="200" font-size="13">u=0</text><text x="245" y="145" font-size="13">u&gt;0 斜下方</text><text x="105" y="70" font-size="13">u&lt;0 斜上方</text><text x="90" y="212" font-size="12">例: C=0 且 ρgb²sinθ/(2μ)=2U 时 u/U=y/b−2(y/b)²</text></svg>
 
-图 BP3.6.1 速度剖面（取参数比 $\rho gb^2\sin\theta/(2\mu)=2U$ 作例）：下层重力驱动斜下方、上层上板拖动斜上方，$y=b/2$ 处 $u=0$。
+图 BP3.6.1 速度剖面（$C=0$、参数比 $\rho gb^2\sin\theta/(2\mu)=2U$ 作例）：下层重力驱动斜下方、上层上板拖动斜上方，$y=b/2$ 处 $u=0$。
 
-注：若两端与静水连通（静水压强分布），则 $\partial p/\partial x=\rho g\sin\theta$、$\partial p/\partial y=-\rho g\cos\theta$，此时重力沿斜面分量恰被压强梯度平衡，$u=-Uy/b$ 为纯库埃特线性分布。书后答案所给 $\partial p/\partial x=\rho g\sin\theta$ 与 $u=\frac{\rho g\sin\theta}{2\mu}(y^2-by)$ 不能同时成立：后者代入 $x$ 向方程余 $\rho g\sin\theta\ne0$，且 $u(b)=0\ne-U$，不满足上板无滑移条件，应按上文推导为准。
+注：原书附录答案即上述通式（$\partial p/\partial x=C$），但其第一项印作 $-U/b$，量纲不符，应为 $-Uy/b$。
 
-**答**：(1) $\partial p/\partial y=-\rho g\cos\theta$，$\partial p/\partial x=$ 常数（由两端条件定；无外加沿程压强梯度时为 $0$，静水连通时为 $\rho g\sin\theta$）；(2) 无外加压强梯度时 $u=\dfrac{\rho g\sin\theta}{2\mu}(by-y^2)-\dfrac{U}{b}y$（静水连通时 $u=-Uy/b$）；(3) 剖面如图所示，重力下行流与上板拖动上行流竞争。
+**答**：(1) $\partial p/\partial y=-\rho g\cos\theta$，$\partial p/\partial x=C$（常数，由两端压强条件定）；(2) $u=-\dfrac{U}{b}y+\dfrac{C-\rho g\sin\theta}{2\mu}(y^2-by)$（$C=0$ 时 $u=\dfrac{\rho g\sin\theta}{2\mu}(by-y^2)-\dfrac{U}{b}y$；$C=\rho g\sin\theta$ 时 $u=-Uy/b$）；(3) 剖面如图所示，重力下行流与上板拖动上行流竞争。
 
 ### BP3.6.2
 
@@ -1838,11 +1861,11 @@ $$u(y,t)=U\exp\left(-y\sqrt{\frac{\omega}{2\nu}}\right)\cos\left(\omega t-y\sqrt
 
 (a) 左竖壁 $AB$：$A$ 在自由液面，$p_g=0$；$B$ 淹深最大，$p_g=\rho gH_B$，分布为三角形。右斜壁 $A'B'$：$A'$ 已有淹深 $h_{A'}>0$，$p_g=\rho gh_{A'}$；$B'$ 更深，$p_g=\rho gh_{B'}$；沿斜壁随淹深线性变化，分布为梯形（三角形截去顶部），分布线与斜壁不平行、线段垂直于斜壁。
 
-(b) 斜隔板 $AB$ 两侧水位不同，须分别画两侧分布。左侧水位高：$A$ 点淹深小、压强小，沿板向下线性增大到 $B$ 点最大，左侧分布为梯形。右侧水位低：右面在右侧水位以上与大气接触，计示压强为零；自右侧水位高程起向下线性增大到 $B$ 点，右侧分布为三角形。由此净压强（左侧减右侧）自 $A$ 向下先线性增大，至右侧水位高程后两侧斜率相同、净压强保持常数直至 $B$，净分布为折线（斜线段加等值段）。
+(b) 斜隔板 $AB$ 两侧水位不同，须分别画两侧分布。左侧水位高：$A$ 点在左侧水面下不远，淹深小、压强小（非零），沿板向下线性增大到 $B$ 点最大，左侧分布为梯形。右侧水位低：右面在右侧水位以上与大气接触，计示压强为零；自右侧水位与隔板的交点起向下线性增大到 $B$ 点，右侧分布为三角形。由此净压强（左侧减右侧）自 $A$ 向下先线性增大，至右侧水位高程后两侧斜率相同、净压强保持常数直至 $B$，净分布为折线（斜线段加等值段）。
 
 (c) 上下曲壁：压强只取决于高程。顶壁 $AB$ 中部隆起最高、淹深最小，压强最小，两端较低处压强较大，分布线中部向壁面内凹；底壁 $A'B'$ 中部下凹最低、淹深最大，压强最大，分布线中部向外凸。分布线与壁面之间的距离即当地计示压强的大小。
 
-<svg width="420" height="210" viewBox="0 0 420 210" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="210" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><path d="M25 30 V150 H85 L115 100 V30"/><path d="M25 30 L75 150 L25 150"/><path d="M115 100 L145 88 L100 138 L85 150"/></g><text x="12" y="28" font-size="13">A</text><text x="12" y="165" font-size="13">B</text><text x="118" y="98" font-size="13">A′</text><text x="88" y="165" font-size="13">B′</text><text x="35" y="195" font-size="13">(a) 三角/梯形</text><g stroke="black" fill="none" stroke-width="1.3"><path d="M175 30 V150 H300"/><path d="M205 45 L255 150 H300"/><path d="M205 45 L235 52 L278 150"/><path d="M232 100 L262 100 L300 150"/></g><text x="192" y="42" font-size="13">A</text><text x="258" y="165" font-size="13">B</text><text x="180" y="195" font-size="13">(b) 隔板两侧</text><g stroke="black" fill="none" stroke-width="1.3"><path d="M325 45 H345 Q370 22 395 45 H412"/><path d="M325 145 H345 Q370 168 395 145 H412"/><path d="M325 62 H345 Q370 40 395 62 H412" stroke-dasharray="4 3"/><path d="M325 128 H345 Q370 150 395 128 H412" stroke-dasharray="4 3"/></g><text x="322" y="40" font-size="13">A</text><text x="402" y="40" font-size="13">B</text><text x="322" y="162" font-size="13">A′</text><text x="402" y="162" font-size="13">B′</text><text x="340" y="195" font-size="13">(c) 曲壁</text></svg>
+<svg width="420" height="225" viewBox="0 0 420 225" xmlns="http://www.w3.org/2000/svg"><rect width="420" height="225" fill="white"/><g stroke="black" fill="none" stroke-width="1.3"><path d="M35 30 V160 H85 V140 L115 95 V30"/><line x1="35" y1="30" x2="115" y2="30" stroke-width="0.8"/><path d="M35 30 L75 160 L35 160" stroke-dasharray="4 3"/><path d="M115 95 L128 104 L109 151 L85 140" stroke-dasharray="4 3"/></g><text x="20" y="28" font-size="13">A</text><text x="20" y="165" font-size="13">B</text><text x="118" y="92" font-size="13">A′</text><text x="88" y="138" font-size="13">B′</text><text x="42" y="195" font-size="13">(a) 三角/梯形</text><g stroke="black" fill="none" stroke-width="1.3"><path d="M155 35 V160 H285 V85"/><line x1="155" y1="35" x2="198" y2="35" stroke-width="0.8"/><line x1="211" y1="85" x2="285" y2="85" stroke-width="0.8"/><line x1="195" y1="42" x2="245" y2="160" stroke-width="2.2"/><path d="M195 50 L192 52 L225 169 L245 160" stroke-dasharray="4 3"/><path d="M211 85 L257 154 L245 160" stroke-dasharray="4 3"/></g><text x="183" y="48" font-size="13">A</text><text x="248" y="175" font-size="13">B</text><text x="172" y="195" font-size="13">(b) 隔板两侧</text><g stroke="black" fill="none" stroke-width="1.3"><path d="M305 55 H322 Q357 32 392 55 H410 V155 H392 Q357 178 322 155 H305 Z"/><path d="M305 71 H322 Q357 41 392 71 H410" stroke-dasharray="4 3"/><path d="M305 135 H322 Q357 146 392 135 H410" stroke-dasharray="4 3"/></g><text x="330" y="40" font-size="13">A</text><text x="393" y="48" font-size="13">B</text><text x="308" y="172" font-size="13">A′</text><text x="393" y="172" font-size="13">B′</text><text x="332" y="195" font-size="13">(c) 曲壁</text></svg>
 
 图 BP3.7.1 压强分布示意：(a) 竖壁三角形、斜壁梯形；(b) 隔板左梯形、右三角形（右侧水位以上计示为零）；(c) 曲壁分布随高程变化（虚线为分布线）。
 
@@ -1856,6 +1879,8 @@ $$u(y,t)=U\exp\left(-y\sqrt{\frac{\omega}{2\nu}}\right)\cos\left(\omega t-y\sqrt
 $$p_g=\rho gh=1000\times9.81\times5=49050\ \mathrm{Pa}\approx49.1\ \mathrm{kPa},$$
 绝对压强
 $$p_{ab}=p_a+p_g=101.325+49.05\approx150.4\ \mathrm{kPa}.$$
+
+注：原书附录答案 $p_{ab}=179.78\ \mathrm{kPa}$、$p_g=78.48\ \mathrm{kPa}$ 对应水深 $8\ \mathrm{m}$，与本题 $5\ \mathrm{m}$ 不符，按推导应为下式。
 
 **答**：表压强 $p_g\approx49.1\ \mathrm{kPa}$，绝对压强 $p_{ab}\approx150.4\ \mathrm{kPa}$。
 
@@ -1873,6 +1898,8 @@ $$p_0(\mathrm{ab})=p_a+p_0(\mathrm{g})=101.325-4.91\approx96.4\ \mathrm{kPa}.$$
 $A$ 点高 $h_A=1.2\ \mathrm{m}$，淹深 $h_0-h_A=0.3\ \mathrm{m}$，
 $$p_A(\mathrm{g})=p_0(\mathrm{g})+\rho g(h_0-h_A)=-4.91+9.81\times0.3=-1.96\ \mathrm{kPa},$$
 负表压即真空，真空度 $p_A(\mathrm{v})=1.96\ \mathrm{kPa}$。
+
+注：原书附录答案作 $h_1=0.8\ \mathrm{m}$、$h_0=1.314\ \mathrm{m}$、$p_A=-1.92\ \mathrm{kPa}$，与本题所给 $h_0,h_1$ 及所求量不对应（系异版题答案），不采。
 
 **答**：$p_0(\mathrm{ab})\approx96.42\ \mathrm{kPa}$，$p_A(\mathrm{v})\approx1.96\ \mathrm{kPa}$，$p_B(\mathrm{g})\approx1.96\ \mathrm{kPa}$。
 
@@ -1916,15 +1943,15 @@ $$\Delta h = \left(1 - \frac{827\ \mathrm{kg/m}^3}{10^3\ \mathrm{kg/m}^3}\right)
 
 （2）**判断在左支管中加水后 $\Delta h$ 的变化**
 
-在等截面 U 形管中，只要第二种液体未从右支管顶端溢出，由于两种液体互不相混且不可压缩，在左支管中加水后，交界面 0-0 及其上方的第二种液体整体被向上顶起，但第二种液体的柱长 $h$ 及两液体密度 $\rho_1$、$\rho_2$ 均保持不变。由平衡关系 $\Delta h = \left(1 - \frac{\rho_2}{\rho_1}\right) h$ 可知，重新达到静力平衡时，左右两支管自由液面（以及交界面 0-0）同步升高相同高度，液面高度差 $\Delta h$ **保持不变**。
+只要右支管为等截面且第二种液体未从右支管顶端溢出，由于两种液体互不相混且不可压缩，在左支管中加水后，交界面 0-0 及其上方的第二种液体整体被向上顶起，但第二种液体的柱长 $h$ 及两液体密度 $\rho_1$、$\rho_2$ 均保持不变（左、右支管是否等径不影响此结论）。由平衡关系 $\Delta h = \left(1 - \frac{\rho_2}{\rho_1}\right) h$ 可知，重新达到静力平衡时，左右两支管自由液面（以及交界面 0-0）同步升高相同高度，液面高度差 $\Delta h$ **保持不变**。
 
-**答**：（1）左右自由液面的高度差 $\Delta h \approx 17.8\ \mathrm{mm}$（即 $0.0178\ \mathrm{m}$）；（2）在等径 U 形管且液体不溢出的条件下，向左支管加水后 $\Delta h$ 保持不变。
+**答**：（1）左右自由液面的高度差 $\Delta h \approx 17.8\ \mathrm{mm}$（即 $0.0178\ \mathrm{m}$）；（2）在右支管等截面且液体不溢出的条件下，向左支管加水后 $\Delta h$ 保持不变。
 
 注：与书后答案 $\rho_2=790\ \mathrm{kg/m^3}$ 不符（书后答案所给物理量为密度，系原书改题后未同步更新答案），按本题条件推导应为 $\Delta h \approx 17.8\ \mathrm{mm}$，且加水后 $\Delta h$ 不变。
 
 ### BP3.7.6
 
-**题**：一密封容器中装某种液体,侧壁 $A$ 点接一 U 形水银测压计,如图 BP3.7.3b 所示。设 $h_1 = 10\mathrm{cm}$,$\Delta h = 5\mathrm{cm}$,$p_A = 8\mathrm{kPa}$。试求容器中液体的密度 $\rho$。
+**题**：一密封容器中装某种液体,侧壁 $A$ 点接一 U 形水银测压计,如图 BP3.7.3b 所示。设 $h_1 = 10\mathrm{cm}$,$\Delta h = 5\mathrm{cm}$,$p_A = -8\ \mathrm{kPa}$。试求容器中液体的密度 $\rho$。
 
 **解**：（注：题中“图 BP3.7.3b”实指教材正文第 115 页例 B3.7.2 中的图 B3.7.3b，即测负压用 U 形水银测压计；核对原书第 136 页印刷题面，$A$ 点表压强为 $p_A = -8\ \mathrm{kPa}$，输入文本误漏负号。）
 
@@ -2076,7 +2103,7 @@ $$\Delta p = (13.6\times 10^3 - 10^3)\ \mathrm{kg/m}^3 \times 9.81\ \mathrm{m/s}
 
 ### BP3.7.10
 
-**题**：设图 BP3.7.9 中 $A$、$B$ 杯的直径为 $d_1 = 5\mathrm{cm}$,U 形管的直径为 $d_2 = 5\mathrm{mm}$。当压强差增大至 $\Delta p = p_1 - p_2 = 1300\mathrm{Pa}$ 后,$A$ 杯液面下降 $\Delta h$,$B$ 杯液面上升 $\Delta h$,如图 BP3.7.10 所示。试求 U 形管内液位差 $h_c$。
+**题**：设图 BP3.7.9 中 $A$、$B$ 杯的直径为 $d_1 = 5\mathrm{cm}$,U 形管的直径为 $d_2 = 5\mathrm{mm}$。当压强差增大至 $\Delta p = p_1 - p_2 = 1300\mathrm{Pa}$ 后,$A$ 杯液面下降 $\Delta h$,$B$ 杯液面上升 $\Delta h$,如图 BP3.7.10 所示。试求 U 形管内液位差 $h$。
 
 **解**：（注：核对原书第 136 页印刷题面及图 BP3.7.10，所求 U 形管内液位差符号为 $h$，输入文本 $h_c$ 系原书“$h$。”识别误差。）
 
@@ -2254,7 +2281,7 @@ $$\nabla\times\left(\frac{\partial\boldsymbol{v}}{\partial t}\right) = \nabla\ti
 $$\frac{\partial\boldsymbol{\Omega}}{\partial t} = \nu\nabla^2\boldsymbol{\Omega}$$
 该方程在数学形式上与热传导方程（扩散方程）完全相同，表明此时涡量以运动黏度 $\nu$ 为扩散系数在流场中作纯黏性扩散。证毕。
 
-**答**：在不可压缩牛顿流体（$\rho$、$\mu$ 为常数）、体积力有势（题面隐含条件）且迁移加速度 $(\boldsymbol{v}\cdot\nabla)\boldsymbol{v} = \boldsymbol{0}$ 的条件下，对简化后的 N-S 方程两边取旋度即可证得涡量满足热传导方程 $\dfrac{\partial\boldsymbol{\Omega}}{\partial t} = \nu\nabla^2\boldsymbol{\Omega}$。
+**答**：在不可压缩牛顿流体（$\rho$、$\mu$ 为常数）、迁移加速度 $(\boldsymbol{v}\cdot\nabla)\boldsymbol{v} = \boldsymbol{0}$ 且体积力有势（$\nabla\times\boldsymbol{f} = \boldsymbol{0}$，此条件题面未明写）的条件下，对简化后的 N-S 方程两边取旋度即可证得涡量满足热传导方程 $\dfrac{\partial\boldsymbol{\Omega}}{\partial t} = \nu\nabla^2\boldsymbol{\Omega}$；若无有势条件，右端须保留 $\nabla\times\boldsymbol{f}$ 项。
 
 ### BP3.9.1
 
@@ -3145,8 +3172,8 @@ $$H=\frac{V^2}{2g}=\frac{9.09^2}{2\times9.81}=4.22\ \mathrm{m}.$$
 （2）取 A 池水面与最高点 C 列伯努利方程，C 点高出水面 $h=2.5\ \mathrm{m}$、速度仍为 $V$：
 $$\frac{p_a}{\rho g}=\frac{p_3}{\rho g}+h+\frac{V^2}{2g},\qquad \frac{p_3-p_a}{\rho g}=-\left(h+\frac{V^2}{2g}\right)=-(2.5+4.22)=-6.72\ \mathrm{mH_2O},$$
 即 C 点为负压，计示压强 $p_3\approx-6.7\ \mathrm{mH_2O}$（约 $-65.9\ \mathrm{kPa}$）。
-（3）出口延伸至 B 池水面以下后，出口截面压强不再是大气压，而是 B 池水深处的静压。此时驱动流动的是 A、B 两池水面的高差：以 A 池水面与 B 池水面列伯努利方程，$V$ 由两水面高差决定，与出口淹没深度无关（出口位置只改变管内压强分布）。限制条件是：最高点 C 的绝对压强不得低于水的汽化压强，否则发生汽化断流，即计示压强水头 $-(h+V^2/(2g))$ 的绝对值须小于当地大气压水头（约 $10.3\ \mathrm{mH_2O}$，本题为 $6.72\ \mathrm{mH_2O}$，尚可）；且 $H$（或两水面高差）给定后流量即被决定，题给 $Q$ 与 $H$ 不能独立任意指定，须满足 $H=V^2/(2g)$。
-**答**：（1）$H\approx4.2\ \mathrm{m}$；（2）$p_3\approx-6.7\ \mathrm{mH_2O}$（计示）；（3）流量由 A、B 两水面高差决定，与出口淹没深度无关；C 点压强须高于汽化压强，且 $Q$ 与 $H$ 须满足伯努利关系，不能独立给定。
+（3）出口延伸至 B 池水面以下后，出口截面压强不再是大气压，而是 B 池水深处的静压。此时驱动流动的是 A、B 两池水面的高差 $\Delta z_{AB}$：以 A 池水面与 B 池水面列伯努利方程得 $\Delta z_{AB}=V^2/(2g)$，即流量由两水面高差决定，与出口淹没深度无关（出口位置只改变管内压强分布）；（1）中的 $H$ 此时应理解为两水面高差，而非 A 池水面至出口的距离。对已知条件的限制有二：其一，$Q$、$H$（或 $\Delta z_{AB}$）、$h$ 不能独立任意指定，须满足 $H=V^2/(2g)$ 且 $V=4Q/(\pi d^2)$；其二，最高点 C 的绝对压强不得低于水的汽化压强，否则汽化断流，即 $h+V^2/(2g)$ 须小于当地大气压水头减汽化压强水头（约 $10.3\ \mathrm{mH_2O}$ 量级，本题为 $6.72\ \mathrm{mH_2O}$，尚可）。
+**答**：（1）$H\approx4.2\ \mathrm{m}$；（2）$p_3\approx-6.7\ \mathrm{mH_2O}$（计示）；（3）流量由 A、B 两水面高差决定，与出口淹没深度无关；$Q$ 与 $H$ 须满足伯努利关系不能独立给定，且 C 点压强须高于汽化压强。
 
 ### BP4.3.6
 
@@ -3171,7 +3198,7 @@ $$\int_0^{V_2}\frac{\mathrm{d}V}{gh-V^2/2}=\frac{t}{l}\ \Longrightarrow\ V_2=\sq
 
 **解**：取容器内流体为控制体，坐标如图（$x$ 向右、$y$ 向上）。各口均为自由射流，截面压强为大气压，压强合力为零；定常流动动量方程为
 $$\sum\boldsymbol{F}=\sum_{\text{出}}\rho Q\boldsymbol{V}-\sum_{\text{入}}\rho Q\boldsymbol{V}.$$
-由图读出方向：$Q_1$ 竖直向下入流；$Q_3$ 与水平成 $60^\circ$ 向左上入流；$Q_2$ 与水平成 $45^\circ$ 向左下出流；$Q_4$ 与水平成 $30^\circ$ 向右上出流。取 $\rho=1000\ \mathrm{kg/m^3}$，流量换算为 $\mathrm{m^3/s}$。
+由图读出方向：$Q_1$ 竖直向下入流；$Q_3$ 与水平成 $60^\circ$ 向左上入流（图中 $60^\circ$ 为其与水平面的夹角）；$Q_2$ 与水平成 $45^\circ$ 向左下出流；$Q_4$ 向右上出流，图中 $60^\circ$ 为其与铅垂壁面的夹角，即与水平成 $30^\circ$。取 $\rho=1000\ \mathrm{kg/m^3}$，流量换算为 $\mathrm{m^3/s}$，并忽略容器及管内水重（题面未给）。
 $x$ 方向：
 $$F_x=\rho\left[-Q_2V_2\cos45^\circ+Q_4V_4\cos30^\circ-(-Q_3V_3\cos60^\circ)\right]$$
 $$=1000\times(-0.030\times19\times0.707+0.023\times37\times0.866+0.030\times29\times0.5)=769\ \mathrm{N}.$$
@@ -3183,15 +3210,15 @@ $$=1000\times(-0.403+0.426+0.920-0.754)=189\ \mathrm{N}.$$
 
 ### BP4.4.2
 
-**题**：图示为人腹主动脉示意图,血液从腹主动脉 1 流入左右髂总动 脉 2,3。已知血管直径为 $d_{1}=1.764\text{ cm}$,$d_{2}=1.18\text{ cm}$,$d_{3}=1.173\text{ cm}$;平均流量与流速为 $Q_{1}=5\text{ cm}^{3}/\text{s}$,$V_{1}=2\text{ cm/s}$;$Q_{2}=2.5\text{ cm}^{3}/\text{s}$,$V_{2}=2.3\text{ cm/s}$;$Q_{3}=2.6\text{ cm}^{3}/\text{s}$,$V_{3}=2.3\text{ cm/s}$;左右分叉 角为 $\alpha_{2}=28^{\circ}$,$\alpha_{3}=33^{\circ}$。试求血流对腹主动脉的冲击力(不考虑 压强影响),血液密度为 $\rho=1.055\text{ kg/m}^{3}$。
+**题**：图示为人腹主动脉示意图,血液从腹主动脉 1 流入左右髂总动 脉 2,3。已知血管直径为 $d_{1}=1.764\text{ cm}$,$d_{2}=1.18\text{ cm}$,$d_{3}=1.173\text{ cm}$;平均流量与流速为 $Q_{1}=5\text{ cm}^{3}/\text{s}$,$V_{1}=2\text{ cm/s}$;$Q_{2}=2.5\text{ cm}^{3}/\text{s}$,$V_{2}=2.3\text{ cm/s}$;$Q_{3}=2.6\text{ cm}^{3}/\text{s}$,$V_{3}=2.3\text{ cm/s}$;左右分叉 角为 $\alpha_{2}=28^{\circ}$,$\alpha_{3}=33^{\circ}$。试求血流对腹主动脉的冲击力(不考虑 压强影响),血液密度为 $\rho=1\,055\text{ kg/m}^{3}$。
 
 **解**：取分叉区血液为控制体，坐标如图（$x$ 向右、$y$ 向下，沿主流方向）。不计压强，定常动量方程 $\sum\boldsymbol{F}=\sum_{\text{出}}\rho Q\boldsymbol{V}-\sum_{\text{入}}\rho Q\boldsymbol{V}$。血液密度 $\rho=1055\ \mathrm{kg/m^3}$；流量、流速换算为 SI：$Q_1=5\times10^{-6}\ \mathrm{m^3/s}$、$V_1=0.020\ \mathrm{m/s}$，余类推。
 $x$ 方向（左右支管横向动量之差）：
 $$F_x=\rho\left(Q_3V_3\sin\alpha_3-Q_2V_2\sin\alpha_2\right)=1055\times(2.6\times2.3\sin33^\circ-2.5\times2.3\sin28^\circ)\times10^{-8}=5.9\times10^{-6}\ \mathrm{N}.$$
 $y$ 方向：
 $$F_y=\rho\left(Q_2V_2\cos\alpha_2+Q_3V_3\cos\alpha_3-Q_1V_1\right)=1055\times(2.5\times2.3\cos28^\circ+2.6\times2.3\cos33^\circ-5\times2)\times10^{-8}=9.7\times10^{-7}\ \mathrm{N}.$$
-此为血管壁对血液的作用力 $(F_x,F_y)=(+5.9\times10^{-6},\,+0.97\times10^{-6})\ \mathrm{N}$（$y$ 向下）；血液对血管壁的冲击力与之等大反向，为 $(-5.9\times10^{-6},\,-0.97\times10^{-6})\ \mathrm{N}$，其分量大小与书答 $5.9\times10^{-6}\ \mathrm{N}$、$0.97\times10^{-6}\ \mathrm{N}$ 一致。
-**答**：血流对腹主动脉壁的冲击力分量大小 $|F_x|\approx5.9\times10^{-6}\ \mathrm{N}$、$|F_y|\approx0.97\times10^{-6}\ \mathrm{N}$，方向与壁面对血液的作用力相反。
+此为血管壁对血液的作用力 $(F_x,F_y)=(+5.9\times10^{-6},\,+0.97\times10^{-6})\ \mathrm{N}$（按图 $x$ 向右、$y$ 向下，方向向右下，与图中 $F$ 箭头一致）；血液对血管壁的冲击力与之等大反向，为 $(-5.9\times10^{-6},\,-0.97\times10^{-6})\ \mathrm{N}$，即向左、向上（逆主流方向）。注：书后答案记 $F_x=5.9\times10^{-6}\ \mathrm{N}$、$F_y=-0.97\times10^{-6}\ \mathrm{N}$，该组符号相当于取 $y$ 向上时壁面对血液的分量，与上式大小相同、约定不同。又题给 $Q_2+Q_3=5.1\ \mathrm{cm^3/s}\ne Q_1$，且由管径反算的流速与题给流速略有出入，系实测平均量近似；动量计算按题给 $Q$、$V$ 进行。
+**答**：按图坐标（$x$ 向右、$y$ 向下），血流对腹主动脉壁的冲击力为 $F_x\approx-5.9\times10^{-6}\ \mathrm{N}$、$F_y\approx-0.97\times10^{-6}\ \mathrm{N}$（向左、向上）；壁面对血液的作用力大小相同、方向向右下。
 
 ### BP4.4.3
 
@@ -3199,7 +3226,7 @@ $$F_y=\rho\left(Q_2V_2\cos\alpha_2+Q_3V_3\cos\alpha_3-Q_1V_1\right)=1055\times(2
 
 **解**：取弯管内水体为控制体，坐标如图（入口速度竖直向上、出口速度水平向右）。由连续性方程
 $$V_1=\frac{4Q}{\pi d_1^2}=\frac{4\times0.05}{\pi\times0.2^2}=1.59\ \mathrm{m/s},\qquad V_2=\frac{4Q}{\pi d_2^2}=\frac{4\times0.05}{\pi\times0.1^2}=6.37\ \mathrm{m/s}.$$
-入口、出口同高（忽略高差），列伯努利方程求出口压强（计示）：
+压强均取计示压强（弯管外侧大气压的净作用为零），忽略进出口高差及弯管与管内水重，列伯努利方程求出口压强（计示）：
 $$p_2=p_1+\frac{\rho}{2}\left(V_1^2-V_2^2\right)=7\times10^4+\frac{1000}{2}\left(1.59^2-6.37^2\right)=5.10\times10^4\ \mathrm{Pa}.$$
 设定常动量方程，壁面对流体的力为 $(F_x,F_y)$。$x$ 方向：出口压强力 $-p_2A_2$ 与 $F_x$ 之和等于 $x$ 向动量流出 $\rho QV_2$：
 $$F_x-p_2A_2=\rho QV_2,\qquad F_x=p_2\frac{\pi d_2^2}{4}+\rho QV_2=5.10\times10^4\times0.007854+1000\times0.05\times6.366=718.9\ \mathrm{N}.$$
@@ -3347,107 +3374,102 @@ $$\dot W_s=T_s\omega=5.09\times10^5\times471=2.40\times10^8\ \mathrm{W}.$$
 
 ### BP5.2.1
 
-**题**：高尔夫球在飞行时所受的阻力 $F_{D}$ 与球的直径 $d$、移动速度 $V$、旋转角速度 $\omega$、表面凹坑的直径 $\delta$、空气的密度 $\rho$ 和黏度 $\mu$ 有关。试用量纲分析法确定 $F_{D}$ 与这些物理量的关系式。
+**题**：高尔夫球在空气中旋转时受到的力矩 $M$ 与球的直径 $D$、移动速度 $V$、旋转角速度 $\omega$、表面凹坑的直径 $d$、空气的密度 $\rho$ 和黏度 $\mu$ 有关。试用量纲分析法确定 $M$ 与这些物理量的关系式。
 
-**解**：物理量共 7 个：$F_D\,[MLT^{-2}]$、$d\,[L]$、$V\,[LT^{-1}]$、$\omega\,[T^{-1}]$、$\delta\,[L]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$。基本量纲为 $M,L,T$ 共 3 个，由 $\Pi$ 定理可组成 $7-3=4$ 个无量纲数。取 $\rho,V,d$ 为基本量，逐一与其余量组合：
-$$\Pi_1=\frac{F_D}{\rho V^2d^2},\qquad \Pi_2=\frac{\omega d}{V},\qquad \Pi_3=\frac{\delta}{d},\qquad \Pi_4=\frac{\mu}{\rho Vd}=\frac{1}{Re}.$$
-于是 $\Pi_1=f(\Pi_2,\Pi_3,\Pi_4)$，即阻力关系式为
-$$F_D=\rho V^2d^2\,f\!\left(\frac{\omega d}{V},\frac{\delta}{d},Re\right).$$
-其中 $\omega d/V$ 为旋转参数（斯托劳哈尔型），$\delta/d$ 为表面粗糙（凹坑）相对尺寸，$Re=\rho Vd/\mu$ 为雷诺数。
-**答**：$\dfrac{F_D}{\rho V^2d^2}=f\!\left(\dfrac{\omega d}{V},\dfrac{\delta}{d},Re\right)$。
+**解**：物理量共 7 个：力矩 $M\,[ML^2T^{-2}]$、球直径 $D\,[L]$、移动速度 $V\,[LT^{-1}]$、旋转角速度 $\omega\,[T^{-1}]$、凹坑直径 $d\,[L]$、空气密度 $\rho\,[ML^{-3}]$、黏度 $\mu\,[ML^{-1}T^{-1}]$。基本量纲为 $M,L,T$ 共 3 个，由 $\Pi$ 定理可组成 $7-3=4$ 个无量纲数。取 $\rho,V,D$ 为基本量，逐一与其余量组合（由量纲齐次定指数）：
+$$\Pi_1=\frac{M}{\rho V^2D^3},\qquad \Pi_2=\frac{\mu}{\rho VD}=\frac{1}{Re},\qquad \Pi_3=\frac{\omega D}{V},\qquad \Pi_4=\frac{d}{D}.$$
+其中 $Re=\rho VD/\mu$ 为雷诺数，$\omega D/V$ 为旋转参数，$d/D$ 为凹坑相对直径。由 $\Pi$ 定理 $\Pi_1=f(\Pi_2,\Pi_3,\Pi_4)$，得力矩关系式
+$$M=\rho V^2D^3\,f\!\left(\frac{\mu}{\rho VD},\frac{\omega D}{V},\frac{d}{D}\right).$$
+**答**：$M=\rho V^2D^3f\!\left(\dfrac{\mu}{\rho VD},\dfrac{\omega D}{V},\dfrac{d}{D}\right)$。
 
 ### BP5.2.2
 
-**题**：一股直径为 $D$、速度为 $V$ 的液体束从喷雾器小孔中喷射出后在空气中破碎成许多小液滴。设液滴的直径 $d$ 除了与 $D,V$ 有关外，还与流体密度 $\rho$、黏度 $\mu$ 和表面张力系数 $\sigma$ 有关。取 $\rho,V,D$ 为基本量，推导液滴直径 $d$ 与其他物理量的关系式。
+**题**：一股直径为 $D$、速度为 $V$ 的液体束从喷雾器小孔中喷射出后在空气中破碎成许多小液滴。设液滴的直径 $d$ 除了与 $D,V$ 有关外，还与流体密度 $\rho$、黏度 $\mu$ 和表面张力系数 $\sigma$ 有关，试选择 $\rho,V,D$ 为基本量，推导液滴直径 $d$ 与其他物理量的关系式。
 
-**解**：物理量共 6 个：$d\,[L]$、$D\,[L]$、$V\,[LT^{-1}]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$、$\sigma\,[MT^{-2}]$。基本量纲 3 个，可组成 $6-3=3$ 个 $\Pi$ 数。按题意取 $\rho,V,D$ 为基本量：
+**解**：物理量共 6 个：液滴直径 $d\,[L]$、液体束直径 $D\,[L]$、速度 $V\,[LT^{-1}]$、密度 $\rho\,[ML^{-3}]$、黏度 $\mu\,[ML^{-1}T^{-1}]$、表面张力系数 $\sigma\,[MT^{-2}]$。基本量纲 3 个，可组成 $6-3=3$ 个 $\Pi$ 数。按题意取 $\rho,V,D$ 为基本量：
 $$\Pi_1=\frac{d}{D},\qquad \Pi_2=\frac{\mu}{\rho VD}=\frac{1}{Re},\qquad \Pi_3=\frac{\sigma}{\rho V^2D}=\frac{1}{We},$$
 其中 $Re=\rho VD/\mu$ 为雷诺数，$We=\rho V^2D/\sigma$ 为韦伯数（惯性力与表面张力之比）。由 $\Pi$ 定理 $\Pi_1=f(\Pi_2,\Pi_3)$，得液滴直径关系式
-$$\frac{d}{D}=f(Re,We),\qquad d=D\,f\!\left(\frac{\rho VD}{\mu},\frac{\rho V^2D}{\sigma}\right).$$
-**答**：$\dfrac{d}{D}=f(Re,We)$，即液滴相对直径由雷诺数与韦伯数决定。
+$$d=D\,f\!\left(\frac{\mu}{\rho VD},\frac{\sigma}{\rho V^2D}\right),\qquad\text{即}\quad \frac{d}{D}=f(Re,We).$$
+**答**：$d=Df\!\left(\dfrac{\mu}{\rho VD},\dfrac{\sigma}{\rho V^2D}\right)$，即液滴相对直径由雷诺数与韦伯数决定。
 
 ### BP5.2.3
 
-**题**：圆盘黏度计由下方固定圆盘和上方靠得很近的旋转圆盘组成，中间充满被测流体。旋转圆盘受到的流体作用力矩 $M$ 与圆盘直径 $d$、圆盘间距 $h$、旋转角速度 $\omega$ 及流体密度 $\rho$、黏度 $\mu$ 有关。试用量纲分析法推导力矩 $M$ 与其他物理量的关系式。
+**题**：圆盘黏度计由下方固定圆盘和上方靠得很近的旋转圆盘组成，中间充满被测流体。旋转圆盘受到的流体作用力矩 $M$ 与圆盘半径 $R$、两盘的间隙 $h$、空气黏度 $\mu$ 和旋转角速度 $\omega$ 有关。试用量纲分析法求 $M$ 与其他物理量的关系式。
 
-**解**：物理量共 6 个：$M\,[ML^2T^{-2}]$、$d\,[L]$、$h\,[L]$、$\omega\,[T^{-1}]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$。基本量纲 3 个，可组成 3 个 $\Pi$ 数。取 $\rho,\omega,d$ 为基本量：
-$$\Pi_1=\frac{M}{\rho\omega^2d^5},\qquad \Pi_2=\frac{h}{d},\qquad \Pi_3=\frac{\mu}{\rho\omega d^2}=\frac{1}{Re_\omega},$$
-其中 $Re_\omega=\rho\omega d^2/\mu$ 为旋转雷诺数。由 $\Pi$ 定理得力矩关系式
-$$M=\rho\omega^2d^5\,f\!\left(\frac{h}{d},Re_\omega\right).$$
-**答**：$\dfrac{M}{\rho\omega^2d^5}=f\!\left(\dfrac{h}{d},\dfrac{\rho\omega d^2}{\mu}\right)$。
+**解**：物理量共 5 个：力矩 $M\,[ML^2T^{-2}]$、圆盘半径 $R\,[L]$、两盘间隙 $h\,[L]$、黏度 $\mu\,[ML^{-1}T^{-1}]$、旋转角速度 $\omega\,[T^{-1}]$。基本量纲为 $M,L,T$ 共 3 个，可组成 $5-3=2$ 个 $\Pi$ 数。取 $\mu,\omega,R$ 为基本量：
+$$\Pi_1=\frac{M}{\mu\omega R^3},\qquad \Pi_2=\frac{h}{R}.$$
+（验算：$\mu\omega R^3$ 的量纲为 $(ML^{-1}T^{-1})(T^{-1})(L^3)=ML^2T^{-2}$，与力矩相同。）由 $\Pi$ 定理 $\Pi_1=f(\Pi_2)$，得力矩关系式
+$$M=\mu\omega R^3f\!\left(\frac{h}{R}\right).$$
+**答**：$M=\mu\omega R^3f\!\left(\dfrac{h}{R}\right)$。
 
 ### BP5.2.4
 
-**题**：设在某流动过程中，流体密度 $\rho$、特征速度 $V$、特征长度 $l$ 为基本量，重力加速度 $g$、压强差 $\Delta p$、表面张力系数 $\sigma$ 和流体黏度 $\mu$ 为导出量。试写出由这些物理量组成的无量纲 $\Pi$ 数表达式。
+**题**：用气体喷管垂直向上吹一圆球，圆球以一定高度悬浮在空中。圆球中心与喷管口的垂直距离 $h$ 与喷管口气流柱的直径 $d$、气流的速度 $V$、球的直径 $D$、重量 $W$、气体的密度 $\rho$ 和黏度 $\mu$ 有关。用量纲分析法推导 $h$ 与其他物理量的关系式。
 
-**解**：基本量为 $\rho\,[ML^{-3}]$、$V\,[LT^{-1}]$、$l\,[L]$，导出量逐一与基本量组合成无量纲数：
-$$g\,[LT^{-2}]:\quad \Pi_1=\frac{gl}{V^2}=\frac{1}{Fr^2};\qquad \Delta p\,[ML^{-1}T^{-2}]:\quad \Pi_2=\frac{\Delta p}{\rho V^2};$$
-$$\sigma\,[MT^{-2}]:\quad \Pi_3=\frac{\sigma}{\rho V^2l}=\frac{1}{We};\qquad \mu\,[ML^{-1}T^{-1}]:\quad \Pi_4=\frac{\mu}{\rho Vl}=\frac{1}{Re}.$$
-其中 $Fr=V/\sqrt{gl}$ 为弗劳德数，$We=\rho V^2l/\sigma$ 为韦伯数，$Re=\rho Vl/\mu$ 为雷诺数，$\Pi_2$ 为欧拉数（压强系数）量级。
-**答**：$\Pi_1=\dfrac{gl}{V^2}$，$\Pi_2=\dfrac{\Delta p}{\rho V^2}$，$\Pi_3=\dfrac{\sigma}{\rho V^2l}$，$\Pi_4=\dfrac{\mu}{\rho Vl}$。
+**解**：物理量共 7 个：悬浮高度 $h\,[L]$、喷管口气流柱直径 $d\,[L]$、气流速度 $V\,[LT^{-1}]$、球直径 $D\,[L]$、球重量 $W\,[MLT^{-2}]$、气体密度 $\rho\,[ML^{-3}]$、黏度 $\mu\,[ML^{-1}T^{-1}]$。基本量纲 3 个，可组成 $7-3=4$ 个 $\Pi$ 数。取 $\rho,V,d$ 为基本量：
+$$\Pi_1=\frac{h}{d},\qquad \Pi_2=\frac{W}{\rho V^2d^2},\qquad \Pi_3=\frac{\mu}{\rho Vd}=\frac{1}{Re},\qquad \Pi_4=\frac{D}{d}.$$
+其中 $\Pi_2$ 为球重与气流动压乘面积之比，$Re=\rho Vd/\mu$。由 $\Pi$ 定理 $\Pi_1=f(\Pi_2,\Pi_3,\Pi_4)$，得悬浮高度关系式
+$$h=d\,f\!\left(\frac{W}{\rho V^2d^2},\frac{\mu}{\rho Vd},\frac{D}{d}\right).$$
+**答**：$h=df\!\left(\dfrac{W}{\rho V^2d^2},\dfrac{\mu}{\rho Vd},\dfrac{D}{d}\right)$。
 
 ### BP5.2.5
 
-**题**：烘箱风扇工作时传输的热流量 $\dot{Q}$ 与气体的定压比热容 $c_{p}$、温度差 $\Delta T$、风扇叶片的直径 $d$、气流的绝对速度 $V$、密度 $\rho$ 和黏度 $\mu$ 有关。用量纲分析法推导 $\dot{Q}$ 与其他物理量的关系式。
+**题**：烘箱风扇工作时传输的热流量 $\dot Q$ 与气体的定压比热容 $c_p$、温度 $T$、风扇叶片的直径 $d$、气流的速度 $V$、密度 $\rho$ 和黏度 $\mu$ 有关。用量纲分析法推导 $\dot Q$ 与其他物理量的关系式。
 
-**解**：物理量共 7 个：$\dot Q\,[ML^2T^{-3}]$、$c_p\,[L^2T^{-2}\Theta^{-1}]$、$\Delta T\,[\Theta]$、$d\,[L]$、$V\,[LT^{-1}]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$。基本量纲为 $M,L,T,\Theta$ 共 4 个，可组成 $7-4=3$ 个 $\Pi$ 数。取 $\rho,V,d,\Delta T$ 为基本量（注意 $c_p\Delta T$ 的量纲为 $L^2T^{-2}$，与 $V^2$ 相同）：
-$$\Pi_1=\frac{\dot Q}{\rho V^3d^2},\qquad \Pi_2=\frac{c_p\Delta T}{V^2},\qquad \Pi_3=\frac{\mu}{\rho Vd}=\frac{1}{Re}.$$
+**解**：物理量共 7 个：热流量 $\dot Q\,[ML^2T^{-3}]$、定压比热容 $c_p\,[L^2T^{-2}\Theta^{-1}]$、温度 $T\,[\Theta]$、叶片直径 $d\,[L]$、气流速度 $V\,[LT^{-1}]$、密度 $\rho\,[ML^{-3}]$、黏度 $\mu\,[ML^{-1}T^{-1}]$。基本量纲为 $M,L,T,\Theta$ 共 4 个，可组成 $7-4=3$ 个 $\Pi$ 数。取 $\rho,V,d,T$ 为基本量（注意 $c_pT$ 的量纲为 $L^2T^{-2}$，与 $V^2$ 相同）：
+$$\Pi_1=\frac{\dot Q}{\rho V^3d^2},\qquad \Pi_2=\frac{c_pT}{V^2},\qquad \Pi_3=\frac{\mu}{\rho Vd}=\frac{1}{Re}.$$
 由 $\Pi$ 定理得热流量关系式
-$$\dot Q=\rho V^3d^2\,f\!\left(\frac{c_p\Delta T}{V^2},Re\right),$$
-也可改写为 $\dfrac{\dot Q}{\rho Vd^2c_p\Delta T}=f_1\!\left(\dfrac{c_p\Delta T}{V^2},Re\right)$。
-**答**：$\dfrac{\dot Q}{\rho V^3d^2}=f\!\left(\dfrac{c_p\Delta T}{V^2},Re\right)$。
+$$\dot Q=\rho V^3d^2\,f\!\left(\frac{c_pT}{V^2},\frac{\mu}{\rho Vd}\right).$$
+**答**：$\dot Q=\rho V^3d^2f\!\left(\dfrac{c_pT}{V^2},\dfrac{\mu}{\rho Vd}\right)$。
 
 ### BP5.2.6
 
-**题**：直径为 $d$、密度为 $\rho_{s}$ 的固体颗粒在密度为 $\rho$、黏度为 $\mu$ 的液体中沉降，试用 $\Pi$ 定理推导沉降速度 $V$ 与这些物理量之间的关系式（选择 $\rho,g,d$ 为基本量）。
+**题**：直径为 $d$、密度为 $\rho_1$ 的固体颗粒在密度为 $\rho$、黏度为 $\mu$ 的液体中沉降，试用量纲分析法推导沉降速度 $V$ 与这些物理量之间的关系式（选择 $\rho,g,d$ 为基本量）。
 
-**解**：物理量共 6 个：$V\,[LT^{-1}]$、$d\,[L]$、$\rho_s\,[ML^{-3}]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$、$g\,[LT^{-2}]$。基本量纲 3 个，可组成 3 个 $\Pi$ 数。按题意取 $\rho,g,d$ 为基本量：
-$$\Pi_1=\frac{V}{\sqrt{gd}},\qquad \Pi_2=\frac{\rho_s}{\rho},\qquad \Pi_3=\frac{\mu}{\rho d\sqrt{gd}}.$$
+**解**：物理量共 6 个：沉降速度 $V\,[LT^{-1}]$、颗粒直径 $d\,[L]$、颗粒密度 $\rho_1\,[ML^{-3}]$、液体密度 $\rho\,[ML^{-3}]$、黏度 $\mu\,[ML^{-1}T^{-1}]$、重力加速度 $g\,[LT^{-2}]$。基本量纲 3 个，可组成 $6-3=3$ 个 $\Pi$ 数。按题意取 $\rho,g,d$ 为基本量：
+$$\Pi_1=\frac{V}{\sqrt{gd}},\qquad \Pi_2=\frac{\rho_1}{\rho},\qquad \Pi_3=\frac{\mu}{\rho d\sqrt{gd}}.$$
 由 $\Pi$ 定理 $\Pi_1=f(\Pi_2,\Pi_3)$，得沉降速度关系式
-$$V=\sqrt{gd}\;f\!\left(\frac{\rho_s}{\rho},\frac{\mu}{\rho d\sqrt{gd}}\right).$$
-其中 $\rho_s/\rho$ 为密度比，$\mu/(\rho d\sqrt{gd})$ 与以 $\sqrt{gd}$ 为特征速度的雷诺数互为倒数。
-**答**：$\dfrac{V}{\sqrt{gd}}=f\!\left(\dfrac{\rho_s}{\rho},\dfrac{\mu}{\rho d\sqrt{gd}}\right)$。
+$$V=\sqrt{gd}\;f\!\left(\frac{\rho_1}{\rho},\frac{\mu}{\rho d\sqrt{gd}}\right).$$
+其中 $\rho_1/\rho$ 为密度比，$\mu/(\rho d\sqrt{gd})$ 与以 $\sqrt{gd}$ 为特征速度的雷诺数互为倒数。
+**答**：$V=\sqrt{gd}\,f\!\left(\dfrac{\rho_1}{\rho},\dfrac{\mu}{\rho d\sqrt{gd}}\right)$。
 
 ### BP5.2.7
 
-**题**：设水波的传播速度 $c$ 与波长 $\lambda$、水深 $h$、流体密度 $\rho$、表面张力系数 $\sigma$ 和重力加速度 $g$ 有关。试用量纲分析法推导 $c$ 与相关物理量的关系式。
+**题**：深水自由表面的重力波的波速 $V$ 与水深 $h$、波长 $\lambda$、水的密度 $\rho$ 和重力加速度有关。试用量纲分析法推导 $V$ 与相关物理量的关系式。
 
-**解**：物理量共 6 个：$c\,[LT^{-1}]$、$\lambda\,[L]$、$h\,[L]$、$\rho\,[ML^{-3}]$、$\sigma\,[MT^{-2}]$、$g\,[LT^{-2}]$。基本量纲 3 个，可组成 3 个 $\Pi$ 数。取 $\rho,g,\lambda$ 为基本量：
-$$\Pi_1=\frac{c}{\sqrt{g\lambda}},\qquad \Pi_2=\frac{h}{\lambda},\qquad \Pi_3=\frac{\sigma}{\rho g\lambda^2}.$$
-由 $\Pi$ 定理得波速关系式
-$$c=\sqrt{g\lambda}\;f\!\left(\frac{h}{\lambda},\frac{\sigma}{\rho g\lambda^2}\right).$$
-其中 $h/\lambda$ 为相对水深，$\sigma/(\rho g\lambda^2)$ 反映表面张力与重力之比（毛细效应）；长波时后者可忽略，$c$ 只由 $\sqrt{g\lambda}$ 与 $h/\lambda$ 决定。
-**答**：$\dfrac{c}{\sqrt{g\lambda}}=f\!\left(\dfrac{h}{\lambda},\dfrac{\sigma}{\rho g\lambda^2}\right)$。
+**解**：物理量共 5 个：波速 $V\,[LT^{-1}]$、水深 $h\,[L]$、波长 $\lambda\,[L]$、水的密度 $\rho\,[ML^{-3}]$、重力加速度 $g\,[LT^{-2}]$。基本量纲为 $M,L,T$ 共 3 个，可组成 $5-3=2$ 个 $\Pi$ 数。取 $\rho,g,h$ 为基本量：
+$$\Pi_1=\frac{V}{\sqrt{gh}},\qquad \Pi_2=\frac{\lambda}{h}.$$
+密度 $\rho$ 是唯一含质量量纲 $M$ 的量，无法与其余量组成无量纲数，故不出现在关系式中（重力波波速与密度无关）。由 $\Pi$ 定理 $\Pi_1=f(\Pi_2)$，得波速关系式
+$$V=\sqrt{gh}\;f\!\left(\frac{\lambda}{h}\right).$$
+**答**：$V=\sqrt{gh}\,f\!\left(\dfrac{\lambda}{h}\right)$。
 
 ### BP5.2.8
 
-**题**：设钝体在可压缩黏性流体中定常运动时，所受到的阻力 $F_{D}$ 与特征长度 $l$、来流速度 $V$、流体密度 $\rho$、黏度 $\mu$ 和当地声速 $c$ 有关。(1) 试用 $\Pi$ 定理推导 $F_{D}$ 与其他物理量的关系式；(2) 若流体为不可压缩时相应的 $\Pi$ 数关系式将如何改变？
+**题**：设钝体在可压缩黏性流体中定常运动时，所受到的阻力 $F_D$ 与速度 $V$、钝体特征尺寸 $l$、流体的密度 $\rho$、黏度 $\mu$ 及弹性模量（考虑可压缩性）$E$ 有关。取 $\rho,V,l$ 为基本量，(1) 试用量纲分析法推导 $F_D$ 与其他物理量的关系式；(2) 若流体为不可压缩时相应的 $\Pi$ 数关系式将如何改变？
 
-**解**：（1）物理量共 6 个：$F_D\,[MLT^{-2}]$、$l\,[L]$、$V\,[LT^{-1}]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$、$c\,[LT^{-1}]$。基本量纲 3 个，可组成 3 个 $\Pi$ 数。取 $\rho,V,l$ 为基本量：
-$$\Pi_1=\frac{F_D}{\rho V^2l^2},\qquad \Pi_2=\frac{\mu}{\rho Vl}=\frac{1}{Re},\qquad \Pi_3=\frac{c}{V}=\frac{1}{Ma},$$
-其中 $Ma$ 为马赫数。由 $\Pi$ 定理得阻力关系式
-$$\frac{F_D}{\rho V^2l^2}=f(Re,Ma),\qquad\text{即阻力系数 }C_D=f(Re,Ma).$$
-（2）流体不可压缩时声速 $c\to\infty$、$Ma\to0$，压缩性效应消失，$\Pi_3$ 不再出现，关系式简化为
-$$\frac{F_D}{\rho V^2l^2}=f(Re),\qquad C_D=f(Re),$$
+**解**：（1）物理量共 6 个：阻力 $F_D\,[MLT^{-2}]$、速度 $V\,[LT^{-1}]$、特征尺寸 $l\,[L]$、密度 $\rho\,[ML^{-3}]$、黏度 $\mu\,[ML^{-1}T^{-1}]$、弹性模量 $E\,[ML^{-1}T^{-2}]$（量纲与压强相同）。基本量纲 3 个，可组成 $6-3=3$ 个 $\Pi$ 数。按题意取 $\rho,V,l$ 为基本量：
+$$\Pi_1=\frac{F_D}{\rho V^2l^2},\qquad \Pi_2=\frac{\mu}{\rho Vl}=\frac{1}{Re},\qquad \Pi_3=\frac{E}{\rho V^2}.$$
+其中 $\Pi_3$ 反映可压缩性：由声速 $c=\sqrt{E/\rho}$ 知 $\Pi_3=(c/V)^2=Ma^{-2}$。由 $\Pi$ 定理得阻力关系式
+$$F_D=\rho V^2l^2\,f\!\left(\frac{\mu}{\rho Vl},\frac{E}{\rho V^2}\right),\qquad\text{即阻力系数 }C_D=\frac{F_D}{\rho V^2l^2}=f(Re,Ma).$$
+（2）流体不可压缩时不再计入弹性模量 $E$（等价于 $E\to\infty$、$Ma\to0$），压缩性 $\Pi$ 数 $\Pi_3$ 消失，物理量减为 5 个、$\Pi$ 数减为 2 个，关系式简化为
+$$C_D=\Phi(Re),$$
 即阻力系数只由雷诺数决定（几何相似前提下）。
-**答**：（1）$C_D=\dfrac{F_D}{\rho V^2l^2}=f(Re,Ma)$；（2）不可压缩时 $C_D=f(Re)$。
+**答**：（1）$F_D=\rho V^2l^2f\!\left(\dfrac{\mu}{\rho Vl},\dfrac{E}{\rho V^2}\right)$；（2）不可压缩时 $C_D=\Phi(Re)$。
 
 ### BP5.2.9
 
-**题**：半无限长平板层流边界层的当地壁面切应力 $\tau_{w}$ 与从平板前缘算起的距离 $x$、来流速度 $U$、流体密度 $\rho$ 和黏度 $\mu$ 有关。试用 $\Pi$ 定理确定 $\tau_{w}$ 与相关物理量的关系式。
+**题**：半无限长平板层流边界层的当地壁面切应力 $\tau_w$ 与从平板前缘算起的距离 $x$、外部均流速度 $U$、流体的密度 $\rho$ 和黏度 $\mu$ 有关。试用量纲分析法确定 $\tau_w$ 与相关物理量的关系式。
 
-**解**：物理量共 5 个：$\tau_w\,[ML^{-1}T^{-2}]$、$x\,[L]$、$U\,[LT^{-1}]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$。基本量纲 3 个，可组成 $5-3=2$ 个 $\Pi$ 数。取 $\rho,U,x$ 为基本量：
+**解**：物理量共 5 个：$\tau_w\,[ML^{-1}T^{-2}]$、$x\,[L]$、$U\,[LT^{-1}]$、$\rho\,[ML^{-3}]$、$\mu\,[ML^{-1}T^{-1}]$。基本量纲 3 个（$M,L,T$），可组成 $5-3=2$ 个 $\Pi$ 数。取 $\rho,U,x$ 为基本量，对 $\tau_w$ 与 $\mu$ 分别作无量纲组合：
 $$\Pi_1=\frac{\tau_w}{\rho U^2},\qquad \Pi_2=\frac{\mu}{\rho Ux}=\frac{1}{Re_x},$$
 其中 $Re_x=\rho Ux/\mu$ 为以距前缘距离 $x$ 为特征长度的当地雷诺数。由 $\Pi$ 定理 $\Pi_1=f(\Pi_2)$，得
-$$\frac{\tau_w}{\rho U^2}=f(Re_x),\qquad \tau_w=\rho U^2f\!\left(\frac{\rho Ux}{\mu}\right).$$
+$$\tau_w=\rho U^2f\!\left(\frac{\mu}{\rho Ux}\right),\qquad \frac{\tau_w}{\rho U^2}=f(Re_x).$$
 （布拉休斯精确解进一步给出 $f(Re_x)=0.332\,Re_x^{-1/2}$，量纲分析本身只能确定函数形式。）
-**答**：$\dfrac{\tau_w}{\rho U^2}=f(Re_x)$，即当地壁面切应力系数只由当地雷诺数决定。
+**答**：$\tau_w=\rho U^2f\!\left(\dfrac{\mu}{\rho Ux}\right)$，即当地壁面切应力系数只由当地雷诺数 $Re_x$ 决定。
 
 ### BP5.2.10
 
-**题**：设不可压缩黏性流体沿平板流动时湍流边界层内时均速度 $\overline{u}$ 与离壁面的垂直距离 $y$、壁面上的切应力 $\tau_{w}$、流体密度 $\rho$ 和运动黏度 $\nu$ 有关。试用 $\Pi$ 定理将这些变量的关系式表达为如下形式：
-
-$$\frac{\overline{u}}{u_{*}}=f\left(\frac{yu_{*}}{\nu}\right),\quad u_{*}=\sqrt{\frac{\tau_{w}}{\rho}}$$
+**题**：设不可压缩黏性流体沿平板流动时湍流边界层内时均速度 $\overline u$ 与离壁面的垂直距离 $y$、壁面上的切应力 $\tau_w$、流体密度 $\rho$ 和运动黏度 $\nu$ 有关，试用量纲分析法将这些变量的关系式表达为如下形式：$\overline u/u_*=f(yu_*/\nu)$，式中 $u_*=\sqrt{\tau_w/\rho}$。
 
 **解**：物理量共 5 个：$\overline{u}\,[LT^{-1}]$、$y\,[L]$、$\tau_w\,[ML^{-1}T^{-2}]$、$\rho\,[ML^{-3}]$、$\nu\,[L^2T^{-1}]$。基本量纲 3 个，可组成 2 个 $\Pi$ 数。由 $\tau_w$ 与 $\rho$ 组合出具有速度量纲的摩擦速度
 $$u_*=\sqrt{\frac{\tau_w}{\rho}}.$$
@@ -3460,28 +3482,16 @@ $$\frac{\overline{u}}{u_*}=f\!\left(\frac{yu_*}{\nu}\right),\qquad u_*=\sqrt{\fr
 
 ### BP5.4.1
 
-**题**：试分别用方程分析法和物理法则分析法导出反映气体可压缩性的马赫数 $Ma$ 和反映表面张力效应的韦伯数 $We$。
+**题**：在气体动力学中热传递是重要物理过程。单位体积流体携带的热量在 $x$ 方向的迁移变化率可表为 $Q_c=\rho c_pu\,\dfrac{\partial T}{\partial x}$，传导热量为 $Q_\kappa=\kappa\,\dfrac{\partial^2T}{\partial x^2}$，$\kappa$ 为导热系数。试用物理法则法确定反映 $Q_c$ 和 $Q_\kappa$ 量级之比的相似准则数佩克莱数 $Pe$。
 
-**解**：（1）马赫数 $Ma$。方程分析法：可压缩流动连续性方程与状态方程联立，密度变化与压强变化由声速联系 $\mathrm{d}p=c^2\mathrm{d}\rho$，完全气体 $c=\sqrt{\gamma RT}$。将动量方程以特征量 $l,V,\rho$ 无量纲化，压强梯度项的系数化为 $\dfrac{1}{\rho V^2}\dfrac{\Delta p}{l}$ 量级，而 $\Delta p\sim\rho c^2(\Delta\rho/\rho)$，密度相对变化量级为 $V^2/c^2$。故反映可压缩性的准则数为
-$$Ma=\frac{V}{c}=\frac{V}{\sqrt{\gamma RT}}.$$
-物理法则法：惯性力量级为 $\rho V^2l^2$，气体弹性（压强）力量级为 $\rho c^2l^2$，两者之比为 $V^2/c^2=Ma^2$。$Ma\ll1$ 时密度变化可忽略，流动近似不可压缩。
-（2）韦伯数 $We$。方程分析法：自由面动力学边界条件中表面张力引起的压强跃变量级为 $\sigma\kappa\sim\sigma/l$（$\kappa\sim1/l$ 为曲率），与动压量级 $\rho V^2$ 相比，无量纲化后表面张力项系数为 $\sigma/(\rho V^2l)$。物理法则法：惯性力量级 $\rho V^2l^2$ 与表面张力量级 $\sigma l$ 之比为
-$$We=\frac{\rho V^2l}{\sigma}.$$
-$We\gg1$ 时表面张力效应可忽略，$We\sim1$ 时液滴破碎、毛细波等现象显著。
-**答**：$Ma=\dfrac{V}{\sqrt{\gamma RT}}$（惯性力与弹性力之比的平方根）；$We=\dfrac{\rho V^2l}{\sigma}$（惯性力与表面张力之比）。
-
-### BP5.4.2
-
-**题**：强制对流换热时对流换热量 $\dot{q}_{c}\propto\rho c_{p}u\Delta T$，传导热量 $\dot{q}_{k}\propto\kappa\Delta T/l$，$\kappa$ 为导热系数。试用量纲分析法（或物理法则法）确定反映 $\dot{q}_{c}$ 和 $\dot{q}_{k}$ 量级之比的相似准则数佩克莱数 $Pe$。
-
-**解**：对流换热量级 $\dot q_c\propto\rho c_pu\Delta T$（单位面积、单位时间由流体输运的热量），传导热量级 $\dot q_k\propto\kappa\Delta T/l$。两者量级之比为
-$$\frac{\dot q_c}{\dot q_k}\propto\frac{\rho c_pu\Delta T}{\kappa\Delta T/l}=\frac{\rho c_pul}{\kappa}.$$
-取特征速度 $u\sim V$，定义佩克莱数
-$$Pe=\frac{\rho c_pVl}{\kappa}=\frac{Vl}{a},\qquad a=\frac{\kappa}{\rho c_p}\ \text{为热扩散率},$$
-且 $Pe=Re\cdot Pr$。$Pe\gg1$ 时对流输热占优，$Pe\ll1$ 时导热占优。
+**解**：用物理法则法估计两种热量输运的量级。单位体积流体携带的热量在 $x$ 方向的迁移变化率为 $Q_c=\rho c_pu\,\dfrac{\partial T}{\partial x}$，传导热量为 $Q_\kappa=\kappa\dfrac{\partial^2T}{\partial x^2}$，$\kappa$ 为导热系数。取特征长度 $l$、特征速度 $V$、特征温差 $\Delta T$，则 $\partial T/\partial x\sim\Delta T/l$，$\partial^2T/\partial x^2\sim\Delta T/l^2$，两项量级分别为
+$$Q_c\sim\rho c_pV\frac{\Delta T}{l},\qquad Q_\kappa\sim\kappa\frac{\Delta T}{l^2}.$$
+两者量级之比为
+$$\frac{Q_c}{Q_\kappa}\sim\frac{\rho c_pV\Delta T/l}{\kappa\Delta T/l^2}=\frac{\rho c_pVl}{\kappa}.$$
+定义佩克莱数 $Pe=\dfrac{\rho c_pVl}{\kappa}=\dfrac{Vl}{a}$，其中 $a=\kappa/(\rho c_p)$ 为热扩散率，且 $Pe=Re\cdot Pr$。$Pe\gg1$ 时对流输热占优，$Pe\ll1$ 时导热占优。
 **答**：$Pe=\dfrac{\rho c_pVl}{\kappa}$。
 
-### BP5.4.3
+### BP5.4.2
 
 **题**：试用物理法则法推导描述牛顿黏性流体流动中压差力与黏性力量级之比的拉格朗日数 $La$。
 
@@ -3490,56 +3500,58 @@ $$La=\frac{\Delta p\,l^2}{\mu Vl}=\frac{\Delta p\,l}{\mu V}.$$
 它反映压差力与黏性力的相对大小：$La\gg1$ 时压差力占优，$La\sim1$ 时两者平衡（如低雷诺数缝隙流动中压强梯度与黏性力平衡）。
 **答**：$La=\dfrac{\Delta p\,l}{\mu V}$。
 
+### BP5.4.3
+
+**题**：有两块垂直放置的固定平行平板，相距 $2h$。板间充满静止的不可压缩黏性流体，密度为 $\rho$，黏度为 $\mu$，热膨胀系数为 $\beta$。当两板温度分别为 $T_0$ 和 $T_1$（$T_1>T_0$）时，板间流体在温差作用下发生热对流运动，可用考虑浮力的 N-S 方程描述
+
+$$0=\rho g\beta(T-T_m)+\mu\frac{\mathrm{d}^2u}{\mathrm{d}y^2}$$
+
+式中 $T_m=(T_0+T_1)/2$。取
+
+$$u^*=\frac{\rho hu}{\mu},\quad T^*=\frac{T-T_m}{T_1-T_m},\quad y^*=\frac{y}{h}$$
+
+将方程无量纲化后可得
+
+$$\frac{\mathrm{d}^2u^*}{\mathrm{d}y^{*2}}=-Gr\,T^*$$
+
+式中 $Gr$ 称 Grashof 数，是反映热气体自由对流的相似准则数，试推导其表达式。
+
+**解**：两板相距 $2h$，板间热对流由考虑浮力的方程描述
+$$0=\rho g\beta(T-T_m)+\mu\frac{\mathrm{d}^2u}{\mathrm{d}y^2},\qquad T_m=\frac{T_0+T_1}{2}.$$
+取无量纲量 $u^*=\dfrac{\rho hu}{\mu}$、$T^*=\dfrac{T-T_m}{T_1-T_m}$、$y^*=\dfrac{y}{h}$，即 $u=\dfrac{\mu}{\rho h}u^*$、$T-T_m=(T_1-T_m)T^*$、$\dfrac{\mathrm{d}^2u}{\mathrm{d}y^2}=\dfrac{\mu}{\rho h^3}\dfrac{\mathrm{d}^2u^*}{\mathrm{d}y^{*2}}$，代入原方程得
+$$0=\rho g\beta(T_1-T_m)T^*+\frac{\mu^2}{\rho h^3}\frac{\mathrm{d}^2u^*}{\mathrm{d}y^{*2}}.$$
+全式除以 $\mu^2/(\rho h^3)$ 并移项，得无量纲方程
+$$\frac{\mathrm{d}^2u^*}{\mathrm{d}y^{*2}}=-Gr\,T^*,\qquad Gr=\frac{g\rho^2h^3\beta(T_1-T_m)}{\mu^2}.$$
+式中 $T_1-T_m=(T_1-T_0)/2$。$Gr$ 即格拉晓夫数，反映浮力与黏性力之量级比；$Gr$ 越大，浮力驱动的热对流越强。负号表示黏性项与浮力项方向相反、互相平衡。
+**答**：$Gr=\dfrac{g\rho^2h^3\beta(T_1-T_m)}{\mu^2}$（其中 $T_1-T_m=(T_1-T_0)/2$）。
+
 ### BP5.4.4
 
-**题**：有两块垂直放置的固定平行平板，相距 $h$，板间充满不可压缩黏性流体，密度为 $\rho$，黏度为 $\mu$，热膨胀系数为 $\beta$。当两板温度分别为 $T_{0}$ 和 $T_{1}$（$T_{1}>T_{0}$）时，板间流体在温差作用下发生热对流运动，可用考虑浮力的N-S方程描述
+**题**：不可压缩牛顿流体在狭窄通道（如圆柱轴承缝隙）中，在压强梯度作用下流动，可用低雷诺数流动的 N-S 方程描述
 
-$$0=-\frac{1}{\rho}\frac{\partial p}{\partial x}+\nu\frac{\partial^{2}u}{\partial y^{2}}+g\beta(T-T_{m})$$
+$$\frac{\mathrm{d}p}{\mathrm{d}x}=\mu\frac{\mathrm{d}^2u}{\mathrm{d}y^2}$$
 
-式中 $T_{m}=(T_{1}+T_{0})/2$。取特征长度 $h$、特征速度 $u_{0}=\nu/h$、特征压强 $\rho u_{0}^{2}$ 及无量纲温度 $\Theta=(T-T_{m})/(T_{1}-T_{0})$。将方程无量纲化后可得
+试利用特征长度 $l$、特征速度 $V$ 和特征压强 $p_0$ 对方程无量纲化，确定相似准则数，并与题 BP5.4.2 作比较。
 
-$$0=-\frac{\partial p^{*}}{\partial x^{*}}+\frac{\partial^{2}u^{*}}{\partial y^{*2}}+Gr\,\Theta$$
-
-式中 $Gr$ 称为格拉晓夫数（Grashof数），它反映浮力与黏性力之量级比，推导其表达式。
-
-**解**：将特征量代入方程无量纲化。令 $x=hx^*$、$y=hy^*$、$u=u_0u^*$、$p=\rho u_0^2p^*$、$T-T_m=(T_1-T_0)\Theta$，其中 $u_0=\nu/h$。方程
-$$0=-\frac{1}{\rho}\frac{\partial p}{\partial x}+\nu\frac{\partial^2u}{\partial y^2}+g\beta(T-T_m)$$
-各项量级：压强项 $\dfrac{u_0^2}{h}$，黏性项 $\nu\dfrac{u_0}{h^2}=\dfrac{u_0^2}{h}$（因 $u_0=\nu/h$，两项同量级），浮力项 $g\beta(T_1-T_0)$。全式除以 $u_0^2/h=\nu^2/h^3$，得
-$$0=-\frac{\partial p^*}{\partial x^*}+\frac{\partial^2u^*}{\partial y^{*2}}+\frac{g\beta(T_1-T_0)h^3}{\nu^2}\Theta.$$
-与题给无量纲方程对照，格拉晓夫数为
-$$Gr=\frac{g\beta(T_1-T_0)h^3}{\nu^2}=\frac{g\rho^2h^3\beta(T_1-T_0)}{\mu^2},$$
-即浮力量级 $g\beta\Delta T$ 与黏性力量级 $\nu^2/h^3$ 之比。$Gr$ 越大，浮力驱动的热对流越强。
-**答**：$Gr=\dfrac{g\beta(T_1-T_0)h^3}{\nu^2}=\dfrac{g\rho^2h^3\beta(T_1-T_0)}{\mu^2}$。
-
-### BP5.4.5
-
-**题**：不可压缩牛顿流体在狭窄通道（如圆柱轴承缝隙）中，在压强梯度作用下流动，可用低雷诺数流动的N-S方程描述
-
-$$0=-\frac{\partial p}{\partial x}+\mu\left(\frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}\right)$$
-
-试利用特征长度 $l$、特征速度 $V$ 和特征压强 $p_{0}$ 对方程无量纲化，确定相似准则数，并与题BP5.4.2作比较。
-
-**解**：令 $x=lx^*$、$y=ly^*$、$u=Vu^*$、$p=p_0p^*$，代入低雷诺数流动方程
-$$0=-\frac{\partial p}{\partial x}+\mu\left(\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}\right)$$
-得
-$$0=-\frac{p_0}{l}\frac{\partial p^*}{\partial x^*}+\frac{\mu V}{l^2}\nabla^{*2}u^*.$$
+**解**：狭窄通道中低雷诺数流动的方程为
+$$\frac{\mathrm{d}p}{\mathrm{d}x}=\mu\frac{\mathrm{d}^2u}{\mathrm{d}y^2}.$$
+利用特征长度 $l$、特征速度 $V$ 和特征压强 $p_0$，令 $x=lx^*$、$y=ly^*$、$u=Vu^*$、$p=p_0p^*$，代入得
+$$\frac{p_0}{l}\frac{\mathrm{d}p^*}{\mathrm{d}x^*}=\frac{\mu V}{l^2}\frac{\mathrm{d}^2u^*}{\mathrm{d}y^{*2}}.$$
 全式除以 $\mu V/l^2$，无量纲方程为
-$$0=-\frac{p_0l}{\mu V}\frac{\partial p^*}{\partial x^*}+\nabla^{*2}u^*.$$
-故相似准则数为
-$$La=\frac{p_0l}{\mu V},$$
-即拉格朗日数，反映压差力与黏性力之量级比。与题 BP5.4.2 的佩克莱数 $Pe=\rho c_pVl/\kappa$ 相比较：$Pe$ 是对流输热与导热之比，含热物性 $c_p,\kappa$，属传热准则；本题准则数只含力学量 $p_0,l,\mu,V$，是压差力与黏性力之比，与 BP5.4.3 用物理法则法得到的拉格朗日数完全一致，即方程分析法与量级分析法给出同一准则数。当 $La\sim1$ 时压强梯度与黏性力平衡，正是狭窄通道低雷诺数流动的特征，此时特征压强取 $p_0\sim\mu V/l$ 方程各项同量级。
-**答**：无量纲方程为 $0=-La\,\dfrac{\partial p^*}{\partial x^*}+\nabla^{*2}u^*$，准则数 $La=\dfrac{p_0l}{\mu V}$；它与 BP5.4.2 的传热准则 $Pe$ 不同，与 BP5.4.3 的拉格朗日数相同。
+$$La\,\frac{\mathrm{d}p^*}{\mathrm{d}x^*}=\frac{\mathrm{d}^2u^*}{\mathrm{d}y^{*2}},\qquad La=\frac{p_0l}{\mu V}.$$
+故相似准则数为拉格朗日数 $La=p_0l/(\mu V)$，反映压差力与黏性力之量级比。与题 BP5.4.2 用物理法则法得到的 $La=\Delta p\,l/(\mu V)$ 相比较：两者形式完全相同（$p_0$ 即压强差的特征值 $\Delta p$），即方程分析法与物理法则法给出同一准则数。当 $La\sim1$ 时压强梯度与黏性力平衡，正是狭窄通道低雷诺数流动的特征，此时特征压强取 $p_0\sim\mu V/l$，方程各项同量级。
+**答**：无量纲方程为 $La\,\dfrac{\mathrm{d}p^*}{\mathrm{d}x^*}=\dfrac{\mathrm{d}^2u^*}{\mathrm{d}y^{*2}}$，准则数 $La=\dfrac{p_0l}{\mu V}$，与 BP5.4.2 物理法则法所得拉格朗日数相同。
 
 ### BP5.6.1
 
-**题**：光滑圆球以速度 $V=1\text{ m/s}$ 在水中运动。为求圆球受到的阻力 $F_{D}$，在常温的风洞中用直径放大到两倍的光滑圆球作模型实验。试求：(1) 为保证两者流动相似，风洞中的空气速度 $V_{m}$ 应多大？(2) 若在风洞中测到的阻力为 $F_{Dm}=2\text{ N}$，原型球的阻力多大？（空气密度 $\rho_{a}=1.23\text{ kg/m}^{3}$，运动黏度 $\nu_{a}=1.5\times 10^{-5}\text{ m}^{2}/\text{s}$；水密度 $\rho_{w}=1\,000\text{ kg/m}^{3}$，运动黏度 $\nu_{w}=1.0\times 10^{-6}\text{ m}^{2}/\text{s}$）
+**题**：光滑圆球以速度 $V=1\ \mathrm{m/s}$ 在水中运动。为求圆球受到的阻力 $F$，在常温的风洞中用直径放大到两倍的光滑圆球作模型实验。试求：(1) 为保证两者流动相似，风洞中的空气速度 $V_m$ 应多大？(2) 若在风洞中测到的阻力为 $F_m=2\ \mathrm{N}$，原型球的阻力多大？（空气密度 $\rho_m=1.28\ \mathrm{kg/m^3}$，运动黏度 $\nu_m=13\nu_{\mathrm{H_2O}}$）
 
-**解**：圆球绕流阻力系数 $C_D=f(Re)$（几何相似、表面光滑），流动相似要求模型与原型雷诺数相等。设原型球直径为 $d$，模型直径 $d_m=2d$。
+**解**：圆球绕流阻力系数 $C_D=f(Re)$（几何相似、表面光滑），流动相似要求模型与原型雷诺数相等。设原型球直径为 $d$，模型直径 $d_m=2d$；模型为空气，密度 $\rho_m=1.28\ \mathrm{kg/m^3}$，运动黏度 $\nu_m=13\nu_{\mathrm{H_2O}}$，原型为水，$\rho=1000\ \mathrm{kg/m^3}$。
 （1）由 $Re_m=Re$：
-$$\frac{V_md_m}{\nu_a}=\frac{Vd}{\nu_w},\qquad V_m=V\frac{\nu_a}{\nu_w}\frac{d}{d_m}=1\times\frac{1.5\times10^{-5}}{1.0\times10^{-6}}\times\frac{1}{2}=7.5\ \mathrm{m/s}.$$
-（2）相似时阻力系数相等，$C_D=\dfrac{F_D}{\rho V^2d^2}$（以 $d^2$ 为特征面积量级，比例系数相同）：
-$$\frac{F_D}{\rho_wV^2d^2}=\frac{F_{Dm}}{\rho_aV_m^2d_m^2},\qquad F_D=F_{Dm}\frac{\rho_w}{\rho_a}\left(\frac{V}{V_m}\right)^2\left(\frac{d}{d_m}\right)^2=2\times\frac{1000}{1.23}\times\left(\frac{1}{7.5}\right)^2\times\left(\frac{1}{2}\right)^2=7.23\ \mathrm{N}.$$
-**答**：（1）风洞空气速度 $V_m=7.5\ \mathrm{m/s}$；（2）原型球阻力 $F_D\approx7.2\ \mathrm{N}$。
+$$\frac{V_md_m}{\nu_m}=\frac{Vd}{\nu_{\mathrm{H_2O}}},\qquad V_m=V\frac{\nu_m}{\nu_{\mathrm{H_2O}}}\frac{d}{d_m}=1\times13\times\frac{1}{2}=6.5\ \mathrm{m/s}.$$
+（2）相似时阻力系数相等，$C_D=\dfrac{F}{\rho V^2d^2}$（以 $d^2$ 为特征面积量级，比例系数相同）：
+$$\frac{F}{\rho V^2d^2}=\frac{F_m}{\rho_mV_m^2d_m^2},\qquad F=F_m\frac{\rho}{\rho_m}\left(\frac{V}{V_m}\right)^2\left(\frac{d}{d_m}\right)^2=2\times\frac{1000}{1.28}\times\left(\frac{1}{6.5}\right)^2\times\left(\frac{1}{2}\right)^2=9.25\ \mathrm{N}.$$
+**答**：（1）风洞空气速度 $V_m=6.5\ \mathrm{m/s}$；（2）原型球阻力 $F=9.25\ \mathrm{N}$。
 
 ### BP5.6.2
 
@@ -3552,27 +3564,27 @@ $$\frac{F_D}{\rho_wV^2d^2}=\frac{F_{Dm}}{\rho_aV_m^2d_m^2},\qquad F_D=F_{Dm}\fra
 $$H_m=\lambda_lH=\frac{1}{10}\times2=0.2\ \mathrm{m}.$$
 （2）弗劳德相似给出速度比尺 $\lambda_V=\sqrt{\lambda_l}$，流量比尺 $\lambda_Q=\lambda_V\lambda_l^2=\lambda_l^{5/2}$：
 $$Q_m=\lambda_l^{5/2}Q=\left(\frac{1}{10}\right)^{5/2}\times300=0.95\ \mathrm{m^3/s}.$$
-（3）压强水头为长度量，同样按 $\lambda_l$ 缩放，原型真空度为模型值的 $1/\lambda_l$ 倍：
+（3）真空度以水柱高度计为长度量，同样按 $\lambda_l$ 缩放，原型真空度为模型值的 $1/\lambda_l$ 倍：
 $$h_v=\frac{h_{vm}}{\lambda_l}=\frac{0.15}{0.1}=1.5\ \mathrm{mH_2O}.$$
-**答**：（1）$H_m=0.2\ \mathrm{m}$；（2）$Q_m\approx0.95\ \mathrm{m^3/s}$；（3）原型真空度 $h_v=1.5\ \mathrm{mH_2O}$。
+**答**：（1）$H_m=0.2\ \mathrm{m}$；（2）$Q_m\approx0.95\ \mathrm{m^3/s}$；（3）原型堰顶真空度 $h_v=1.5\ \mathrm{mH_2O}$。
 
 ### BP5.6.3
 
-**题**：某汽车高 $h=3\text{ m}$，在 $20^{\circ}\text{C}$ 的空气中以 $V=100\text{ km/h}$ 行驶，现按比例尺 $1:10$ 制作汽车模型放入风洞中进行实验，风洞中气流温度为 $20^{\circ}\text{C}$，气流速度 $V_{m}=50\text{ m/s}$。试求：(1) 模型汽车的高度 $h_{m}$ 应为多大？(2) 若测得模型升力为 $F_{Lm}=1\,800\text{ N}$，原型汽车的升力 $F_{L}$ 为多大？
+**题**：客车的高度 $h=3\ \mathrm{m}$，速度 $V=100\ \mathrm{km/h}$，环境温度为 $20^\circ\mathrm{C}$。为求客车阻力在风洞里作模型实验。设风洞中温度为 $10^\circ\mathrm{C}$，气流速度 $V_m=50\ \mathrm{m/s}$，试求：(1) 模型汽车的高度 $h_m$ 应为多大？(2) 若在风洞中测到阻力 $F_m=1\,800\ \mathrm{N}$，原型汽车阻力 $F$ 多大？
 
-**解**：（1）几何相似比尺 $1:10$，模型高度
-$$h_m=\frac{h}{10}=\frac{3}{10}=0.3\ \mathrm{m}.$$
-（2）升力系数 $C_L=\dfrac{F_L}{\rho V^2h^2}$（特征面积取 $h^2$ 量级）在动力相似时相等；模型与原型空气温度相同，密度相同。原型速度 $V=100\ \mathrm{km/h}=27.8\ \mathrm{m/s}$，故
-$$F_L=F_{Lm}\left(\frac{V}{V_m}\right)^2\left(\frac{h}{h_m}\right)^2=1800\times\left(\frac{27.8}{50}\right)^2\times10^2=5.56\times10^4\ \mathrm{N}.$$
-（注：同温同流体下严格雷诺相似要求 $V_m=10V=278\ \mathrm{m/s}$，与给定 $V_m=50\ \mathrm{m/s}$ 不符；上式按升力系数相等的近似换算，即假定 $C_L$ 在该 $Re$ 范围内变化可忽略。）
-**答**：（1）$h_m=0.3\ \mathrm{m}$；（2）原型升力 $F_L\approx55.6\ \mathrm{kN}$。
+**解**：客车阻力系数 $C_D=f(Re)$，模型与原型动力相似要求雷诺数相等。原型：$h=3\ \mathrm{m}$，$V=100\ \mathrm{km/h}=27.78\ \mathrm{m/s}$，环境温度 $20^\circ\mathrm{C}$，查附录表 FA2 得 $\rho=1.204\ \mathrm{kg/m^3}$、$\nu=1.51\times10^{-5}\ \mathrm{m^2/s}$；模型：风洞温度 $10^\circ\mathrm{C}$，$V_m=50\ \mathrm{m/s}$，$\rho_m=1.247\ \mathrm{kg/m^3}$、$\nu_m=1.41\times10^{-5}\ \mathrm{m^2/s}$。
+（1）由 $Re_m=Re$，即 $V_mh_m/\nu_m=Vh/\nu$：
+$$h_m=h\frac{V}{V_m}\frac{\nu_m}{\nu}=3\times\frac{27.78}{50}\times\frac{1.41\times10^{-5}}{1.51\times10^{-5}}=1.556\ \mathrm{m}.$$
+（2）相似时阻力系数相等，$C_D=\dfrac{F}{\rho V^2h^2}$（特征面积取 $h^2$ 量级，比例系数相同）：
+$$F=F_m\frac{\rho}{\rho_m}\left(\frac{V}{V_m}\right)^2\left(\frac{h}{h_m}\right)^2=1800\times\frac{1.204}{1.247}\times\left(\frac{27.78}{50}\right)^2\times\left(\frac{3}{1.556}\right)^2=1994\ \mathrm{N}.$$
+**答**：（1）模型汽车高度 $h_m=1.556\ \mathrm{m}$；（2）原型汽车阻力 $F=1994\ \mathrm{N}$。
 
 ### BP5.6.4
 
 **题**：某风扇直径 $d_{1}=0.3\text{ m}$，转速为 $n_{1}=3\,000\text{ r/min}$，输送流量 $Q_{1}=30\text{ m}^{3}/\text{s}$。当两个几何相似的风扇的功率系数 $C_{p}=\frac{\dot{W}_{s}}{\rho n^{3}d^{5}}$ 相等时，它们动力相似。若风扇直径为 $d_{2}=0.6\text{ m}$，转速为 $n_{2}=2\,000\text{ r/min}$，流量 $Q_{2}$ 应为多大？
 
-**解**：几何相似风扇动力相似时，各无量纲系数相等。除功率系数 $C_p=\dot W_s/(\rho n^3d^5)$ 外，流量系数 $C_Q=Q/(nd^3)$ 也相等。由 $C_{Q1}=C_{Q2}$：
-$$\frac{Q_2}{n_2d_2^3}=\frac{Q_1}{n_1d_1^3},\qquad Q_2=Q_1\frac{n_2}{n_1}\left(\frac{d_2}{d_1}\right)^3=30\times\frac{2000}{3000}\times\left(\frac{0.6}{0.3}\right)^3=160\ \mathrm{m^3/s}.$$
+**解**：几何相似风扇的功率系数 $C_{\dot W}=\dfrac{\dot W_s}{\rho n^3d^5}=f\!\left(\dfrac{Q}{nd^3},\dfrac{l}{d}\right)$。几何相似使 $l/d$ 相同，动力相似（功率系数相等）要求流量系数 $Q/(nd^3)$ 也相等。由 $\dfrac{Q_2}{n_2d_2^3}=\dfrac{Q_1}{n_1d_1^3}$：
+$$Q_2=Q_1\frac{n_2}{n_1}\left(\frac{d_2}{d_1}\right)^3=30\times\frac{2000}{3000}\times\left(\frac{0.6}{0.3}\right)^3=160\ \mathrm{m^3/s}.$$
 **答**：$Q_2=160\ \mathrm{m^3/s}$。
 
 ### BP5.6.5
@@ -3583,7 +3595,7 @@ $$\frac{Q_2}{n_2d_2^3}=\frac{Q_1}{n_1d_1^3},\qquad Q_2=Q_1\frac{n_2}{n_1}\left(\
 $$V=\frac{Q}{A}=\frac{18}{\pi\times2^2/4}=5.73\ \mathrm{m/s}.$$
 （1）由 $Re_m=Re$，即 $V_md_m=Vd$：
 $$V_m=V\frac{d}{d_m}=5.73\times\frac{2}{0.2}=57.3\ \mathrm{m/s},\qquad Q_m=V_m\frac{\pi d_m^2}{4}=57.3\times\frac{\pi\times0.2^2}{4}=1.8\ \mathrm{m^3/s}.$$
-（2）欧拉数相等，$\Delta p/(\rho V^2)$ 相同：
+（2）欧拉数相等，$\Delta p/(\rho V^2)$ 相同（$\rho$ 相同）：
 $$\Delta p=\Delta p_m\left(\frac{V}{V_m}\right)^2=18\times\left(\frac{1}{10}\right)^2=0.18\ \mathrm{kPa}.$$
 **答**：（1）$Q_m=1.8\ \mathrm{m^3/s}$；（2）原型压差 $\Delta p=0.18\ \mathrm{kPa}$。
 
@@ -4284,6 +4296,8 @@ $$h_a = h - \frac{H}{2} = 2.5\ \mathrm{m} - 1.5\ \mathrm{m} = 1.0\ \mathrm{m}, \
 
 **答**：球盖 $a$：$F_a = 1605.2\ \mathrm{N}$，方向竖直向上（沿 $+y$ 方向），作用线过球盖 $a$ 球心；球盖 $b$：$F_b = 8025.8\ \mathrm{N}$，方向竖直向下（沿 $-y$ 方向），作用线过球盖 $b$ 球心；球盖 $c$：$F_c = 4826.2\ \mathrm{N}$，方向指向左下方（与 $-x$ 轴向下成 $3.81^\circ$ 角），作用线过球盖 $c$ 球心。
 
+注：与书后答案 $F_a = 1605.4\ \mathrm{N}$、$F_b = 8025.5\ \mathrm{N}$、$F_c = 4824.9\ \mathrm{N}$ 在末位小数上不符；按 $\rho = 1000\ \mathrm{kg/m^3}$、$g = 9.81\ \mathrm{m/s^2}$ 精确计算应为 $F_a = 1605.2\ \mathrm{N}$、$F_b = 8025.8\ \mathrm{N}$、$F_c = 4826.2\ \mathrm{N}$，书答末位系计算舍入误差。
+
 ### CP1.7.1
 
 **题**：如图所示，一蜡块相对密度为 $SG = 0.9$，浸没在装有水和油的容器中，油的相对密度为 $SG = 0.8$，试确定蜡块浸没在水中和油中的体积各占总体积的比例。
@@ -4555,6 +4569,8 @@ $$\Delta z_2 = -\frac{R T_0}{g}\ln\frac{\rho_2}{\rho_0} = -8864.53\ \mathrm{m} \
 
 **答**：（1）大气压强减少 $8\%$ 处离海平面的高度差 $\Delta z_1 = 739.14\ \mathrm{m}$；（2）大气密度减少 $15\%$ 处离海平面的高度差 $\Delta z_2 = 1440.65\ \mathrm{m}$（约 $1440.7\ \mathrm{m}$）。
 
+注：与书后答案 $\Delta z_2 = 1440.6\ \mathrm{m}$ 在末位小数上不符；按 $R = 287\ \mathrm{J/(kg\cdot K)}$、$g = 9.81\ \mathrm{m/s^2}$ 计算 $\Delta z_2 = 1440.65\ \mathrm{m}$，保留一位小数应为 $1440.7\ \mathrm{m}$，书答系截尾舍入。
+
 ### CP1.8.2
 
 **题**：设 $B$ 地海平面的大气满足国际标准大气模型，试按（1）不可压缩条件；（2）绝热条件，计算海拔 $2\,000$ m 高处的大气压强 $p$。
@@ -4631,8 +4647,8 @@ $$Q=|\Psi_B-\Psi_A|=|(-6\times4-8\times1)-(-6\times2-8\times2)|=|-32-(-28)|=4$$
 <line x1="30" y1="140" x2="400" y2="140" stroke="#111" stroke-width="1.5" marker-end="url(#ah19a)"/>
 <line x1="210" y1="245" x2="210" y2="15" stroke="#111" stroke-width="1.5" marker-end="url(#ah19a)"/>
 <text x="402" y="155" font-size="13">x</text><text x="218" y="25" font-size="13">y</text>
-<line x1="85" y1="46" x2="335" y2="234" stroke="#111" stroke-width="1.8"/>
-<line x1="110" y1="90" x2="310" y2="240" stroke="#111" stroke-width="1.8"/>
+<line x1="335" y1="234" x2="85" y2="46" stroke="#111" stroke-width="1.8" marker-end="url(#ah19a)"/>
+<line x1="310" y1="240" x2="110" y2="90" stroke="#111" stroke-width="1.8" marker-end="url(#ah19a)"/>
 <text x="60" y="42" font-size="13">Ψ=0</text><text x="88" y="86" font-size="13">Ψ=8</text>
 <line x1="210" y1="140" x2="146" y2="92" stroke="#111" stroke-width="2" marker-end="url(#ah19a)"/>
 <text x="120" y="82" font-size="13">v=(-8,6)</text>
@@ -4643,7 +4659,7 @@ $$Q=|\Psi_B-\Psi_A|=|(-6\times4-8\times1)-(-6\times2-8\times2)|=|-32-(-28)|=4$$
 </svg>
 
 作图依据：流线 $3x+4y=C$ 为斜率 $-3/4$ 的平行直线，流向沿速度 $(-8,6)$，即指向左上方。
-**答**：（1）流线方程分别为 $3x+4y=0$ 与 $3x+4y+4=0$；（2）$(u,v)=(-8,6)$；（3）流量 $Q=4$（单位厚度）。
+**答**：（1）流线方程分别为 $3x+4y=0$ 与 $3x+4y+4=0$；（2）$(u,v)=(-8,6)$，速率 $|\mathbf{v}|=10$；（3）流量 $Q=4$（单位厚度）。
 
 ### CP2.3.3
 
@@ -4800,7 +4816,7 @@ $$F_L=\rho U\Gamma=1000\times12\times24.7\approx2.96\times10^5\ \mathrm{N/m}$$
 <line x1="20" y1="130" x2="110" y2="130" stroke="#111" stroke-width="1.8" marker-end="url(#ah20a)"/>
 <line x1="20" y1="200" x2="110" y2="200" stroke="#111" stroke-width="1.8" marker-end="url(#ah20a)"/>
 <text x="25" y="50" font-size="13">U=12 m/s</text>
-<path d="M 250 65 A 80 80 0 0 1 285 115" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah20a)"/>
+<path d="M 261 69 A 80 80 0 0 1 287 109" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah20a)"/>
 <text x="262" y="60" font-size="13">顺时针旋转</text>
 <circle cx="134" cy="156" r="4" fill="#111"/><text x="60" y="150" font-size="13">驻点199.1°</text>
 <circle cx="286" cy="156" r="4" fill="#111"/><text x="300" y="150" font-size="13">驻点340.9°</text>
@@ -5075,7 +5091,7 @@ $$\frac{Q_1}{Q_2}=\sqrt{\frac{\rho_2}{\rho_1}}=\sqrt{\frac{T_1}{T_2}}=\sqrt{\fra
 
 ### CP3.5.1
 
-**题**：在光滑圆管定常湍流中，测得某处离地面垂直距离为 $y_1=5\ \mathrm{mm}, y_2=10\ \mathrm{mm}$ 的两点流速分别为 $\bar{u}_1=1.8\ \mathrm{m/s}, \bar{u}_2=1.95\ \mathrm{m/s}$。试求该处：(1) 摩擦速度 $u_*$；(2) 流体的运动黏度 $\nu$；(3) 黏性底层厚度 $\delta_{\nu}$；(4) 垂直距离 $y_3=20\ \mathrm{mm}$ 点的流速 $\bar{u}_3$。
+**题**：在光滑圆管定常湍流中，测得某处离壁面垂直距离为 $y_1=5\ \mathrm{mm}, y_2=10\ \mathrm{mm}$ 的两点流速分别为 $\bar{u}_1=1.8\ \mathrm{m/s}, \bar{u}_2=1.95\ \mathrm{m/s}$。试求该处：(1) 摩擦速度 $u_*$；(2) 流体的运动黏度 $\nu$；(3) 黏性底层厚度 $\delta_{\nu}$；(4) 垂直距离 $y_3=20\ \mathrm{mm}$ 点的流速 $\bar{u}_3$。
 
 **解**：光滑管湍流对数律 $\dfrac{\bar u}{u_*}=\dfrac{1}{\kappa}\ln\dfrac{yu_*}{\nu}+B$，取 $\kappa=0.4$，$B=5.5$。
 （1）两点相减消去 $\nu$ 与 $B$：
@@ -5087,7 +5103,7 @@ $$\bar u_2-\bar u_1=\frac{u_*}{\kappa}\ln\frac{y_2}{y_1}\ \Rightarrow\ u_*=\frac
 
 ### CP3.5.2
 
-**题**：在一商业圆管定常湍流的完全粗糙区内，测得距壁面垂直距离为 $y_1=3\ \mathrm{cm}$ 处的是 $y_2=1\ \mathrm{cm}$ 处的 1.2 倍。试估算壁面平均粗糙度 $\varepsilon$。
+**题**：在一商业圆管定常湍流的完全粗糙区内，测得距壁面垂直距离为 $y_1=3\ \mathrm{cm}$ 处的流速是 $y_2=1\ \mathrm{cm}$ 处的 1.2 倍。试估算壁面平均粗糙度 $\varepsilon$。
 
 **解**：完全粗糙区对数律 $\dfrac{\bar u}{u_*}=\dfrac{1}{\kappa}\ln\dfrac{y}{\varepsilon}+B_r$，取 $\kappa=0.4$，按原书式（C3.5.29）$B_r=8.5$。设 $y_2=1\ \mathrm{cm}$ 处流速为 $\bar u_2$，则 $y_1=3\ \mathrm{cm}$ 处 $\bar u_1=1.2\bar u_2$。两式相减：
 $$\bar u_1-\bar u_2=\frac{u_*}{\kappa}\ln\frac{y_1}{y_2}=\frac{u_*}{0.4}\ln3=0.2\bar u_2\ \Rightarrow\ \frac{\bar u_2}{u_*}=\frac{\ln3}{0.4\times0.2}=13.73$$
@@ -5144,10 +5160,10 @@ $$h=h_f+\frac{V^2}{2g}=0.199+0.0033\approx0.20\ \mathrm{m}$$
 
 **题**：$15^\circ\mathrm{C}$ 的空气流过直径 $d=0.6\ \mathrm{m}$，长度 $l=1\ 000\ \mathrm{m}$ 的铸铁圆管。已知沿程损失 $h_{\mathrm{f}}=5\ \mathrm{cmH_2O}$，试求空气的流量 $Q$。
 
-**解**：$15^\circ\mathrm{C}$ 空气 $\rho\approx1.225\ \mathrm{kg/m^3}$，$\nu\approx1.46\times10^{-5}\ \mathrm{m^2/s}$。铸铁管等效粗糙度取表 C3.6.1 新铸铁管下限 $\varepsilon=0.25\ \mathrm{mm}$。沿程损失 $h_f=5\ \mathrm{cmH_2O}$ 对应压降 $\Delta p=\rho_{\text{水}}g\times0.05=490.5\ \mathrm{Pa}$。由达西公式
+**解**：$15^\circ\mathrm{C}$ 空气 $\rho\approx1.225\ \mathrm{kg/m^3}$，$\nu\approx1.47\times10^{-5}\ \mathrm{m^2/s}$（上册附录表 FA2）。铸铁管等效粗糙度取表 C3.6.1 新铸铁管下限 $\varepsilon=0.25\ \mathrm{mm}$。沿程损失 $h_f=5\ \mathrm{cmH_2O}$ 对应压降 $\Delta p=\rho_{\text{水}}g\times0.05=490.5\ \mathrm{Pa}$。由达西公式
 $$\Delta p=\lambda\frac{l}{d}\frac{\rho V^2}{2},\qquad \frac{1}{\sqrt{\lambda}}=-2\lg\left(\frac{\varepsilon}{3.7d}+\frac{2.51}{Re\sqrt{\lambda}}\right),\qquad Re=\frac{Vd}{\nu}$$
-联立迭代：试取 $V=5.13\ \mathrm{m/s}$，则 $Re=2.11\times10^5$，$\varepsilon/d=4.17\times10^{-4}$，科尔布鲁克公式得 $\lambda=0.0183$，代回 $\Delta p=0.0183\times\dfrac{1000}{0.6}\times\dfrac{1.225\times5.13^2}{2}\approx490\ \mathrm{Pa}$，与给定值相符。流量
-$$Q=VA=\frac{\pi\times0.6^2}{4}\times5.13\approx1.45\ \mathrm{m^3/s}$$
+联立迭代：试取 $V=5.12\ \mathrm{m/s}$，则 $Re=2.09\times10^5$，$\varepsilon/d=4.17\times10^{-4}$，科尔布鲁克公式得 $\lambda=0.0183$，代回 $\Delta p=0.0183\times\dfrac{1000}{0.6}\times\dfrac{1.225\times5.12^2}{2}\approx490\ \mathrm{Pa}$，与给定值相符。流量
+$$Q=VA=\frac{\pi\times0.6^2}{4}\times5.12\approx1.45\ \mathrm{m^3/s}$$
 注：书后答案 $1.46\ \mathrm{m^3/s}$ 在查图与物性舍入范围内；表 C3.6.1 新铸铁管 $\varepsilon=0.25\sim1.0\ \mathrm{mm}$，本题取下限，若取上限则 $Q\approx1.28\ \mathrm{m^3/s}$，故结果对粗糙度取值敏感。
 **答**：空气流量 $Q\approx1.45\ \mathrm{m^3/s}$（取 $\varepsilon=0.25\ \mathrm{mm}$）。
 
@@ -5217,7 +5233,7 @@ $$d_2 = \left[1.892 \times 10^{-7} \times (0.054\ 8 + 170 \times 0.015\ 46)\righ
 
 校核：$V = \dfrac{7.079 \times 10^{-3}}{0.055\ 1^2} = 2.33\ \mathrm{m/s}$，$Re_2 = \dfrac{1.1605 \times 10^4}{0.055\ 1} = 2.106 \times 10^5$，对应 $\lambda_3 = 0.015\ 48 \approx 0.015\ 5$，代回原方程得 $\left(1 + 0.015\ 48 \times \dfrac{170}{0.055\ 11}\right)\dfrac{2.331^2}{2 \times 9.81} = 13.50\ \mathrm{m}$，迭代收敛。
 
-**答**：应设计的管径为 $d = 0.055\ \mathrm{m}$（精确迭代值 $0.055\ 1\ \mathrm{m}$，即 $55\ \mathrm{mm}$）。
+**答**：应设计的管径为 $d \approx 0.055\ 1\ \mathrm{m}$（精确迭代值 $0.055\ 11\ \mathrm{m}$，即约 $55.1\ \mathrm{mm}$；设计取值不得小于此值，书后答案圆整为 $0.055\ \mathrm{m}$，若恰取 $55.0\ \mathrm{mm}$ 则左端水头为 $13.63\ \mathrm{m} > 13.5\ \mathrm{m}$）。
 
 ### CP3.7.1
 
@@ -5338,7 +5354,7 @@ $$Re = \frac{Vd}{\nu} = \frac{(3.537\ \mathrm{m/s})(0.03\ \mathrm{m})}{10^{-6}\ 
 
 （2）确定达西摩擦因子 $\lambda$ 与沿程损失 $h_{\mathrm{f}}$
 
-查教材表 C3.6.1，新的镀锌钢管等效粗糙度 $\varepsilon = 0.25 \sim 0.50\ \mathrm{mm}$（表列为范围值，须先定取值），取 $\varepsilon = 0.30\ \mathrm{mm}$（若取范围中值 $0.375\ \mathrm{mm}$，则 $\lambda = 0.041\ 4$、$H \approx 18.2\ \mathrm{m}$，可见结果对 $\varepsilon$ 取值较敏感，下述结果与书后答案 $17.5\ \mathrm{m}$ 对应同一取值口径），则相对粗糙度为
+查教材表 C3.6.1，新的镀锌钢管等效粗糙度 $\varepsilon = 0.25 \sim 0.50\ \mathrm{mm}$（表列为范围值，须先定取值），取 $\varepsilon = 0.30\ \mathrm{mm}$（若取范围中值 $0.375\ \mathrm{mm}$，则 $\lambda = 0.041\ 4$、$H \approx 18.2\ \mathrm{m}$，可见结果对 $\varepsilon$ 取值较敏感，下述取 $\varepsilon = 0.30\ \mathrm{mm}$ 的结果与书后答案 $17.5\ \mathrm{m}$ 一致，但原书未注明其 $\varepsilon$ 取值，此为与书答相符的取值而非原书明示口径），则相对粗糙度为
 
 $$\frac{\varepsilon}{d} = \frac{0.30\ \mathrm{mm}}{30\ \mathrm{mm}} = 0.010$$
 
@@ -5574,7 +5590,7 @@ $$h = \sum_{i=1}^{3}\lambda_i\frac{L_i}{d_i}\frac{V_i^2}{2g} + \left(K_{\mathrm{
 
 （2）计算各管段平均流速、速度水头与雷诺数，判别流态
 
-查上册附录 A 表 FA1，$15^\circ\mathrm{C}$ 水的运动黏度 $\nu = 1.14 \times 10^{-6}\ \mathrm{m^2/s}$。由 $V_i = \dfrac{4Q}{\pi d_i^2}$ 及 $Re_i = \dfrac{V_i d_i}{\nu}$ 分别计算三根水管的水力参数：
+按常用物性表，$15^\circ\mathrm{C}$ 水的运动黏度 $\nu = 1.14 \times 10^{-6}\ \mathrm{m^2/s}$。由 $V_i = \dfrac{4Q}{\pi d_i^2}$ 及 $Re_i = \dfrac{V_i d_i}{\nu}$ 分别计算三根水管的水力参数：
 
 - 管 1（$d_1 = 0.3\ \mathrm{m}$，$L_1 = 600\ \mathrm{m}$）：
 
@@ -5940,11 +5956,11 @@ $$\tau_{\mathrm{w}} = \frac{\mathrm{d}F_{\mathrm{D}}}{\mathrm{d}x} = \rho U^2 \f
 
 两边同除以 $\dfrac{1}{2}\rho U^2$，引入壁面局部摩擦系数 $C_{\mathrm{f}} = \dfrac{\tau_{\mathrm{w}}}{\frac{1}{2}\rho U^2}$，得无量纲形式：
 
-$$\frac{C_{\mathrm{f}}}{2} = \frac{\mathrm{d}\theta}{\mathrm{d}x}\quad\text{（式 C4.4.9）}$$
+$$C_{\mathrm{f}} = 2\frac{\mathrm{d}\theta}{\mathrm{d}x}\quad\text{（式 C4.4.9）}$$
 
 （4）与式（C4.4.7）的对应及有压强梯度情形的推广
 
-在题设压强处处相同、$U = \text{常数}$ 的条件下，$\dfrac{\mathrm{d}U}{\mathrm{d}x} = 0$，式（C4.4.7）即退化为上式 $\dfrac{C_{\mathrm{f}}}{2} = \dfrac{\mathrm{d}\theta}{\mathrm{d}x}$（注：教材第 3 版中零压强梯度形式编号为式 C4.4.8 与 C4.4.9，一般形式编号为式 C4.4.7）。若推广至外流速度 $U = U(x)$、存在压强梯度的情形，可取 $[x, x + \mathrm{d}x]$、高 $\delta(x)$ 的单位宽度微元控制体：
+在题设压强处处相同、$U = \text{常数}$ 的条件下，$\dfrac{\mathrm{d}U}{\mathrm{d}x} = 0$，式（C4.4.7）即退化为上式 $C_{\mathrm{f}} = 2\dfrac{\mathrm{d}\theta}{\mathrm{d}x}$（即 $\dfrac{C_{\mathrm{f}}}{2} = \dfrac{\mathrm{d}\theta}{\mathrm{d}x}$）（注：教材第 3 版中零压强梯度形式编号为式 C4.4.8 与 C4.4.9，一般形式编号为式 C4.4.7）。若推广至外流速度 $U = U(x)$、存在压强梯度的情形，可取 $[x, x + \mathrm{d}x]$、高 $\delta(x)$ 的单位宽度微元控制体：
 
 - 由连续性方程，经上边界 $y = \delta$ 以速度 $U$ 卷吸进入控制体的质量流率为 $\mathrm{d}\dot{m}_{\mathrm{top}} = \dfrac{\mathrm{d}}{\mathrm{d}x}\left(\int_0^\delta \rho u\,\mathrm{d}y\right)\mathrm{d}x$，故控制体净流出 $x$ 向动量流率为
 
@@ -5962,7 +5978,7 @@ $$\tau_{\mathrm{w}} = \frac{\mathrm{d}}{\mathrm{d}x}\int_0^\delta \rho u(U - u)\
 
 $$\frac{C_{\mathrm{f}}}{2} = \frac{\mathrm{d}\theta}{\mathrm{d}x} + (2 + H)\frac{\theta}{U}\frac{\mathrm{d}U}{\mathrm{d}x}$$
 
-**答**：对题给无压强梯度控制体 $OABC$ 应用连续性方程和动量定理，导出卡门动量积分方程 $\tau_{\mathrm{w}} = \rho U^2\dfrac{\mathrm{d}\theta}{\mathrm{d}x}$ 及 $\dfrac{C_{\mathrm{f}}}{2} = \dfrac{\mathrm{d}\theta}{\mathrm{d}x}$（式 C4.4.8、C4.4.9），即为式（C4.4.7）在 $\dfrac{\mathrm{d}U}{\mathrm{d}x} = 0$ 时的特例；进一步取微元控制体计入压强梯度 $-\dfrac{\mathrm{d}p}{\mathrm{d}x} = \rho U\dfrac{\mathrm{d}U}{\mathrm{d}x}$，即可完整导出式（C4.4.7）：$\dfrac{C_{\mathrm{f}}}{2} = \dfrac{\mathrm{d}\theta}{\mathrm{d}x} + (2 + H)\dfrac{\theta}{U}\dfrac{\mathrm{d}U}{\mathrm{d}x}$。
+**答**：对题给无压强梯度控制体 $OABC$ 应用连续性方程和动量定理，导出卡门动量积分方程 $\tau_{\mathrm{w}} = \rho U^2\dfrac{\mathrm{d}\theta}{\mathrm{d}x}$ 及 $C_{\mathrm{f}} = 2\dfrac{\mathrm{d}\theta}{\mathrm{d}x}$（式 C4.4.8、C4.4.9），即为式（C4.4.7）在 $\dfrac{\mathrm{d}U}{\mathrm{d}x} = 0$ 时的特例；进一步取微元控制体计入压强梯度 $-\dfrac{\mathrm{d}p}{\mathrm{d}x} = \rho U\dfrac{\mathrm{d}U}{\mathrm{d}x}$，即可完整导出式（C4.4.7）：$\dfrac{C_{\mathrm{f}}}{2} = \dfrac{\mathrm{d}\theta}{\mathrm{d}x} + (2 + H)\dfrac{\theta}{U}\dfrac{\mathrm{d}U}{\mathrm{d}x}$。
 
 ### CP4.5.1
 
@@ -6586,8 +6602,8 @@ $$mg=0.0459\times9.81=0.450\ \mathrm{N},\qquad F_B=10^3\times9.81\times4.076\tim
 <line x1="172" y1="120" x2="172" y2="52" stroke="black" stroke-width="2"/>
 <polygon points="172,40 165,54 179,54" fill="black"/>
 <text x="62" y="48" font-size="14">浮力 F_B=0.400 N</text>
-<line x1="232" y1="92" x2="232" y2="86" stroke="black" stroke-width="2"/>
-<polygon points="232,78 226,88 238,88" fill="black"/>
+<line x1="232" y1="88" x2="232" y2="84" stroke="black" stroke-width="2"/>
+<polygon points="232,78 227,84 237,84" fill="black"/>
 <text x="244" y="88" font-size="14">阻力 F_D=0.050 N</text>
 <line x1="320" y1="95" x2="320" y2="155" stroke="black" stroke-width="1.5"/>
 <polygon points="320,165 313,150 327,150" fill="black"/>
@@ -6747,6 +6763,7 @@ $$T_0=T+\frac{V^2}{2c_p}=268+\frac{305.6^2}{2\times1004}=268+46.5=314.5\ \mathrm
 $$\frac{p_0}{p}=\left(\frac{T_0}{T}\right)^{\gamma/(\gamma-1)}=\left(\frac{314.5}{268}\right)^{3.5}=1.750,\qquad p_0=1.750\times68.67=120.2\ \mathrm{kPa}\approx120\ \mathrm{kPa}$$
 驻点密度由状态方程：
 $$\rho_0=\frac{p_0}{RT_0}=\frac{120.2\times10^3}{287\times314.5}=1.332\ \mathrm{kg/m^3}\approx1.33\ \mathrm{kg/m^3}$$
+注：书后答案 $\rho_0=1.329\ \mathrm{kg/m^3}$ 系以圆整后的 $p_0=120\ \mathrm{kPa}$ 代入所致（$120\times10^3/(287\times314.5)=1.329$）；全程保留有效数字按推导应为 $\rho_0=1.332\ \mathrm{kg/m^3}$，其余各量与书后答案一致。
 **答**：（1）飞行马赫数 $Ma=0.931$；（2）驻点压强 $p_0=120\ \mathrm{kPa}$，驻点温度 $T_0=41.5^\circ\mathrm{C}$，驻点密度 $\rho_0=1.33\ \mathrm{kg/m^3}$。
 
 ### CP5.3.4
@@ -6880,7 +6897,7 @@ $$Ma_2=\frac{V_2}{\sqrt{\gamma RT_2}}=\frac{331.0}{\sqrt{1.4\times287\times400.1
 $$\rho_1=\frac{p_1}{RT_1}=\frac{1.7\times10^6}{287\times433.15}=13.68\ \mathrm{kg/m^3}$$
 $$\rho_2=\rho_1\frac{V_1}{V_2}=13.68\times\frac{208}{331.0}=8.59\ \mathrm{kg/m^3}$$
 $$p_2=\rho_2RT_2=8.59\times287\times400.15=987\ \mathrm{kPa\ (ab)}$$
-（用范诺压强函数 $p/p^*=\dfrac{1}{Ma}\sqrt{\dfrac{\gamma+1}{2+(\gamma-1)Ma^2}}$ 校核：$(p/p^*)_1=2.143$，$(p/p^*)_2=1.244$，$p_2=p_1\times1.244/2.143=987\ \mathrm{kPa}$，一致。）
+（用范诺压强函数 $p/p^*=\dfrac{1}{Ma}\sqrt{\dfrac{\gamma+1}{2+(\gamma-1)Ma^2}}$ 校核：$(p/p^*)_1=2.144$，$(p/p^*)_2=1.245$，$p_2=p_1\times1.245/2.144=987\ \mathrm{kPa}$，一致。）
 （2）由范诺流极限管长公式（C5.5.16）
 $$\frac{\bar{\lambda}L_{\max}}{d}=\frac{1-Ma^2}{\gamma Ma^2}+\frac{\gamma+1}{2\gamma}\ln\frac{(\gamma+1)Ma^2}{2+(\gamma-1)Ma^2}$$
 代入 $Ma_1=0.499$ 得 $(\bar{\lambda}L_{\max}/d)_1=1.081$；代入 $Ma_2=0.825$ 得 $(\bar{\lambda}L_{\max}/d)_2=0.052$。由（C5.5.18）式
@@ -6966,14 +6983,14 @@ $$p_t=p_{01}\left(\frac{2}{\gamma+1}\right)^{\frac{\gamma}{\gamma-1}}=500\times0
 $$\frac{A_1}{A^*}=\frac{1}{Ma_1}\left(\frac{2+(\gamma-1)Ma_1^2}{\gamma+1}\right)^{\frac{\gamma+1}{2(\gamma-1)}}$$
 确定，故只需求 $Ma_1$。
 （1）激波后总压 $p_{02}=p_t$，即 $p_{02}/p_{01}=264.1/500=0.5283$。查正激波气动函数表（表 FH2）$p_{02}/p_{01}$ 一栏，或由 $p_{02}/p_{01}=(p_{02}/p_2)(p_2/p_1)(p_1/p_{01})$ 试算，得
-$$Ma_1=2.43$$
+$$Ma_1=2.428\approx2.43$$
 代入面积比公式：
-$$\frac{A_1}{A^*}=\frac{1}{2.43}\left(\frac{2+0.4\times2.43^2}{2.4}\right)^3=2.467$$
+$$\frac{A_1}{A^*}=\frac{1}{2.428}\left(\frac{2+0.4\times2.428^2}{2.4}\right)^3=2.467$$
 $$A_1=2.467A_t=2.467\times0.001=0.00247\ \mathrm{m^2}$$
 （2）激波后静压 $p_2=p_t$，即
 $$\frac{p_2}{p_{01}}=\frac{p_2}{p_1}\cdot\frac{p_1}{p_{01}}=\left[1+\frac{2\gamma}{\gamma+1}(Ma_1^2-1)\right]\left(1+\frac{\gamma-1}{2}Ma_1^2\right)^{-\frac{\gamma}{\gamma-1}}=\frac{264.1}{500}=0.5283$$
-试算：$Ma_1=2.15$ 时 $p_2/p_1=5.23$，$p_1/p_{01}=(1+0.2\times2.15^2)^{-3.5}=0.101$，乘积为 $0.528$，满足上式，故 $Ma_1=2.15$。面积比
-$$\frac{A_1'}{A^*}=\frac{1}{2.15}\left(\frac{2+0.4\times2.15^2}{2.4}\right)^3=1.920$$
+试算：$Ma_1=2.15$ 时 $p_2/p_1=5.23$，$p_1/p_{01}=(1+0.2\times2.15^2)^{-3.5}=0.101$，乘积为 $0.528$，满足上式，精确解 $Ma_1=2.151\approx2.15$。面积比
+$$\frac{A_1'}{A^*}=\frac{1}{2.151}\left(\frac{2+0.4\times2.151^2}{2.4}\right)^3=1.920$$
 $$A_1'=1.920A_t=1.920\times0.001=0.00192\ \mathrm{m^2}$$
 **答**：（1）$A_1=0.00247\ \mathrm{m^2}$；（2）$A_1'=0.00192\ \mathrm{m^2}$。
 
